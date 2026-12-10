@@ -344,8 +344,18 @@ try {
   check("css mobile reader full width 20px padding",
     /\.mcapp-card\{max-width:none; padding:26px 20px 14px/.test(mobile));
   check("css reader head sticky", /\.mcapp-reader-head\{position:sticky/.test(css));
-  check("css overlay above site top bar",
-    /\.mcapp-overlay\{position:fixed; inset:0; z-index:2147483000/.test(css));
+  check("css reader open hides app header and search",
+    /\.mcapp-scope\.mcapp-reading \.mcapp-head,\s*\.mcapp-scope\.mcapp-reading \.mcapp-home\{display:none\}/.test(css));
+  check("css reader fixed full width above everything",
+    /\.mcapp-reader:not\(\[hidden\]\)\{position:fixed; inset:0; width:100%;\s*height:100%; height:100dvh; z-index:2147483000; overflow-y:auto/.test(css));
+  check("css mobile reader fixed full width",
+    /\.mcapp-reader:not\(\[hidden\]\)\{inset:0; width:100%; height:100dvh\}/.test(mobile));
+  check("css embedded grid in page flow, not an overlay",
+    /\.mcapp-embedded\{position:relative; display:block;/.test(css) &&
+    !/\.mcapp-overlay/.test(css));
+  check("css only reader state goes fixed above site top bar",
+    /\.mcapp-scope\.mcapp-open\{position:fixed; inset:0; z-index:2147483000/.test(css));
+  check("css loading line for embedded grid", /\.mcapp-loading\{/.test(css));
   check("css callout dashed border",
     /\.mcapp-hook,\.mcapp-callout\{border:1\.5px dashed/.test(css));
   check("css pager pills and counter",
@@ -374,16 +384,30 @@ for (const rel of ["theory/app.js", "movements/app.js", "history/app.js"]) {
   check(rel + " no old panes layout", !/mcapp-panes|mcapp-list|mcapp-detail/.test(src));
   check(rel + " escape and arrow keys",
     /Escape/.test(src) && /ArrowLeft/.test(src) && /ArrowRight/.test(src));
-  check(rel + " grid X closes app, reader X back to cards",
-    /Close the app/.test(src) && /Back to cards/.test(src) &&
+  check(rel + " embedded, no app close X, reader X back to cards",
+    /mcapp-embedded/.test(src) && !/Close the app/.test(src) &&
+    /Back to cards/.test(src) &&
     !/aria-label="Close"/.test(src) && !/aria-label", "Close"/.test(src));
-  check(rel + " overlay lifted to body above theme chrome",
-    /function liftOverlay/.test(src) &&
+  check(rel + " launch scrolls to grid, close only closes reader",
+    /function launch\(\) \{[\s\S]{0,220}scrollIntoView/.test(src) &&
+    /function close\(\) \{\s*if \(state\.view === "reader"\)/.test(src));
+  check(rel + " page scroll saved and restored around reader",
+    /window\.pageYOffset/.test(src) && /window\.scrollTo\(0, state\.(savedHomeScroll|homeScroll)\)/.test(src));
+  check(rel + " keys only handled inside app or reader",
+    /state\.view !== "reader" && !app\.contains\(/.test(src));
+  check(rel + " reader open covers app header and search",
+    /mcapp-reading/.test(src) &&
+    /state\.view === "reader"/.test(src));
+  check(rel + " search shortcut does not reveal search in reader",
+    !/state\.view === "reader"\) (returnHome|showHome)\([^)]*\);\s*(search|els\.q|els\.search)\.focus/.test(src));
+  check(rel + " reader lifted to body above theme chrome, grid restored",
+    /function liftForReader/.test(src) &&
     /document\.body\.appendChild\(app\)/.test(src) &&
-    /function restoreOverlay/.test(src));
+    /function restoreEmbedded/.test(src) &&
+    /app\.style\.position = ""/.test(src));
 }
-/* Reader X handlers return to the grid in each app, never close it;
-   Escape in the reader returns to the grid, on the grid closes. */
+/* Reader X handlers return to the embedded grid in each app;
+   Escape only acts in the reader, returning to the grid. */
 {
   const theorySrc = fs.readFileSync(path.join(ROOT, "theory/app.js"), "utf8");
   const movementsSrc = fs.readFileSync(path.join(ROOT, "movements/app.js"), "utf8");
@@ -398,21 +422,42 @@ for (const rel of ["theory/app.js", "movements/app.js", "history/app.js"]) {
   check("history reader X never closes app",
     !/els\.readerClose\.addEventListener\("click", close\)/.test(historySrc) &&
     !/els\.readerClose\.addEventListener\("click", function \(\) \{ close/.test(historySrc));
-  check("history grid X closes app",
-    /els\.close\.addEventListener\("click", function \(\) \{ close\(\); \}\)/.test(historySrc));
-  check("history overlay lifted with inline fixed top layer",
-    /function liftOverlay\(\) \{[\s\S]{0,300}app\.style\.position = "fixed"/.test(historySrc) &&
+  check("history has no grid close button",
+    !/history-close/.test(historySrc) && !/els\.close/.test(historySrc));
+  check("history reader lifted with inline fixed top layer",
+    /function liftForReader\(\) \{[\s\S]{0,300}app\.style\.position = "fixed"/.test(historySrc) &&
     /app\.style\.zIndex = "2147483000"/.test(historySrc) &&
     /document\.body\.appendChild\(app\)/.test(historySrc));
-  check("history launch and reader both lift overlay",
-    /function launch\(\) \{[\s\S]{0,200}liftOverlay\(\);/.test(historySrc) &&
-    /function openReader\(entry, list\) \{\s*liftOverlay\(\);/.test(historySrc));
-  check("history overlay classes match theory",
-    /app\.classList\.add\("mcapp-scope", "mcapp-overlay"\)/.test(historySrc) &&
-    /app\.classList\.add\("mcapp-scope", "mcapp-overlay"\)/.test(theorySrc));
+  check("history reader lifts, launch only scrolls to grid",
+    /function openReader\(entry, list\) \{[\s\S]{0,500}liftForReader\(\);/.test(historySrc) &&
+    !/function launch\(\) \{[\s\S]{0,200}liftForReader/.test(historySrc));
+  check("history embedded classes match theory",
+    /app\.classList\.add\("mcapp-scope", "mcapp-embedded"\)/.test(historySrc) &&
+    /app\.classList\.add\("mcapp-scope", "mcapp-embedded"\)/.test(theorySrc));
   for (const [name, src] of [["theory", theorySrc], ["movements", movementsSrc], ["history", historySrc]]) {
-    check(name + " escape reader to grid, grid closes app",
-      /Escape"[\s\S]{0,220}state\.view === "reader"[\s\S]{0,120}close\(\)/.test(src));
+    check(name + " escape only in reader, returns to grid",
+      /Escape" && state\.view === "reader"/.test(src));
+  }
+  /* Widget shells: brief intro, embedded grid with loading line, FAQ,
+     credit, lazy loader with version placeholder, no launch card. */
+  for (const [slug, version] of [["theory", "THEORY_VERSION"],
+      ["movements", "MOVEMENTS_VERSION"], ["history", "HISTORY_VERSION"]]) {
+    const w = fs.readFileSync(path.join(ROOT, slug + "/widget.html"), "utf8");
+    check(slug + " widget embedded grid with loading line",
+      new RegExp('id="' + slug + '-app" class="mcapp-scope mcapp-embedded"').test(w) &&
+      new RegExp('id="' + slug + '-loading"').test(w) &&
+      /Loading/.test(w));
+    check(slug + " widget has no launch card or button",
+      !/launch/i.test(w));
+    check(slug + " widget intro above grid, FAQ and credit below",
+      w.indexOf('id="' + slug + '-intro"') < w.indexOf('id="' + slug + '-app"') &&
+      w.indexOf('id="' + slug + '-app"') < w.indexOf('<details class="ac">') &&
+      w.indexOf('<details class="ac">') < w.indexOf('id="' + slug + '-credit"'));
+    check(slug + " widget lazy loader with version placeholder",
+      new RegExp("var " + version + ' = "main"').test(w) &&
+      /IntersectionObserver/.test(w) &&
+      new RegExp("observe\\(box\\)").test(w) &&
+      new RegExp(slug + "/app\\.js").test(w));
   }
 }
 

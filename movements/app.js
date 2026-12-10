@@ -2,8 +2,8 @@
    Movements live in movements/data.json in the mason-carter-apps repo and
    load lazily from jsDelivr, so the Blogger page stays a light shell.
    Shared styles live in shared/apps.css, scoped under .mcapp-scope.
-   The app opens as an overlay inside the browser window; it never uses
-   the Fullscreen API.
+   The card grid is embedded in the page; only the reader opens full
+   screen inside the browser window, never the Fullscreen API.
    Literary Movements by Mason Carter | Author (authormasoncarter.com). */
 (function () {
   "use strict";
@@ -123,8 +123,7 @@
 
   var app = document.getElementById("movements-app");
   if (!app) return;
-  app.classList.add("mcapp-scope");
-  app.classList.add("mcapp-overlay");
+  app.classList.add("mcapp-scope", "mcapp-embedded");
 
   /* Flat muted tile colours, chosen by period index. */
   var TILE_COLOURS = ["#7a8b6f", "#8a7a5b", "#6f7f8c", "#93705f",
@@ -146,8 +145,7 @@
     selected: null,
     view: "home",
     readerList: [],
-    homeScroll: 0,
-    launched: false
+    homeScroll: 0
   };
 
   function loadFavourites() {
@@ -165,7 +163,7 @@
   /* ---------- interface ----------
      Home is a card grid with period tabs, a banner and a quiet
      timeline strip. Opening a card or a timeline point replaces the
-     grid with a full height reader inside the overlay; the pager
+     grid with a full screen reader over the page; the pager
      walks the filtered results the reader was opened from. */
 
   app.innerHTML =
@@ -177,8 +175,6 @@
         '<input type="search" class="mcapp-search" id="movements-q" ' +
           'placeholder="Search movements, authors, works or themes" ' +
           'autocomplete="off" aria-label="Search movements">' +
-        '<button type="button" class="mcapp-round-btn mcapp-close" ' +
-          'id="movements-close" aria-label="Close the app" title="Close the app">&times;</button>' +
       "</div></div>" +
     '<div class="mcapp-main" id="movements-main">' +
       '<section class="mcapp-home" id="movements-home">' +
@@ -189,7 +185,7 @@
           '<p id="movements-banner-sub">From Classical Antiquity to Cli-Fi: ' +
             "schools, manifestos and the works that carry them</p>" +
           '<p class="mcapp-status" id="movements-status" role="status" ' +
-            'aria-live="polite">Opening the movements timeline...</p>' +
+            'aria-live="polite">Loading movements...</p>' +
         "</div>" +
         '<nav class="mcapp-timeline" id="movements-timeline" ' +
           'aria-label="Movements timeline"></nav>' +
@@ -242,7 +238,6 @@
     prev: document.getElementById("movements-prev"),
     next: document.getElementById("movements-next"),
     pagerCount: document.getElementById("movements-pager-count"),
-    close: document.getElementById("movements-close"),
     credit: document.getElementById("movements-app-credit")
   };
 
@@ -305,7 +300,6 @@
             state.favouritesOnly = false;
             state.period = tab;
           }
-          state.homeScroll = 0;
           refresh();
           showHome(false);
           focusEl(els.tabs.querySelector(
@@ -336,7 +330,7 @@
     if (state.loadError) {
       els.status.textContent = state.loadError;
     } else if (!state.ready) {
-      els.status.textContent = "Opening the movements timeline...";
+      els.status.textContent = "Loading movements...";
     } else {
       var n = state.results.length;
       els.status.textContent =
@@ -378,8 +372,8 @@
   function renderGrid() {
     if (!state.ready) {
       els.grid.innerHTML = state.loadError
-        ? '<div class="mcapp-empty">The movements timeline could not be ' +
-          "opened. Check your connection and launch again.</div>"
+        ? '<div class="mcapp-empty">The movements could not be ' +
+          "loaded. Check your connection and reload the page.</div>"
         : "";
       return;
     }
@@ -573,6 +567,7 @@
   }
 
   function showHome(focusCard) {
+    var wasReader = state.view === "reader";
     state.view = "home";
     els.reader.hidden = true;
     els.home.hidden = false;
@@ -580,7 +575,10 @@
     renderBanner();
     renderTimeline();
     renderGrid();
-    els.main.scrollTop = state.homeScroll;
+    if (wasReader) {
+      restoreEmbedded();
+      window.scrollTo(0, state.homeScroll);
+    }
     centreTimeline();
     if (focusCard) {
       var tile = null;
@@ -591,15 +589,16 @@
           });
       }
       focusEl(tile || els.q);
+      if (wasReader) window.scrollTo(0, state.homeScroll);
     }
   }
 
   function openReader(movement, list, savedScroll) {
-    liftOverlay();
-    app.classList.add("mcapp-open");
     if (!movement) return;
     if (savedScroll != null) state.homeScroll = savedScroll;
-    else if (state.view === "home") state.homeScroll = els.main.scrollTop;
+    else if (state.view === "home") {
+      state.homeScroll = window.pageYOffset || 0;
+    }
     state.selected = movement;
     state.readerList = (list && list.length ? list : state.results).slice();
     if (state.readerList.indexOf(movement) === -1) {
@@ -608,9 +607,13 @@
     state.view = "reader";
     els.home.hidden = true;
     els.reader.hidden = false;
+    /* Reader covers the page, app header and search bar completely. */
+    liftForReader();
+    app.classList.add("mcapp-open", "mcapp-reading");
+    document.body.classList.add("mcapp-locked");
     renderTimeline();
     renderReader();
-    els.main.scrollTop = 0;
+    els.reader.scrollTop = 0;
     focusEl(els.back);
   }
 
@@ -619,7 +622,7 @@
      in the results, then open the reader over the full timeline. */
   function openMovement(movement) {
     if (!movement) return;
-    var savedScroll = els.main.scrollTop;
+    var savedScroll = window.pageYOffset || 0;
     state.query = ""; els.q.value = "";
     state.period = "All"; state.favouritesOnly = false;
     refresh();
@@ -633,7 +636,7 @@
     state.selected = state.readerList[j];
     renderTimeline();
     renderReader();
-    els.main.scrollTop = 0;
+    els.reader.scrollTop = 0;
     if ((document.activeElement === els.prev && els.prev.disabled) ||
         (document.activeElement === els.next && els.next.disabled)) {
       focusEl(els.back);
@@ -644,16 +647,11 @@
 
   var debounce = null;
   els.q.addEventListener("input", function () {
-    if (state.view === "reader") {
-      state.homeScroll = 0;
-      showHome(false);
-    }
+    if (state.view === "reader") return;
     window.clearTimeout(debounce);
     debounce = window.setTimeout(function () {
       state.query = els.q.value.trim();
-      state.homeScroll = 0;
       refresh();
-      if (state.view === "home") els.main.scrollTop = 0;
     }, 90);
   });
 
@@ -664,12 +662,15 @@
   els.next.addEventListener("click", function () { moveReader(1); });
 
   document.addEventListener("keydown", function (e) {
-    if (!state.launched) return;
+    /* Embedded: only handle keys aimed at the app, or while the
+       full screen reader is open. Never hijack the rest of the page. */
+    if (state.view !== "reader" && !app.contains(e.target)) return;
     var tag = (e.target && e.target.tagName) || "";
     var typing = tag === "INPUT" || tag === "TEXTAREA";
     if (e.key === "/" && !typing) {
       e.preventDefault();
-      if (state.view === "reader") showHome(false);
+      /* In the reader the search bar stays covered and hidden. */
+      if (state.view === "reader") return;
       els.q.focus(); els.q.select();
     } else if (e.key === "Enter" && e.target === els.q) {
       e.preventDefault();
@@ -677,10 +678,9 @@
       state.query = els.q.value.trim();
       refresh();
       if (state.results.length) openReader(state.results[0], state.results);
-    } else if (e.key === "Escape") {
+    } else if (e.key === "Escape" && state.view === "reader") {
       e.preventDefault();
-      if (state.view === "reader") showHome(true);
-      else close();
+      showHome(true);
     } else if (state.view === "reader" && !typing &&
         !e.metaKey && !e.ctrlKey && !e.altKey &&
         (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
@@ -689,55 +689,50 @@
     }
   });
 
-  /* ---------- launch and close ----------
-     Launch opens the app as a fixed overlay covering the browser
-     viewport, inside the browser window only; it never takes over
-     the whole screen. Closing returns to the page with the session
-     (search, filters, reader, favourites) preserved. */
+  /* ---------- embedded grid, full screen reader ---------- */
 
-
-  /* Lift the overlay to <body> while open so no Blogger theme
-     ancestor (header, icon rail, post wrapper) can trap it in a
-     stacking context below the site top bar. Restored on close. */
+  /* Only the reader goes full screen. Lift the app node to <body>
+     while reading so no Blogger theme ancestor (header, icon rail,
+     post wrapper) can trap the reader in a stacking context below
+     the site top bar. The embedded grid is restored on return. */
   var appPlaceholder = null;
-  function liftOverlay() {
+  function liftForReader() {
     app.style.position = "fixed";
     app.style.inset = "0";
     app.style.zIndex = "2147483000";
     if (app.parentNode !== document.body) {
       if (!appPlaceholder) {
-        appPlaceholder = document.createComment("mcapp-overlay-home");
+        appPlaceholder = document.createComment("mcapp-embedded-home");
       }
       if (app.parentNode) app.parentNode.insertBefore(appPlaceholder, app);
       document.body.appendChild(app);
     }
   }
-  function restoreOverlay() {
+  function restoreEmbedded() {
+    app.classList.remove("mcapp-open", "mcapp-reading");
+    document.body.classList.remove("mcapp-locked");
+    app.style.position = "";
+    app.style.inset = "";
+    app.style.zIndex = "";
     if (appPlaceholder && appPlaceholder.parentNode) {
       appPlaceholder.parentNode.insertBefore(app, appPlaceholder);
       appPlaceholder.parentNode.removeChild(appPlaceholder);
     }
   }
 
+  /* Compatibility: launch scrolls to the embedded grid (closing the
+     reader first if it is open); close only closes the reader. The
+     grid itself is part of the page and is never dismissed. */
   function launch() {
-    state.launched = true;
-    liftOverlay();
-    app.classList.add("mcapp-open");
-    document.body.classList.add("mcapp-locked");
-    window.setTimeout(function () { els.q.focus(); }, 60);
+    if (state.view === "reader") showHome(false);
+    if (app.scrollIntoView) app.scrollIntoView();
   }
 
   function close() {
-    state.launched = false;
-    app.classList.remove("mcapp-open");
-    document.body.classList.remove("mcapp-locked");
-    restoreOverlay();
-    var btn = document.getElementById("movements-launch-btn");
-    if (btn) btn.focus();
+    if (state.view === "reader") showHome(true);
   }
 
-  els.close.addEventListener("click", close);
-  /* Reader X returns to the card grid; only the grid X closes the app. */
+  /* Reader X returns to the embedded card grid. */
   els.readerClose.addEventListener("click", function () { showHome(true); });
 
   window.MovementsApp = {
@@ -780,20 +775,13 @@
       state.ready = true;
       applyCredit(data._meta);
       refresh();
-      if (window.__movementsSetLaunchLoading) window.__movementsSetLaunchLoading(false);
-      if (window.__movementsLaunchQueued) {
-        window.__movementsLaunchQueued = false;
-        launch();
-      }
     })
     .catch(function () {
       state.ready = false;
-      state.loadError = "The movements timeline could not be opened. " +
-        "Check your connection and launch again; the introduction and FAQ " +
-        "on the page still work.";
+      state.loadError = "The movements could not be loaded. " +
+        "Check your connection and reload the page; the introduction " +
+        "and FAQ on the page still work.";
       renderBanner();
       renderGrid();
-      if (window.__movementsSetLaunchLoading) window.__movementsSetLaunchLoading(false);
-      window.__movementsLaunchQueued = false;
     });
 })();

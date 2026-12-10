@@ -1,39 +1,22 @@
-<!-- Critical Literary Theory: page introduction and launch card for Blogger.
-     The engine, shared styles and theory data live in the mason-carter-apps
-     GitHub repo and load lazily from jsDelivr when the launch card approaches
-     the screen, so the page stays light and launching feels instant. The app
-     itself opens full screen within the browser window.
+<!-- Critical Literary Theory: embedded app shell for Blogger.
+     Brief introduction, then the card grid embedded in the page, then FAQ.
+     The engine, shared styles and data live in the mason-carter-apps
+     GitHub repo and load lazily from jsDelivr when the grid approaches
+     the screen. Clicking a card opens the reader full screen within the
+     browser window; its X returns to the embedded grid. There is no
+     opening step and no app close button.
      To pin a release, change THEORY_VERSION below from main to a tag or commit. -->
 <style>
-#theory-intro,#theory-launch-card{max-width:980px;margin:0 auto;color:#33404d;
+#theory-intro{max-width:980px;margin:0 auto;color:#33404d;
   font-family:Georgia,"Times New Roman",serif}
 #theory-intro .theory-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;
   color:#9a5b13;font-family:Verdana,Geneva,sans-serif;font-weight:700}
 #theory-intro h2{margin:4px 0 2px;font-size:34px;line-height:1.1;color:#263238}
 #theory-intro .theory-subtitle{margin:0 0 12px;font-size:18px;color:#7a3b2e;font-style:italic}
-#theory-intro p{line-height:1.6;margin:0 0 12px;max-width:68ch}
-#theory-intro ul{line-height:1.6;margin:0 0 16px;padding-left:22px;max-width:68ch}
-#theory-launch-card{box-sizing:border-box;text-align:center;margin-bottom:18px;
-  background:linear-gradient(180deg,#fffdf6,#f8f3e6);border:1px solid #dcd0b8;
-  border-radius:16px;padding:26px 22px 28px;box-shadow:0 10px 34px rgba(94,72,40,.14)}
-#theory-launch-card .theory-launch-icon{width:118px;margin:0 auto}
-#theory-launch-card .theory-launch-icon svg{width:100%;height:auto;display:block}
-#theory-launch-card h3{margin:8px 0 4px;font-size:24px;color:#263238}
-#theory-launch-card .theory-launch-note{margin:0 auto 16px;max-width:52ch;line-height:1.55;color:#5d6b78}
-#theory-launch-btn{font-family:Verdana,Geneva,sans-serif;font-size:16px;font-weight:700;
-  cursor:pointer;border:1px solid #9a5b13;border-radius:999px;padding:14px 28px;
-  background:#9a5b13;color:#fffdf6;box-shadow:0 6px 18px rgba(154,91,19,.35);
-  transition:transform .15s ease,background .15s ease}
-#theory-launch-btn:hover{background:#7a3b2e;transform:translateY(-2px)}
-#theory-launch-btn:disabled{cursor:wait;opacity:.75;transform:none}
-#theory-launch-btn svg{vertical-align:-3px;margin-right:8px}
-#theory-launch-card .theory-launch-small{margin:12px 0 0;font-size:13px;color:#5d6b78;
-  font-family:Verdana,Geneva,sans-serif}
-#theory-launch-status{margin:10px 0 0;font-size:13.5px;color:#7a3b2e;min-height:18px}
+#theory-intro p{line-height:1.6;margin:0 0 16px;max-width:68ch}
+#theory-app{max-width:1180px}
 @media (max-width:760px){
   #theory-intro h2{font-size:27px}
-  #theory-launch-card .theory-launch-icon{width:92px}
-  #theory-launch-btn{font-size:15px;padding:13px 20px}
 }
 </style>
 
@@ -41,73 +24,16 @@
   <div class="theory-kicker">Theory shelf</div>
   <h2>Critical Literary Theory</h2>
   <p class="theory-subtitle">40 approaches, from formalism to social ecology and the blue humanities, explained plainly</p>
-  <p>Every literature course eventually asks the same unsettling question: not only what a
-  text means, but how you are reading it, and why that way of reading should be trusted.
-  Formalism, feminism, postcolonial criticism, ecocriticism and their many rivals each answer
-  differently, and each makes some features of a text blaze into view while leaving others
-  in shadow. This shelf sets the approaches side by side so you can compare them honestly.</p>
-  <p>Each entry gives an overview, the core questions the approach asks, its key thinkers with
-  real works and dates, its strengths and limitations, a step by step method for applying it,
-  and a worked example on a named text. Search by theory, thinker or key term, filter by
-  family, and keep a favourites shelf of the approaches your course keeps demanding.</p>
-  <ul>
-    <li><strong>Formalist:</strong> formalism, New Criticism and Russian formalism, where the
-    making of the text is the meaning.</li>
-    <li><strong>Structural:</strong> structuralism, deconstruction, narratology, semiotics and
-    Bakhtinian dialogism, the systems beneath the surface.</li>
-    <li><strong>Political and identity:</strong> Marxist, feminist, postcolonial, queer,
-    disability and critical race approaches, where power and the body come into focus.</li>
-    <li><strong>Reader and environment:</strong> reader response, hermeneutics, cognitive
-    poetics, ecocriticism, animal studies and the blue humanities.</li>
-    <li><strong>New directions:</strong> affect theory, postcritique, digital humanities and
-    book history, the questions the field is asking now.</li>
-  </ul>
-  <p>Free, with no sign up. Launch it below and keep it open beside your essay.</p>
+  <p>Each card below is one approach: its overview, core questions, key thinkers
+  with their terms defined, strengths, limitations, a step by step method and a worked
+  example. Search by theory, thinker or key term, or filter by family. Click a card to
+  read it full screen; the X brings you back here. Free, with no sign up.</p>
 </div>
 
-<div id="theory-launch-card">
-  <div class="theory-launch-icon" aria-hidden="true">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-label="Balanced scales between two columns">
-      <ellipse cx="100" cy="148" rx="74" ry="8" fill="#2e2620" opacity="0.16"/>
-      <g fill="#dcd0b8">
-        <rect x="18" y="34" width="18" height="102" rx="3"/>
-        <rect x="164" y="34" width="18" height="102" rx="3"/>
-      </g>
-      <g stroke="#b9a888" stroke-width="3" stroke-linecap="round">
-        <path d="M24 44 L24 126"/><path d="M30 44 L30 126"/>
-        <path d="M170 44 L170 126"/><path d="M176 44 L176 126"/>
-      </g>
-      <g fill="#9a5b13">
-        <rect x="12" y="24" width="30" height="9" rx="3"/>
-        <rect x="158" y="24" width="30" height="9" rx="3"/>
-        <rect x="12" y="136" width="30" height="9" rx="3"/>
-        <rect x="158" y="136" width="30" height="9" rx="3"/>
-      </g>
-      <path d="M100 22 L100 132" stroke="#7a3b2e" stroke-width="6" stroke-linecap="round"/>
-      <circle cx="100" cy="18" r="8" fill="#9a5b13"/>
-      <path d="M52 40 L148 40" stroke="#7a3b2e" stroke-width="6" stroke-linecap="round"/>
-      <g stroke="#5d6b78" stroke-width="3" stroke-linecap="round">
-        <path d="M52 40 L36 78"/><path d="M52 40 L68 78"/>
-        <path d="M148 40 L132 78"/><path d="M148 40 L164 78"/>
-      </g>
-      <path d="M30 78 C38 96 66 96 74 78 Z" fill="#9a5b13"/>
-      <path d="M126 78 C134 96 162 96 170 78 Z" fill="#9a5b13"/>
-      <path d="M78 140 L122 140 L114 128 L86 128 Z" fill="#7a3b2e"/>
-      <rect x="70" y="140" width="60" height="8" rx="3" fill="#9a5b13"/>
-    </svg>
-  </div>
-  <h3>Many lenses, one text.</h3>
-  <p class="theory-launch-note">Critical Literary Theory opens full screen within your browser
-  window. Close it whenever you like; your search, your place and your favourites will still
-  be there when you return.</p>
-  <button type="button" id="theory-launch-btn"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L12 18" stroke="#fffdf6" stroke-width="2.2" stroke-linecap="round"/><path d="M4 6 L20 6" stroke="#fffdf6" stroke-width="2.2" stroke-linecap="round"/><path d="M4 6 L1.8 12 L6.2 12 Z" fill="#fffdf6"/><path d="M20 6 L17.8 12 L22.2 12 Z" fill="#fffdf6"/><path d="M7 21 L17 21 L14.5 18 L9.5 18 Z" fill="#fffdf6"/></svg><span id="theory-launch-btn-text">Launch Critical Literary Theory</span></button>
-  <p class="theory-launch-small">Free &middot; No sign up &middot; 40 approaches with worked examples</p>
-  <p id="theory-launch-status" role="status"></p>
-  <noscript><p>Critical Literary Theory needs JavaScript to search its approaches. Please enable
-  it, or browse the study guides on this site instead.</p></noscript>
+<div id="theory-app" class="mcapp-scope mcapp-embedded">
+  <p class="mcapp-loading" id="theory-loading" role="status">Loading approaches...</p>
+  <noscript><p class="mcapp-loading">Critical Literary Theory needs JavaScript to search its approaches. Please enable it, or browse the study guides on this site instead.</p></noscript>
 </div>
-
-<div id="theory-app" class="mcapp-scope"></div>
 
 <details class="ac">
   <summary>What does Critical Literary Theory cover?</summary>
@@ -151,17 +77,9 @@ Critical Literary Theory by <a href="https://www.authormasoncarter.com">Mason Ca
   var THEORY_VERSION = "main";
   window.THEORY_VERSION = THEORY_VERSION;
   var BASE = "https://cdn.jsdelivr.net/gh/Mushahid7734/mason-carter-apps@" + THEORY_VERSION + "/";
-  var card = document.getElementById("theory-launch-card");
-  var btn = document.getElementById("theory-launch-btn");
-  var btnText = document.getElementById("theory-launch-btn-text");
-  var status = document.getElementById("theory-launch-status");
-  if (!card || !btn) return;
+  var box = document.getElementById("theory-app");
+  if (!box) return;
   var started = false;
-
-  window.__theorySetLaunchLoading = function (loading) {
-    btn.disabled = !!loading;
-    btnText.textContent = loading ? "Opening the theory shelf..." : "Launch Critical Literary Theory";
-  };
 
   function load() {
     if (started) return;
@@ -175,35 +93,24 @@ Critical Literary Theory by <a href="https://www.authormasoncarter.com">Mason Ca
     js.async = true;
     js.onerror = function () {
       started = false;
-      window.__theoryLaunchQueued = false;
-      window.__theorySetLaunchLoading(false);
-      status.textContent = "Critical Literary Theory could not be loaded. Check your connection and try again.";
+      var loading = document.getElementById("theory-loading");
+      if (loading) {
+        loading.textContent = "Critical Literary Theory could not be loaded. " +
+          "Check your connection and reload the page.";
+      }
     };
     document.body.appendChild(js);
   }
 
-  btn.addEventListener("click", function () {
-    status.textContent = "";
-    if (window.TheoryApp && window.TheoryApp.isReady()) {
-      window.TheoryApp.launch();
-      return;
-    }
-    /* Assets not ready yet: queue the launch, show it on the button, and
-       app.js opens the app the moment the theory data has loaded. */
-    window.__theoryLaunchQueued = true;
-    window.__theorySetLaunchLoading(true);
-    load();
-  });
-
-  /* Warm the assets as the card approaches the screen so launch is instant. */
+  /* Load the engine and data as the embedded grid approaches the
+     screen, so the page stays light until the app is nearly visible. */
   if ("IntersectionObserver" in window) {
     var observer = new IntersectionObserver(function (entries) {
       if (entries[0].isIntersecting) { observer.disconnect(); load(); }
     }, { rootMargin: "400px" });
-    observer.observe(card);
+    observer.observe(box);
   } else {
     load();
   }
-  card.addEventListener("pointerdown", load, { once: true });
 })();
 </script>

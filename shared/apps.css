@@ -1,7 +1,9 @@
 /* Mason Carter study apps: shared design system.
-   Pattern: card grid first, click a card and a calm reader opens in
-   place of the grid, inside the browser window. Cream ground, slate
-   ink, flat muted colour bands on cards, serif headings, no gradients.
+   Pattern: the card grid is embedded in the page, under a brief
+   introduction and above the FAQ. Clicking a card opens a calm
+   reader full screen over everything, inside the browser window;
+   its X returns to the embedded grid. Cream ground, slate ink,
+   flat muted colour bands on cards, serif headings, no gradients.
    Scoped under .mcapp-scope so it never leaks into the Blogger theme.
    Apps by Mason Carter | Author (authormasoncarter.com). */
 
@@ -15,17 +17,25 @@
 }
 .mcapp-scope *,.mcapp-scope *::before,.mcapp-scope *::after{box-sizing:border-box}
 
-/* Overlay: full viewport inside the browser window, never the
-   Fullscreen API. Cream ground edge to edge. The very high z-index
-   keeps the app and its reader above the Blogger theme top bar and
-   icon rail; app.js also lifts the overlay node to <body> on launch
-   so no theme ancestor stacking context can trap it below them. */
-.mcapp-overlay{position:fixed; inset:0; z-index:2147483000; display:none;
-  background:var(--mc-ground); overflow:hidden}
-.mcapp-overlay.mcapp-open{display:flex; flex-direction:column}
+/* Embedded grid: a panel in the normal page flow. It never covers
+   the site top bar; the page scrolls around it as usual. Only the
+   reader goes full screen: while reading, app.js lifts the app
+   node to <body> and adds .mcapp-open, and the very high z-index
+   keeps the reader above the Blogger theme top bar and icon rail,
+   with no theme ancestor stacking context to trap it below them.
+   Never the Fullscreen API. */
+.mcapp-embedded{position:relative; display:block;
+  background:var(--mc-ground); border:1px solid var(--mc-line-warm);
+  border-radius:18px; overflow:hidden; margin:0 auto 22px}
+.mcapp-scope.mcapp-open{position:fixed; inset:0; z-index:2147483000;
+  background:var(--mc-ground); overflow:hidden; border:none;
+  border-radius:0; margin:0}
 body.mcapp-locked{overflow:hidden}
+.mcapp-loading{margin:0; padding:34px 24px; text-align:center;
+  color:var(--mc-muted); line-height:1.6}
 
-/* Header band: brand pill left, pill search and circular close right. */
+/* Header band inside the embed: brand pill left, pill search right.
+   There is no app close button; the grid lives on the page. */
 .mcapp-head{display:flex; align-items:center; gap:14px; flex:0 0 auto;
   padding:12px 20px; background:var(--mc-paper);
   border-bottom:1px solid var(--mc-line-warm)}
@@ -57,11 +67,23 @@ body.mcapp-locked{overflow:hidden}
 .mcapp-round-btn.mcapp-on{background:var(--mc-teal); border-color:var(--mc-teal);
   color:var(--mc-paper)}
 
-/* Scrolling main area holds home (tabs, banner, grid) or reader. */
-.mcapp-main{flex:1 1 auto; overflow-y:auto; min-height:0;
-  -webkit-overflow-scrolling:touch}
+/* Main area holds home (tabs, banner, grid) or reader. Embedded,
+   it flows with the page; only the reader scrolls on its own. */
+.mcapp-main{display:block}
 .mcapp-home{max-width:1180px; margin:0 auto; padding:16px 20px 28px}
 .mcapp-reader[hidden],.mcapp-home[hidden]{display:none}
+
+/* Reader open: only the reader is on screen. It is a fixed,
+   full width, full height surface over the app header, so the
+   brand and search bar are covered and hidden,
+   along with the tabs, banner, timeline and grid. The reading
+   column inside stays centred (see .mcapp-card). */
+.mcapp-scope.mcapp-reading .mcapp-head,
+.mcapp-scope.mcapp-reading .mcapp-home{display:none}
+.mcapp-reader:not([hidden]){position:fixed; inset:0; width:100%;
+  height:100%; height:100dvh; z-index:2147483000; overflow-y:auto;
+  overflow-x:hidden; background:var(--mc-ground);
+  overscroll-behavior:contain; -webkit-overflow-scrolling:touch}
 
 /* Category tabs: one scrolling row, white with a warm border,
    active tab pale amber with a stronger border. */
@@ -249,6 +271,7 @@ a.mcapp-tag:hover{border-color:var(--mc-accent)}
   .mcapp-brand small{display:none}
   .mcapp-search{padding:10px 14px}
   .mcapp-round-btn{width:40px; height:40px}
+  .mcapp-embedded{border-radius:14px}
   .mcapp-home{padding:12px 14px 24px}
   .mcapp-banner{padding:16px 18px 13px; margin-bottom:14px}
   .mcapp-banner h3{font-size:23px}
@@ -260,6 +283,7 @@ a.mcapp-tag:hover{border-color:var(--mc-accent)}
   .mcapp-tile-body strong{font-size:16px}
   .mcapp-tile-rule{margin:8px 0}
   .mcapp-badge{font-size:10.5px; padding:2px 8px}
+  .mcapp-reader:not([hidden]){inset:0; width:100%; height:100dvh}
   .mcapp-reader-head{padding:9px 14px}
   .mcapp-reader-brand{font-size:13.5px}
   .mcapp-reader-actions{gap:7px}
@@ -279,6 +303,7 @@ a.mcapp-tag:hover{border-color:var(--mc-accent)}
 @media print{
   .mcapp-head,.mcapp-tabs,.mcapp-banner,.mcapp-timeline,.mcapp-grid,
   .mcapp-reader-head,.mcapp-pager{display:none}
-  .mcapp-overlay{position:static; overflow:visible}
-  .mcapp-main{overflow:visible}
+  .mcapp-embedded,.mcapp-scope.mcapp-open{position:static; overflow:visible}
+  .mcapp-reader:not([hidden]){position:static; width:auto; height:auto;
+    overflow:visible}
 }

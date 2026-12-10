@@ -1,8 +1,9 @@
 /* Critical Literary Theory: engine and interface.
    Theories live in theory/data.json in the mason-carter-apps repo and load
-   lazily from jsDelivr, so the Blogger page stays a light shell. The app
-   opens as an overlay full screen within the browser window; it never uses
-   the Fullscreen API. Scoped under #theory-app with shared mcapp classes.
+   lazily from jsDelivr when the embedded grid approaches the screen, so
+   the Blogger page stays light. The card grid is embedded in the page;
+   only the reader opens full screen within the browser window, and it
+   never uses the Fullscreen API. Scoped under #theory-app, shared classes.
    Critical Literary Theory by Mason Carter | Author (authormasoncarter.com). */
 (function () {
   "use strict";
@@ -204,9 +205,7 @@
     }
   }
 
-  app.classList.add("mcapp-scope", "mcapp-overlay");
-  app.setAttribute("role", "dialog");
-  app.setAttribute("aria-modal", "true");
+  app.classList.add("mcapp-scope", "mcapp-embedded");
   app.setAttribute("aria-label", "Critical Literary Theory");
   app.innerHTML = "";
 
@@ -222,12 +221,7 @@
   search.type = "search";
   search.placeholder = "Search theories, thinkers, key terms...";
   search.setAttribute("aria-label", "Search theories, thinkers and key terms");
-  var closeBtn = el("button", "mcapp-round-btn mcapp-close", "×");
-  closeBtn.type = "button";
-  closeBtn.setAttribute("aria-label", "Close the app");
-  closeBtn.title = "Close the app";
   headActions.appendChild(search);
-  headActions.appendChild(closeBtn);
   head.appendChild(brand);
   head.appendChild(headActions);
 
@@ -324,6 +318,8 @@
   function syncView() {
     home.hidden = state.view !== "home";
     reader.hidden = state.view !== "reader";
+    /* Reader covers the app header and search bar completely. */
+    app.classList.toggle("mcapp-reading", state.view === "reader");
   }
 
   function renderTabs() {
@@ -362,7 +358,6 @@
     for (var i = 0; i < nodes.length; i++) {
       if (nodes[i].getAttribute("data-tab") === label) {
         safeFocus(nodes[i]);
-        main.scrollTop = 0;
         return;
       }
     }
@@ -657,30 +652,37 @@
   /* ---------- navigation ---------- */
 
   function openReader(theory) {
-    liftOverlay();
-    app.classList.add("mcapp-open");
     if (!theory) return;
-    if (state.view === "home") state.savedHomeScroll = main.scrollTop;
+    if (state.view === "home") {
+      state.savedHomeScroll = window.pageYOffset || 0;
+    }
     state.originName = theory.name;
     state.readerList = state.results.indexOf(theory) !== -1
       ? state.results.slice()
       : [theory];
     state.selected = theory;
     state.view = "reader";
+    state.open = true;
+    liftForReader();
+    app.classList.add("mcapp-open");
+    document.body.classList.add("mcapp-locked");
     resetCopyBtn();
     syncView();
     renderReader();
-    main.scrollTop = 0;
+    reader.scrollTop = 0;
     safeFocus(backBtn);
-    main.scrollTop = 0;
+    reader.scrollTop = 0;
   }
 
   function returnHome(focusCard) {
+    var wasReader = state.view === "reader";
     computeResults();
     renderHome();
     state.view = "home";
+    state.open = false;
     syncView();
-    main.scrollTop = state.savedHomeScroll;
+    if (wasReader) restoreEmbedded();
+    if (wasReader) window.scrollTo(0, state.savedHomeScroll);
     if (focusCard) {
       var tiles = grid.querySelectorAll(".mcapp-tile");
       var target = null;
@@ -691,7 +693,7 @@
         if (state.selected && name === state.selected.name) fallback = tiles[i];
       }
       safeFocus(target || fallback || search);
-      main.scrollTop = state.savedHomeScroll;
+      if (wasReader) window.scrollTo(0, state.savedHomeScroll);
     }
   }
 
@@ -701,11 +703,9 @@
     state.selected = null;
     state.readerList = [];
     state.originName = null;
-    state.savedHomeScroll = 0;
     computeResults();
     renderHome();
     syncView();
-    main.scrollTop = 0;
   }
 
   function moveReader(delta) {
@@ -716,10 +716,10 @@
     state.selected = state.readerList[next];
     resetCopyBtn();
     renderReader();
-    main.scrollTop = 0;
+    reader.scrollTop = 0;
     if (active === prevBtn && prevBtn.disabled) safeFocus(nextBtn);
     if (active === nextBtn && nextBtn.disabled) safeFocus(prevBtn);
-    main.scrollTop = 0;
+    reader.scrollTop = 0;
   }
 
   function toggleFavourite(name) {
@@ -780,59 +780,49 @@
     document.body.removeChild(area);
   }
 
-  /* ---------- open and close ---------- */
+  /* ---------- embedded grid, full screen reader ---------- */
 
-  /* Lift the overlay to <body> while open so no Blogger theme
-     ancestor (header, icon rail, post wrapper) can trap it in a
-     stacking context below the site top bar. Restored on close. */
+  /* Only the reader goes full screen. Lift the app node to <body>
+     while reading so no Blogger theme ancestor (header, icon rail,
+     post wrapper) can trap the reader in a stacking context below
+     the site top bar. The embedded grid is restored on return. */
   var appPlaceholder = null;
-  function liftOverlay() {
+  function liftForReader() {
     app.style.position = "fixed";
     app.style.inset = "0";
     app.style.zIndex = "2147483000";
     if (app.parentNode !== document.body) {
       if (!appPlaceholder) {
-        appPlaceholder = document.createComment("mcapp-overlay-home");
+        appPlaceholder = document.createComment("mcapp-embedded-home");
       }
       if (app.parentNode) app.parentNode.insertBefore(appPlaceholder, app);
       document.body.appendChild(app);
     }
   }
-  function restoreOverlay() {
+  function restoreEmbedded() {
+    app.classList.remove("mcapp-open", "mcapp-reading");
+    document.body.classList.remove("mcapp-locked");
+    app.style.position = "";
+    app.style.inset = "";
+    app.style.zIndex = "";
     if (appPlaceholder && appPlaceholder.parentNode) {
       appPlaceholder.parentNode.insertBefore(app, appPlaceholder);
       appPlaceholder.parentNode.removeChild(appPlaceholder);
     }
   }
 
+  /* Compatibility: launch scrolls to the embedded grid (closing the
+     reader first if it is open); close only closes the reader. The
+     grid itself is part of the page and is never dismissed. */
   function launch() {
-    if (!state.ready) {
-      window.__theoryLaunchQueued = true;
-      if (typeof window.__theorySetLaunchLoading === "function") {
-        window.__theorySetLaunchLoading(true);
-      }
-      return;
-    }
-    state.open = true;
-    liftOverlay();
-    app.classList.add("mcapp-open");
-    document.body.classList.add("mcapp-locked");
-    if (typeof window.__theorySetLaunchLoading === "function") {
-      window.__theorySetLaunchLoading(false);
-    }
-    /* Session preserved: query, filters, view and favourites are
-       left exactly as they were when the app was last closed. */
-    search.focus();
+    if (state.view === "reader") returnHome(false);
+    if (app.scrollIntoView) app.scrollIntoView();
   }
 
   function close() {
-    state.open = false;
-    app.classList.remove("mcapp-open");
-    document.body.classList.remove("mcapp-locked");
-    restoreOverlay();
+    if (state.view === "reader") returnHome(true);
   }
 
-  closeBtn.addEventListener("click", close);
   backBtn.addEventListener("click", function () { returnHome(true); });
   readerCloseBtn.addEventListener("click", function () { returnHome(true); });
   favBtn.addEventListener("click", function () {
@@ -845,23 +835,22 @@
   nextBtn.addEventListener("click", function () { moveReader(1); });
 
   search.addEventListener("input", function () {
+    if (state.view === "reader") return;
     state.query = search.value;
     applyFilter();
   });
 
   document.addEventListener("keydown", function (event) {
-    if (!state.open) return;
+    /* Embedded: only handle keys aimed at the app, or while the
+       full screen reader is open. Never hijack the rest of the page. */
+    if (state.view !== "reader" && !app.contains(event.target)) return;
     var target = event.target;
     var typing = target && (target.tagName === "INPUT" ||
       target.tagName === "TEXTAREA" || target.isContentEditable);
 
-    if (event.key === "Escape") {
+    if (event.key === "Escape" && state.view === "reader") {
       event.preventDefault();
-      if (state.view === "reader") {
-        returnHome(true);
-      } else {
-        close();
-      }
+      returnHome(true);
       return;
     }
 
@@ -875,7 +864,8 @@
 
     if (event.key === "/" && !typing) {
       event.preventDefault();
-      if (state.view === "reader") returnHome(false);
+      /* In the reader the search bar stays covered and hidden. */
+      if (state.view === "reader") return;
       search.focus();
       search.select();
       return;
@@ -915,27 +905,11 @@
       computeResults();
       renderHome();
       syncView();
-      if (typeof window.__theorySetLaunchLoading === "function") {
-        window.__theorySetLaunchLoading(false);
-      }
-      if (window.__theoryLaunchQueued) {
-        window.__theoryLaunchQueued = false;
-        launch();
-      }
     })
     .catch(function () {
       state.loadError = true;
       status.textContent =
         "The approaches could not be loaded. Check your connection and try again.";
       renderHome();
-      if (typeof window.__theorySetLaunchLoading === "function") {
-        window.__theorySetLaunchLoading(false);
-      }
-      window.__theoryLaunchQueued = false;
-      var statusEl = document.getElementById("theory-launch-status");
-      if (statusEl) {
-        statusEl.textContent =
-          "Critical Literary Theory could not be loaded. Check your connection and try again.";
-      }
     });
 })();

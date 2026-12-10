@@ -1,9 +1,9 @@
 /* History of English Literature: engine and interface.
    Data lives in data.json in the mason-carter-apps repo and loads lazily
    from jsDelivr, so the Blogger page stays a light shell. Scoped under
-   #history-app, using the shared mcapp design system. The home view is a
-   card grid of periods with age tabs; opening a card replaces the grid
-   with a full-screen reader.
+   #history-app, using the shared mcapp design system. The card grid of
+   periods with age tabs is embedded in the page; opening a card opens
+   a full screen reader over everything, and its X returns to the grid.
    History of English Literature by Mason Carter | Author (authormasoncarter.com). */
 (function () {
   "use strict";
@@ -128,8 +128,7 @@
     selected: null,
     readerList: [],
     view: "home",
-    homeScroll: 0,
-    launched: false
+    homeScroll: 0
   };
 
   function esc(s) {
@@ -156,7 +155,7 @@
 
   /* ---------- skeleton ---------- */
 
-  app.classList.add("mcapp-scope", "mcapp-overlay");
+  app.classList.add("mcapp-scope", "mcapp-embedded");
   app.innerHTML =
     '<div class="mcapp-head">' +
       '<div class="mcapp-brand">' +
@@ -167,8 +166,6 @@
       '<div class="mcapp-head-actions">' +
         '<input type="search" class="mcapp-search" id="history-search" ' +
           'placeholder="Search writers, works, periods or ages" aria-label="Search the history">' +
-        '<button type="button" class="mcapp-round-btn mcapp-close" id="history-close" ' +
-          'aria-label="Close the app" title="Close the app">×</button>' +
       "</div>" +
     "</div>" +
     '<div class="mcapp-main" id="history-main">' +
@@ -220,7 +217,6 @@
     empty: document.getElementById("history-empty"),
     credit: document.getElementById("history-credit-footer"),
     search: document.getElementById("history-search"),
-    close: document.getElementById("history-close"),
     article: document.getElementById("history-reader-article"),
     back: document.getElementById("history-back"),
     fav: document.getElementById("history-fav"),
@@ -435,10 +431,10 @@
   /* ---------- view changes ---------- */
 
   function openReader(entry, list) {
-    liftOverlay();
-    app.classList.add("mcapp-open");
     if (!entry) return;
-    if (state.view === "home") state.homeScroll = els.main.scrollTop;
+    if (state.view === "home") {
+      state.homeScroll = window.pageYOffset || 0;
+    }
     state.selected = entry;
     state.readerList = (list && list.indexOf(entry) !== -1)
       ? list.slice()
@@ -447,16 +443,24 @@
     renderReader();
     els.home.hidden = true;
     els.reader.hidden = false;
-    els.main.scrollTop = 0;
+    /* Reader covers the page, app header and search bar completely. */
+    liftForReader();
+    app.classList.add("mcapp-open", "mcapp-reading");
+    document.body.classList.add("mcapp-locked");
+    els.reader.scrollTop = 0;
     els.back.focus();
   }
 
   function showHome(restoreScroll, focusCard) {
+    var wasReader = state.view === "reader";
     state.view = "home";
     els.reader.hidden = true;
     els.home.hidden = false;
     renderHome();
-    els.main.scrollTop = restoreScroll ? state.homeScroll : 0;
+    if (wasReader) {
+      restoreEmbedded();
+      if (restoreScroll) window.scrollTo(0, state.homeScroll);
+    }
     if (focusCard) {
       var card = state.selected && els.grid.querySelector(
         '[data-period="' + state.selected.name.replace(/"/g, '\\"') + '"]');
@@ -465,6 +469,9 @@
       if (target) {
         try { target.focus({ preventScroll: true }); }
         catch (e) { target.focus(); }
+      }
+      if (wasReader && restoreScroll) {
+        window.scrollTo(0, state.homeScroll);
       }
     }
   }
@@ -479,7 +486,7 @@
     if (!next) return;
     state.selected = next;
     renderReader();
-    els.main.scrollTop = 0;
+    els.reader.scrollTop = 0;
     /* Keep focus usable when the pager button just used reaches an end. */
     if (document.activeElement === els.prev && els.prev.disabled) els.next.focus();
     else if (document.activeElement === els.next && els.next.disabled) els.prev.focus();
@@ -557,8 +564,7 @@
 
   /* ---------- events ---------- */
 
-  els.close.addEventListener("click", function () { close(); });
-  /* Reader X returns to the card grid; only the grid X closes the app. */
+  /* Reader X returns to the embedded card grid. */
   els.readerClose.addEventListener("click", goBack);
   els.back.addEventListener("click", goBack);
   els.fav.addEventListener("click", toggleFavourite);
@@ -580,7 +586,6 @@
       state.ageFilter = btn.getAttribute("data-age-filter");
     }
     renderHome();
-    els.main.scrollTop = 0;
     var selector = favBtn
       ? "[data-favourites]"
       : '[data-age-filter="' + state.ageFilter.replace(/"/g, '\\"') + '"]';
@@ -594,18 +599,14 @@
   });
 
   els.search.addEventListener("input", function () {
+    if (state.view === "reader") return;
     state.query = els.search.value;
     if (state.query) {
       /* Search looks across every age, whatever tab was open. */
       state.ageFilter = "All";
       state.favouritesOnly = false;
     }
-    if (state.view === "reader") {
-      showHome(false, false);
-    } else {
-      renderHome();
-      els.main.scrollTop = 0;
-    }
+    renderHome();
   });
 
   els.search.addEventListener("keydown", function (ev) {
@@ -616,11 +617,12 @@
   });
 
   document.addEventListener("keydown", function (ev) {
-    if (!app.classList.contains("mcapp-open")) return;
-    if (ev.key === "Escape") {
+    /* Embedded: only handle keys aimed at the app, or while the
+       full screen reader is open. Never hijack the rest of the page. */
+    if (state.view !== "reader" && !app.contains(ev.target)) return;
+    if (ev.key === "Escape" && state.view === "reader") {
       ev.preventDefault();
-      if (state.view === "reader") goBack();
-      else close();
+      goBack();
       return;
     }
     if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
@@ -631,7 +633,8 @@
     if (typing) return;
     if (ev.key === "/") {
       ev.preventDefault();
-      if (state.view === "reader") showHome(true, false);
+      /* In the reader the search bar stays covered and hidden. */
+      if (state.view === "reader") return;
       els.search.focus();
     } else if (state.view === "reader" && ev.key === "ArrowLeft") {
       ev.preventDefault();
@@ -642,45 +645,47 @@
     }
   });
 
-  /* ---------- launch / close (session is preserved) ---------- */
+  /* ---------- embedded grid, full screen reader ---------- */
 
-
-  /* Lift the overlay to <body> while open so no Blogger theme
-     ancestor (header, icon rail, post wrapper) can trap it in a
-     stacking context below the site top bar. Restored on close. */
+  /* Only the reader goes full screen. Lift the app node to <body>
+     while reading so no Blogger theme ancestor (header, icon rail,
+     post wrapper) can trap the reader in a stacking context below
+     the site top bar. The embedded grid is restored on return. */
   var appPlaceholder = null;
-  function liftOverlay() {
+  function liftForReader() {
     app.style.position = "fixed";
     app.style.inset = "0";
     app.style.zIndex = "2147483000";
     if (app.parentNode !== document.body) {
       if (!appPlaceholder) {
-        appPlaceholder = document.createComment("mcapp-overlay-home");
+        appPlaceholder = document.createComment("mcapp-embedded-home");
       }
       if (app.parentNode) app.parentNode.insertBefore(appPlaceholder, app);
       document.body.appendChild(app);
     }
   }
-  function restoreOverlay() {
+  function restoreEmbedded() {
+    app.classList.remove("mcapp-open", "mcapp-reading");
+    document.body.classList.remove("mcapp-locked");
+    app.style.position = "";
+    app.style.inset = "";
+    app.style.zIndex = "";
     if (appPlaceholder && appPlaceholder.parentNode) {
       appPlaceholder.parentNode.insertBefore(app, appPlaceholder);
       appPlaceholder.parentNode.removeChild(appPlaceholder);
     }
   }
 
+  /* Compatibility: launch scrolls to the embedded grid (closing the
+     reader first if it is open); close only closes the reader. The
+     grid itself is part of the page and is never dismissed. */
   function launch() {
-    state.launched = true;
-    liftOverlay();
-    app.classList.add("mcapp-open");
-    document.body.classList.add("mcapp-locked");
-    if (window.__historySetLaunchLoading) window.__historySetLaunchLoading(false);
+    if (state.view === "reader") showHome(false, false);
+    if (app.scrollIntoView) app.scrollIntoView();
   }
 
   function close() {
-    state.launched = false;
-    app.classList.remove("mcapp-open");
-    document.body.classList.remove("mcapp-locked");
-    restoreOverlay();
+    if (state.view === "reader") goBack();
   }
 
   window.HistoryApp = {
@@ -707,20 +712,12 @@
       state.ready = true;
       renderCredit();
       renderHome();
-      if (window.__historyLaunchQueued) {
-        window.__historyLaunchQueued = false;
-        launch();
-      } else if (window.__historySetLaunchLoading) {
-        window.__historySetLaunchLoading(false);
-      }
     })
     .catch(function () {
       els.status.textContent =
-        "The history data could not be loaded. Check your connection and reopen the app.";
+        "The history data could not be loaded. Check your connection and reload the page.";
       els.empty.textContent =
-        "The history data could not be loaded. Check your connection and reopen the app.";
+        "The history data could not be loaded. Check your connection and reload the page.";
       els.empty.hidden = false;
-      if (window.__historySetLaunchLoading) window.__historySetLaunchLoading(false);
-      window.__historyLaunchQueued = false;
     });
 })();
