@@ -276,10 +276,10 @@
        once each one is published. */
     var coming = "";
     if (age.plannedArticles && age.plannedArticles.length) {
-      coming = "<h4>Coming to this site</h4>" +
-        '<p class="mcapp-deep-note">Planned articles for this age. ' +
+      coming = "<h4>More articles coming to this site</h4>" +
+        '<p class="mcapp-planned-note">Planned articles for this age. ' +
         "We will link each one here when it is published.</p>" +
-        '<ul class="mcapp-deep-dives">' + age.plannedArticles.map(function (a) {
+        '<ul class="mcapp-planned-articles">' + age.plannedArticles.map(function (a) {
           return "<li><strong>" + esc(a.title) + "</strong>" +
             (a.note ? ": " + esc(a.note) : "") + "</li>";
         }).join("") + "</ul>";

@@ -28,12 +28,18 @@
     var works = (entry.majorWorks || []).map(function (w) {
       return (w.title || "") + " " + (w.author || "");
     }).join(" ");
+    var readings = (entry.suggestedReadings || []).map(function (r) {
+      return r.title || "";
+    }).join(" ");
+    var dives = (entry.deepDives || []).map(function (d) {
+      return (d.title || "") + " " + (d.note || "");
+    }).join(" ");
     return {
       name: normalise(entry.name),
       people: normalise((entry.keyAuthors || []).join(" ") + " " + works),
       themes: normalise((entry.themes || []).join(" ") + " " +
         (entry.characteristics || []).join(" ") + " " + (entry.period || "") +
-        " " + (entry.region || "")),
+        " " + (entry.region || "") + " " + readings + " " + dives),
       body: normalise((entry.overview || "") + " " + (entry.philosophy || "") +
         " " + (entry.legacy || "") + " " + (entry.memoryHook || ""))
     };
@@ -308,6 +314,13 @@
     var characteristics = (m.characteristics || []).map(function (c) {
       return "<li>" + esc(c) + "</li>";
     }).join("");
+    var readings = (m.suggestedReadings || []).map(function (r) {
+      return '<li><a href="' + esc(r.url) + '">' + esc(r.title) + "</a></li>";
+    }).join("");
+    var dives = (m.deepDives || []).map(function (d) {
+      return "<li><strong>" + esc(d.title) + "</strong>" +
+        (d.note ? ": " + esc(d.note) : "") + "</li>";
+    }).join("");
     els.detail.innerHTML =
       '<button type="button" class="mcapp-back" id="movements-back">' +
         "&larr; Back to movements</button>" +
@@ -324,6 +337,16 @@
       "<h4>Major works</h4><ul>" + works + "</ul>" +
       "<h4>Themes</h4>" + tagList(m.themes) +
       "<h4>Legacy</h4><p>" + esc(m.legacy) + "</p>" +
+      (readings
+        ? "<h4>Suggested readings on this site</h4>" +
+          '<ul class="mcapp-readings">' + readings + "</ul>"
+        : "") +
+      (dives
+        ? "<h4>More articles coming to this site</h4>" +
+          '<p class="mcapp-planned-note">Planned full articles expanding this ' +
+          "entry. They will be linked here as each one is published.</p>" +
+          '<ul class="mcapp-planned-articles">' + dives + "</ul>"
+        : "") +
       '<div class="mcapp-actions">' +
         '<button type="button" class="mcapp-btn' + (fav ? " mcapp-on" : "") +
           '" id="movements-fav" aria-pressed="' + fav + '">' +
@@ -350,9 +373,13 @@
       renderTimeline(false);
     });
     document.getElementById("movements-copy").addEventListener("click", function () {
+      var readingText = (m.suggestedReadings || []).map(function (r) {
+        return r.title + ": " + r.url;
+      }).join("\n");
       var text = m.name + " (" + m.dates + ", " + m.period + ")\n" +
         m.overview + "\nMemory hook: " + m.memoryHook + "\n" +
         "Key authors: " + (m.keyAuthors || []).join(", ") + ".\n" +
+        (readingText ? "Suggested readings on this site:\n" + readingText + "\n" : "") +
         "From " + state.credit + ", " + state.site;
       var done = function () {
         els.status.textContent = "Summary copied, credit and all.";

@@ -24,17 +24,87 @@
       "region": "Greece and Rome, then the wider Mediterranean world",
       "overview": "Classical literature begins with the Greek epics attributed to Homer and develops through lyric poetry, tragedy, comedy, history, philosophy and oratory. Rome adopted and adapted Greek forms, producing epic, satire, elegy and prose that carried classical models across Europe. Its genres and myths became the shared foundation on which later Western writing repeatedly built.",
       "philosophy": "Classical writers prized order, proportion and fitness of form to subject, ideas later summarised as decorum. Literature was expected to teach as well as delight, and to examine honour, fate, civic duty and the limits of human knowledge.",
-      "characteristics": ["Epic and dramatic genres with clear formal rules", "Myth and heroic legend as subject matter", "Invocation of the Muse and elevated diction", "Choruses, soliloquies and formal speeches", "Mimesis, the imitation of action and character"],
-      "keyAuthors": ["Homer", "Sophocles", "Aristotle", "Virgil", "Ovid"],
-      "majorWorks": [
-        {"title": "Iliad", "author": "Homer", "year": -750},
-        {"title": "Oedipus Rex", "author": "Sophocles", "year": -429},
-        {"title": "Aeneid", "author": "Virgil", "year": -19},
-        {"title": "Metamorphoses", "author": "Ovid", "year": 8}
+      "characteristics": [
+        "Epic and dramatic genres with clear formal rules",
+        "Myth and heroic legend as subject matter",
+        "Invocation of the Muse and elevated diction",
+        "Choruses, soliloquies and formal speeches",
+        "Mimesis, the imitation of action and character"
       ],
-      "themes": ["Fate and free will", "Honour and glory", "Hubris", "Civic duty", "Mortality"],
+      "keyAuthors": [
+        "Homer",
+        "Sophocles",
+        "Aristotle",
+        "Virgil",
+        "Ovid"
+      ],
+      "majorWorks": [
+        {
+          "title": "Iliad",
+          "author": "Homer",
+          "year": -750
+        },
+        {
+          "title": "Oedipus Rex",
+          "author": "Sophocles",
+          "year": -429
+        },
+        {
+          "title": "Aeneid",
+          "author": "Virgil",
+          "year": -19
+        },
+        {
+          "title": "Metamorphoses",
+          "author": "Ovid",
+          "year": 8
+        }
+      ],
+      "themes": [
+        "Fate and free will",
+        "Honour and glory",
+        "Hubris",
+        "Civic duty",
+        "Mortality"
+      ],
       "legacy": "Classical genres, myths and rhetorical training shaped education for two thousand years. Renaissance humanists, neoclassicists and modernists all defined themselves by returning to, or rebelling against, these models.",
-      "memoryHook": "Greek invention, Roman transmission: the toolbox every later movement inherits."
+      "memoryHook": "Greek invention, Roman transmission: the toolbox every later movement inherits.",
+      "suggestedReadings": [
+        {
+          "title": "Oedipus Rex as a Tragedy of Fate",
+          "url": "https://www.authormasoncarter.com/2026/07/oedipus-rex-as-tragedy-of-fate-and.html"
+        },
+        {
+          "title": "Famous Dialogues from Oedipus Rex",
+          "url": "https://www.authormasoncarter.com/2026/07/famous-dialogues-from-oedipus-rex.html"
+        },
+        {
+          "title": "Prometheus Bound by Aeschylus: Summary",
+          "url": "https://www.authormasoncarter.com/2026/08/prometheus-bound-by-aeschylus-summary.html"
+        },
+        {
+          "title": "Plato's Critique of Poetry in the Republic",
+          "url": "https://www.authormasoncarter.com/2026/08/plato-critique-on-poetry-in-republic.html"
+        },
+        {
+          "title": "Epic Poetry: Definition and Characteristics",
+          "url": "https://www.authormasoncarter.com/2026/09/epic-poetry-definition-characteristics.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Classical Antiquity: Key Writers, Works and Ideas Explained",
+          "note": "A simple guide to Homer, tragedy, epic and the Greek and Roman forms later writers kept using."
+        },
+        {
+          "title": "Greek Tragedy Explained: Fate, Hubris and Catharsis",
+          "note": "What makes a tragedy, with Oedipus Rex and Prometheus Bound as clear examples."
+        },
+        {
+          "title": "Homer's Iliad and Odyssey: A Simple Guide",
+          "note": "The two great epics, their heroes, gods and lasting influence on later literature."
+        }
+      ]
     },
     {
       "name": "Medieval Allegory",
@@ -45,17 +115,83 @@
       "region": "Latin Christendom and vernacular Europe",
       "overview": "Medieval writers often told stories on two levels at once, where a journey, a garden or a battle also stood for the soul, the Church or the moral life. Personified virtues and vices, dream visions and quest romances carried doctrine and social criticism in memorable narrative form. Dante, Langland and the authors of the Romance of the Rose show allegory working at its most ambitious.",
       "philosophy": "The visible world was read as a book of signs pointing to spiritual truths, so a literal story was expected to yield moral and theological meanings. Writing served instruction and salvation as much as pleasure.",
-      "characteristics": ["Personification of virtues, vices and abstractions", "Dream visions and guided journeys", "Layered literal and spiritual meanings", "Quest structures and symbolic landscapes", "Authority drawn from scripture and classical authors"],
-      "keyAuthors": ["Boethius", "Guillaume de Lorris", "Jean de Meun", "Dante Alighieri", "William Langland"],
-      "majorWorks": [
-        {"title": "The Consolation of Philosophy", "author": "Boethius", "year": 524},
-        {"title": "Romance of the Rose", "author": "Guillaume de Lorris and Jean de Meun", "year": 1275},
-        {"title": "Divine Comedy", "author": "Dante Alighieri", "year": 1320},
-        {"title": "Piers Plowman", "author": "William Langland", "year": 1377}
+      "characteristics": [
+        "Personification of virtues, vices and abstractions",
+        "Dream visions and guided journeys",
+        "Layered literal and spiritual meanings",
+        "Quest structures and symbolic landscapes",
+        "Authority drawn from scripture and classical authors"
       ],
-      "themes": ["Salvation and sin", "Fortune and providence", "Courtly love", "Social estates and corruption", "The pilgrimage of life"],
+      "keyAuthors": [
+        "Boethius",
+        "Guillaume de Lorris",
+        "Jean de Meun",
+        "Dante Alighieri",
+        "William Langland"
+      ],
+      "majorWorks": [
+        {
+          "title": "The Consolation of Philosophy",
+          "author": "Boethius",
+          "year": 524
+        },
+        {
+          "title": "Romance of the Rose",
+          "author": "Guillaume de Lorris and Jean de Meun",
+          "year": 1275
+        },
+        {
+          "title": "Divine Comedy",
+          "author": "Dante Alighieri",
+          "year": 1320
+        },
+        {
+          "title": "Piers Plowman",
+          "author": "William Langland",
+          "year": 1377
+        }
+      ],
+      "themes": [
+        "Salvation and sin",
+        "Fortune and providence",
+        "Courtly love",
+        "Social estates and corruption",
+        "The pilgrimage of life"
+      ],
       "legacy": "Allegory survived into Spenser, Bunyan and beyond, and its habits of symbolic reading still shape fantasy, satire and political fable. Modern readers meet it whenever a story plainly means more than it says.",
-      "memoryHook": "Every road is the soul's road: the story you see carries the meaning you must decode."
+      "memoryHook": "Every road is the soul's road: the story you see carries the meaning you must decode.",
+      "suggestedReadings": [
+        {
+          "title": "Allegory: The Storytelling Trick Hiding in Plain Sight",
+          "url": "https://www.authormasoncarter.com/2026/09/allegory-storytelling-trick-hiding-in.html"
+        },
+        {
+          "title": "Geoffrey Chaucer and The Canterbury Tales",
+          "url": "https://www.authormasoncarter.com/2026/11/geoffrey-chaucer-and-canterbury-tales.html"
+        },
+        {
+          "title": "Beowulf Quiz: Old English Epic",
+          "url": "https://www.authormasoncarter.com/2026/12/beowulf-quiz-20-mcqs-on-old-english-epic.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Medieval Allegory Explained: Stories with Two Meanings",
+          "note": "How medieval writers hid moral and spiritual lessons inside journeys, gardens and battles."
+        },
+        {
+          "title": "Dante's Divine Comedy: A Simple Guide",
+          "note": "Hell, Purgatory and Paradise explained in plain words for new readers."
+        },
+        {
+          "title": "Piers Plowman and the Dream Vision Tradition",
+          "note": "Langland's poem and why medieval writers loved dream journeys."
+        }
+      ]
     },
     {
       "name": "Renaissance Humanism",
@@ -66,17 +202,83 @@
       "region": "Italy first, then northern and western Europe",
       "overview": "Humanists recovered Greek and Latin texts, studied them in their original languages and made classical learning the centre of education. Petrarch, Erasmus, More and Montaigne turned that scholarship into poetry, satire, utopian fiction and the personal essay. Printing spread their editions and arguments far beyond the courts and universities where they began.",
       "philosophy": "Humanism placed human dignity, reason and eloquence at the centre of learning, usually within a Christian frame rather than against it. The studia humanitatis, grammar, rhetoric, history, poetry and moral philosophy, were meant to form virtuous citizens.",
-      "characteristics": ["Return to classical sources in the original languages", "Philology and textual criticism", "The essay, dialogue and utopia as favoured forms", "Celebration of human dignity and potential", "Satire of scholastic pedantry and clerical abuse"],
-      "keyAuthors": ["Petrarch", "Erasmus", "Thomas More", "Michel de Montaigne", "Pico della Mirandola"],
-      "majorWorks": [
-        {"title": "Oration on the Dignity of Man", "author": "Pico della Mirandola", "year": 1486},
-        {"title": "Praise of Folly", "author": "Erasmus", "year": 1511},
-        {"title": "Utopia", "author": "Thomas More", "year": 1516},
-        {"title": "Essays", "author": "Michel de Montaigne", "year": 1580}
+      "characteristics": [
+        "Return to classical sources in the original languages",
+        "Philology and textual criticism",
+        "The essay, dialogue and utopia as favoured forms",
+        "Celebration of human dignity and potential",
+        "Satire of scholastic pedantry and clerical abuse"
       ],
-      "themes": ["Human dignity", "Education and virtue", "Reform of church and state", "Self knowledge", "The ideal commonwealth"],
+      "keyAuthors": [
+        "Petrarch",
+        "Erasmus",
+        "Thomas More",
+        "Michel de Montaigne",
+        "Pico della Mirandola"
+      ],
+      "majorWorks": [
+        {
+          "title": "Oration on the Dignity of Man",
+          "author": "Pico della Mirandola",
+          "year": 1486
+        },
+        {
+          "title": "Praise of Folly",
+          "author": "Erasmus",
+          "year": 1511
+        },
+        {
+          "title": "Utopia",
+          "author": "Thomas More",
+          "year": 1516
+        },
+        {
+          "title": "Essays",
+          "author": "Michel de Montaigne",
+          "year": 1580
+        }
+      ],
+      "themes": [
+        "Human dignity",
+        "Education and virtue",
+        "Reform of church and state",
+        "Self knowledge",
+        "The ideal commonwealth"
+      ],
       "legacy": "Humanism reshaped schooling, scholarship and the idea of the author, and fed directly into Shakespeare, the Reformation debates and later Enlightenment thought. The personal essay and the critical edition are among its lasting gifts.",
-      "memoryHook": "Back to the sources: learn Greek and Latin, and man becomes the measure again."
+      "memoryHook": "Back to the sources: learn Greek and Latin, and man becomes the measure again.",
+      "suggestedReadings": [
+        {
+          "title": "Francis Bacon: Biography and Essays",
+          "url": "https://www.authormasoncarter.com/2026/12/francis-bacon-biography-essays-and.html"
+        },
+        {
+          "title": "Of Studies by Francis Bacon: Summary",
+          "url": "https://www.authormasoncarter.com/2026/08/of-studies-francis-bacon-summary.html"
+        },
+        {
+          "title": "Utopia After Capitalism",
+          "url": "https://www.authormasoncarter.com/2026/09/utopia-after-capitalism.html"
+        },
+        {
+          "title": "Edmund Spenser's Faerie Queene Quiz",
+          "url": "https://www.authormasoncarter.com/2026/12/edmund-spensers-faerie-queene-quiz-20.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Renaissance Humanism Explained: Man at the Centre",
+          "note": "The main ideas of Petrarch, Erasmus, More and Montaigne in simple language."
+        },
+        {
+          "title": "Thomas More's Utopia: Summary and Themes",
+          "note": "More's imagined island society and what it says about real power and property."
+        },
+        {
+          "title": "Erasmus and the Praise of Folly Explained",
+          "note": "How satire let Erasmus criticise church and scholars while seeming to joke."
+        }
+      ]
     },
     {
       "name": "Metaphysical Poetry",
@@ -87,17 +289,83 @@
       "region": "England",
       "overview": "John Donne and his successors wrote argumentative, intellectually restless poems about love, faith, death and the new science. Their hallmark is the conceit, an extended and surprising comparison, such as lovers likened to the legs of a compass. The label itself was applied later, and the poets never formed an organised school.",
       "philosophy": "These poets treated feeling as something to be reasoned with rather than simply declared. Wit, paradox and theological debate became ways of testing experience against belief in a rapidly changing cosmos.",
-      "characteristics": ["Extended conceits joining unlike things", "Argumentative structure and dramatic openings", "Paradox, punning and compressed syntax", "Religious meditation alongside erotic love poetry", "Images drawn from science, law and exploration"],
-      "keyAuthors": ["John Donne", "George Herbert", "Andrew Marvell", "Henry Vaughan", "Richard Crashaw"],
-      "majorWorks": [
-        {"title": "Songs and Sonnets", "author": "John Donne", "year": 1633},
-        {"title": "The Temple", "author": "George Herbert", "year": 1633},
-        {"title": "Silex Scintillans", "author": "Henry Vaughan", "year": 1650},
-        {"title": "Miscellaneous Poems", "author": "Andrew Marvell", "year": 1681}
+      "characteristics": [
+        "Extended conceits joining unlike things",
+        "Argumentative structure and dramatic openings",
+        "Paradox, punning and compressed syntax",
+        "Religious meditation alongside erotic love poetry",
+        "Images drawn from science, law and exploration"
       ],
-      "themes": ["Love and union", "Faith and doubt", "Death and judgement", "Time and decay", "The soul and the body"],
+      "keyAuthors": [
+        "John Donne",
+        "George Herbert",
+        "Andrew Marvell",
+        "Henry Vaughan",
+        "Richard Crashaw"
+      ],
+      "majorWorks": [
+        {
+          "title": "Songs and Sonnets",
+          "author": "John Donne",
+          "year": 1633
+        },
+        {
+          "title": "The Temple",
+          "author": "George Herbert",
+          "year": 1633
+        },
+        {
+          "title": "Silex Scintillans",
+          "author": "Henry Vaughan",
+          "year": 1650
+        },
+        {
+          "title": "Miscellaneous Poems",
+          "author": "Andrew Marvell",
+          "year": 1681
+        }
+      ],
+      "themes": [
+        "Love and union",
+        "Faith and doubt",
+        "Death and judgement",
+        "Time and decay",
+        "The soul and the body"
+      ],
       "legacy": "Dismissed by neoclassical critics as obscure, the metaphysicals were championed by T. S. Eliot in the twentieth century and became central to modernist ideas of poetic intelligence. Their influence runs through Eliot, Auden and much contemporary lyric.",
-      "memoryHook": "Donne argues his way into feeling: if the comparison shocks you, it is working."
+      "memoryHook": "Donne argues his way into feeling: if the comparison shocks you, it is working.",
+      "suggestedReadings": [
+        {
+          "title": "The Sun Rising by John Donne: Summary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-sun-rising-by-john-donne-summary.html"
+        },
+        {
+          "title": "Donne's To His Mistress Going to Bed",
+          "url": "https://www.authormasoncarter.com/2026/11/donnes-verbal-striptease-to-his.html"
+        },
+        {
+          "title": "Marvell's To His Coy Mistress",
+          "url": "https://www.authormasoncarter.com/2026/11/marvells-urgent-plea-to-his-coy-mistress.html"
+        },
+        {
+          "title": "Holy Sonnet XIV by John Donne",
+          "url": "https://www.authormasoncarter.com/2026/11/holy-sonnet-xv-wilt-thou-love-god-as-he.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Metaphysical Poetry Explained: Donne, Herbert and Marvell",
+          "note": "Conceits, wit and argument in love and religious poems, with short examples."
+        },
+        {
+          "title": "John Donne's Holy Sonnets Explained",
+          "note": "Death, sin and faith in Donne's most famous religious sonnets."
+        },
+        {
+          "title": "The Metaphysical Conceit: Strange Comparisons That Work",
+          "note": "Why comparing lovers to compasses made sense to Donne and his readers."
+        }
+      ]
     },
     {
       "name": "Neoclassicism",
@@ -108,17 +376,83 @@
       "region": "France and Britain, then across Europe",
       "overview": "Neoclassical writers modelled their work on Greek and Roman authors and on rules derived from them, favouring clarity, balance and restraint. In Britain the age produced heroic couplets, mock epic, satire and the periodical essay. Pope, Swift and Johnson defined a public, argumentative literature addressed to a growing reading class.",
       "philosophy": "Nature, reason and universal human truths were held to be best expressed through inherited forms and decorum. Originality mattered less than judgement, correctness and the polished treatment of shared subjects.",
-      "characteristics": ["Heroic couplets and balanced antithesis", "Satire and mock epic", "Decorum and generic hierarchy", "Imitation of classical models", "Wit in the service of moral judgement"],
-      "keyAuthors": ["Alexander Pope", "Jonathan Swift", "Samuel Johnson", "John Dryden", "Jean Racine"],
-      "majorWorks": [
-        {"title": "An Essay on Criticism", "author": "Alexander Pope", "year": 1711},
-        {"title": "Gulliver's Travels", "author": "Jonathan Swift", "year": 1726},
-        {"title": "Candide", "author": "Voltaire", "year": 1759},
-        {"title": "The History of Rasselas", "author": "Samuel Johnson", "year": 1759}
+      "characteristics": [
+        "Heroic couplets and balanced antithesis",
+        "Satire and mock epic",
+        "Decorum and generic hierarchy",
+        "Imitation of classical models",
+        "Wit in the service of moral judgement"
       ],
-      "themes": ["Reason against folly", "Social order and rank", "Pride and vanity", "The limits of ambition", "Town and country"],
+      "keyAuthors": [
+        "Alexander Pope",
+        "Jonathan Swift",
+        "Samuel Johnson",
+        "John Dryden",
+        "Jean Racine"
+      ],
+      "majorWorks": [
+        {
+          "title": "An Essay on Criticism",
+          "author": "Alexander Pope",
+          "year": 1711
+        },
+        {
+          "title": "Gulliver's Travels",
+          "author": "Jonathan Swift",
+          "year": 1726
+        },
+        {
+          "title": "Candide",
+          "author": "Voltaire",
+          "year": 1759
+        },
+        {
+          "title": "The History of Rasselas",
+          "author": "Samuel Johnson",
+          "year": 1759
+        }
+      ],
+      "themes": [
+        "Reason against folly",
+        "Social order and rank",
+        "Pride and vanity",
+        "The limits of ambition",
+        "Town and country"
+      ],
       "legacy": "Neoclassicism set the standards Romanticism rebelled against, but its satire, couplets and critical prose remain models of clarity. Its vocabulary of taste and judgement still shapes reviewing and criticism.",
-      "memoryHook": "Rules, reason and the couplet: polish the thought until it clicks shut."
+      "memoryHook": "Rules, reason and the couplet: polish the thought until it clicks shut.",
+      "suggestedReadings": [
+        {
+          "title": "Gulliver's Travels by Jonathan Swift",
+          "url": "https://www.authormasoncarter.com/2026/12/gullivers-travels-by-jonathan-swift.html"
+        },
+        {
+          "title": "Jonathan Swift: Biography and Books",
+          "url": "https://www.authormasoncarter.com/2026/12/jonathan-swift-biography-books-and.html"
+        },
+        {
+          "title": "An Essay of Dramatic Poesy by Dryden",
+          "url": "https://www.authormasoncarter.com/2026/08/an-essay-of-dramatic-poesy-by-dryden.html"
+        },
+        {
+          "title": "Alexander Pope Quiz: Augustan Age",
+          "url": "https://www.authormasoncarter.com/2026/11/alexander-pope-quiz-20-mcqs-on-augustan.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Neoclassicism Explained: Order, Reason and Satire",
+          "note": "Pope, Swift, Dryden and Johnson and their rules for good writing."
+        },
+        {
+          "title": "Alexander Pope's The Rape of the Lock Explained",
+          "note": "Mock epic, society satire and the heroic couplet in simple terms."
+        },
+        {
+          "title": "Augustan Satire: How Swift and Pope Attacked Their Age",
+          "note": "The tools of satire and the targets behind Gulliver's Travels."
+        }
+      ]
     },
     {
       "name": "Enlightenment",
@@ -129,18 +463,88 @@
       "region": "Britain, France, Germany and the Atlantic world",
       "overview": "Enlightenment writers subjected religion, government and custom to rational scrutiny and spread their arguments through essays, encyclopaedias, novels and pamphlets. Locke on the mind, Montesquieu on laws, Voltaire on tolerance and Rousseau on education and society reshaped political imagination. The movement supplied ideas later claimed by revolutions in America and France.",
       "philosophy": "Reason, experience and public debate were trusted over inherited authority. Human beings were seen as improvable through education, tolerant institutions and freedom of thought.",
-      "characteristics": ["Essay, treatise and encyclopaedia forms", "Satire against superstition and intolerance", "Appeals to reason, nature and universal rights", "Epistolary and philosophical fiction", "A public sphere of journals and coffee houses"],
-      "keyAuthors": ["John Locke", "Montesquieu", "Voltaire", "Jean-Jacques Rousseau", "Mary Wollstonecraft"],
-      "majorWorks": [
-        {"title": "An Essay Concerning Human Understanding", "author": "John Locke", "year": 1689},
-        {"title": "Persian Letters", "author": "Montesquieu", "year": 1721},
-        {"title": "Candide", "author": "Voltaire", "year": 1759},
-        {"title": "Emile", "author": "Jean-Jacques Rousseau", "year": 1762},
-        {"title": "A Vindication of the Rights of Woman", "author": "Mary Wollstonecraft", "year": 1792}
+      "characteristics": [
+        "Essay, treatise and encyclopaedia forms",
+        "Satire against superstition and intolerance",
+        "Appeals to reason, nature and universal rights",
+        "Epistolary and philosophical fiction",
+        "A public sphere of journals and coffee houses"
       ],
-      "themes": ["Reason and tolerance", "Natural rights", "Education and progress", "Religion and superstition", "The social contract"],
+      "keyAuthors": [
+        "John Locke",
+        "Montesquieu",
+        "Voltaire",
+        "Jean-Jacques Rousseau",
+        "Mary Wollstonecraft"
+      ],
+      "majorWorks": [
+        {
+          "title": "An Essay Concerning Human Understanding",
+          "author": "John Locke",
+          "year": 1689
+        },
+        {
+          "title": "Persian Letters",
+          "author": "Montesquieu",
+          "year": 1721
+        },
+        {
+          "title": "Candide",
+          "author": "Voltaire",
+          "year": 1759
+        },
+        {
+          "title": "Emile",
+          "author": "Jean-Jacques Rousseau",
+          "year": 1762
+        },
+        {
+          "title": "A Vindication of the Rights of Woman",
+          "author": "Mary Wollstonecraft",
+          "year": 1792
+        }
+      ],
+      "themes": [
+        "Reason and tolerance",
+        "Natural rights",
+        "Education and progress",
+        "Religion and superstition",
+        "The social contract"
+      ],
       "legacy": "Enlightenment ideas underpin modern constitutions, human rights language and scientific institutions. Its faith in universal reason has also been criticised by Romantic, postcolonial and feminist writers for what it excluded.",
-      "memoryHook": "Dare to think for yourself: reason put on trial everything custom had protected."
+      "memoryHook": "Dare to think for yourself: reason put on trial everything custom had protected.",
+      "suggestedReadings": [
+        {
+          "title": "Ideas That Have Harmed Mankind by Russell",
+          "url": "https://www.authormasoncarter.com/2026/07/ideas-that-have-harmed-mankind-russell.html"
+        },
+        {
+          "title": "Introduction to Philosophy",
+          "url": "https://www.authormasoncarter.com/2026/08/introduction-to-philosophy.html"
+        },
+        {
+          "title": "Gulliver's Travels by Jonathan Swift",
+          "url": "https://www.authormasoncarter.com/2026/11/gullivers-travels-jonathan-swift.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "The Enlightenment Explained: Reason Against Custom",
+          "note": "Locke, Voltaire, Rousseau and Wollstonecraft and their challenge to old authority."
+        },
+        {
+          "title": "Mary Wollstonecraft: A Vindication of the Rights of Woman",
+          "note": "Her argument for women's education and rights, explained simply."
+        },
+        {
+          "title": "Voltaire's Candide: Summary and Themes",
+          "note": "Optimism mocked through disaster, travel and plain common sense."
+        }
+      ]
     },
     {
       "name": "Gothic",
@@ -151,17 +555,87 @@
       "region": "Britain and Ireland, then Europe and America",
       "overview": "Gothic fiction answered an age of reason with castles, ruins, secrets and supernatural terror, beginning with Horace Walpole's The Castle of Otranto in 1764. Ann Radcliffe explained her mysteries rationally, while Matthew Lewis and Mary Shelley pushed towards horror and the uncanny. The mode proved remarkably durable, returning in Victorian sensation fiction, Dracula and modern horror.",
       "philosophy": "Gothic writing explored what rational order represses: desire, guilt, buried family crimes and the violence of the past. Terror and the sublime, feelings of awe before vast or threatening power, mattered more than calm beauty.",
-      "characteristics": ["Ruined castles, abbeys and secret passages", "Persecuted heroines and tyrannical villains", "Supernatural events, explained or real", "Found manuscripts and fragmented narration", "Atmosphere of dread, storm and darkness"],
-      "keyAuthors": ["Horace Walpole", "Ann Radcliffe", "Matthew Lewis", "Mary Shelley", "Bram Stoker"],
-      "majorWorks": [
-        {"title": "The Castle of Otranto", "author": "Horace Walpole", "year": 1764},
-        {"title": "The Mysteries of Udolpho", "author": "Ann Radcliffe", "year": 1794},
-        {"title": "Frankenstein", "author": "Mary Shelley", "year": 1818},
-        {"title": "Dracula", "author": "Bram Stoker", "year": 1897}
+      "characteristics": [
+        "Ruined castles, abbeys and secret passages",
+        "Persecuted heroines and tyrannical villains",
+        "Supernatural events, explained or real",
+        "Found manuscripts and fragmented narration",
+        "Atmosphere of dread, storm and darkness"
       ],
-      "themes": ["The buried past", "Terror and the sublime", "Forbidden knowledge", "Female vulnerability and resistance", "Monstrosity and the double"],
+      "keyAuthors": [
+        "Horace Walpole",
+        "Ann Radcliffe",
+        "Matthew Lewis",
+        "Mary Shelley",
+        "Bram Stoker"
+      ],
+      "majorWorks": [
+        {
+          "title": "The Castle of Otranto",
+          "author": "Horace Walpole",
+          "year": 1764
+        },
+        {
+          "title": "The Mysteries of Udolpho",
+          "author": "Ann Radcliffe",
+          "year": 1794
+        },
+        {
+          "title": "Frankenstein",
+          "author": "Mary Shelley",
+          "year": 1818
+        },
+        {
+          "title": "Dracula",
+          "author": "Bram Stoker",
+          "year": 1897
+        }
+      ],
+      "themes": [
+        "The buried past",
+        "Terror and the sublime",
+        "Forbidden knowledge",
+        "Female vulnerability and resistance",
+        "Monstrosity and the double"
+      ],
       "legacy": "Gothic created horror fiction, shaped the Brontes and Dickens, and still supplies the grammar of haunted houses, vampires and dark doubles. Critics now read it closely for gender, empire and trauma.",
-      "memoryHook": "The castle keeps the secret: what reason buried, Gothic digs up at midnight."
+      "memoryHook": "The castle keeps the secret: what reason buried, Gothic digs up at midnight.",
+      "suggestedReadings": [
+        {
+          "title": "Gothic Literature: Characteristics",
+          "url": "https://www.authormasoncarter.com/2026/10/gothic-literature-characteristics.html"
+        },
+        {
+          "title": "The Gothic and the Fear of the Other",
+          "url": "https://www.authormasoncarter.com/2026/09/the-gothic-and-fear-of-other.html"
+        },
+        {
+          "title": "Frankenstein by Mary Shelley: Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/12/frankenstein-by-mary-shelley-study-guide.html"
+        },
+        {
+          "title": "Dracula by Bram Stoker: Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/12/dracula-by-bram-stoker-study-guide.html"
+        },
+        {
+          "title": "Gothic Poems Collection",
+          "url": "https://www.authormasoncarter.com/2026/07/gothic-poems-to-love-liberty-collection.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Gothic Literature Explained: Castles, Secrets and Fear",
+          "note": "The main Gothic ingredients from Walpole to Dracula, with examples."
+        },
+        {
+          "title": "Ann Radcliffe and the Explained Supernatural",
+          "note": "How Radcliffe creates terror and then explains it away."
+        },
+        {
+          "title": "Gothic vs Horror: Simple Differences",
+          "note": "Where Gothic atmosphere ends and modern horror begins."
+        }
+      ]
     },
     {
       "name": "Sturm und Drang",
@@ -172,16 +646,77 @@
       "region": "German speaking states",
       "overview": "Sturm und Drang, storm and stress, was a youthful German revolt against neoclassical rules and French cultural dominance. Goethe's Werther made intense feeling a European sensation, and Schiller's The Robbers staged rebellion against corrupt authority. Shakespeare and folk poetry were its chosen models over polished classical tragedy.",
       "philosophy": "Genius, emotion and individual freedom were set against rule bound reason and social convention. Nature was wild and expressive rather than orderly, and the artist was a creator, not an imitator.",
-      "characteristics": ["Passionate, rebellious young heroes", "Rejection of the classical unities", "Folk song, ballad and Shakespearean models", "Exclamatory, fragmentary and lyrical prose", "Conflict between individual and society"],
-      "keyAuthors": ["Johann Wolfgang von Goethe", "Friedrich Schiller", "Johann Gottfried Herder", "Jakob Michael Reinhold Lenz"],
-      "majorWorks": [
-        {"title": "Götz von Berlichingen", "author": "Johann Wolfgang von Goethe", "year": 1773},
-        {"title": "The Sorrows of Young Werther", "author": "Johann Wolfgang von Goethe", "year": 1774},
-        {"title": "The Robbers", "author": "Friedrich Schiller", "year": 1781}
+      "characteristics": [
+        "Passionate, rebellious young heroes",
+        "Rejection of the classical unities",
+        "Folk song, ballad and Shakespearean models",
+        "Exclamatory, fragmentary and lyrical prose",
+        "Conflict between individual and society"
       ],
-      "themes": ["Feeling against convention", "Genius and originality", "Rebellion and tyranny", "Nature as mirror of the self", "Love and despair"],
+      "keyAuthors": [
+        "Johann Wolfgang von Goethe",
+        "Friedrich Schiller",
+        "Johann Gottfried Herder",
+        "Jakob Michael Reinhold Lenz"
+      ],
+      "majorWorks": [
+        {
+          "title": "Götz von Berlichingen",
+          "author": "Johann Wolfgang von Goethe",
+          "year": 1773
+        },
+        {
+          "title": "The Sorrows of Young Werther",
+          "author": "Johann Wolfgang von Goethe",
+          "year": 1774
+        },
+        {
+          "title": "The Robbers",
+          "author": "Friedrich Schiller",
+          "year": 1781
+        }
+      ],
+      "themes": [
+        "Feeling against convention",
+        "Genius and originality",
+        "Rebellion and tyranny",
+        "Nature as mirror of the self",
+        "Love and despair"
+      ],
       "legacy": "Sturm und Drang prepared the ground for European Romanticism and for the modern idea of the expressive artist. Goethe and Schiller themselves moved on to a more classical maturity, but the youthful revolt left its mark.",
-      "memoryHook": "Storm and stress: young Germany chooses Shakespeare, feeling and freedom over rules."
+      "memoryHook": "Storm and stress: young Germany chooses Shakespeare, feeling and freedom over rules.",
+      "suggestedReadings": [
+        {
+          "title": "Nature and Revolution in Romantic Poets",
+          "url": "https://www.authormasoncarter.com/2026/09/nature-and-revolution-in-romantic-poets.html"
+        },
+        {
+          "title": "Friedrich Nietzsche: Life and Philosophy",
+          "url": "https://www.authormasoncarter.com/2026/08/friedrich-nietzsche-life-philosophy.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Sturm und Drang Explained: Storm, Stress and Feeling",
+          "note": "Young German writers, genius, nature and revolt against cold rules."
+        },
+        {
+          "title": "Goethe's The Sorrows of Young Werther Explained",
+          "note": "The novel of feeling that made a generation weep and copy Werther."
+        },
+        {
+          "title": "Schiller's The Robbers: Summary and Themes",
+          "note": "Brothers, freedom and rebellion in Schiller's first great play."
+        }
+      ]
     },
     {
       "name": "Romanticism",
@@ -192,17 +727,87 @@
       "region": "Britain, Germany, France and America",
       "overview": "Romanticism placed imagination, emotion and the individual self at the centre of literature, in reaction against neoclassical restraint and industrial change. Wordsworth and Coleridge's Lyrical Ballads of 1798 is a conventional starting point in Britain, while Blake, Shelley, Keats and Byron each pushed the mode in different directions. Across Europe and America it reshaped poetry, the novel and ideas of nationhood.",
       "philosophy": "The imagination was a creative power that could perceive truths reason alone could not reach. Nature was alive and spiritually significant, and childhood, folk culture and the solitary self became sources of value.",
-      "characteristics": ["Lyric intensity and the first person voice", "Nature as living, symbolic presence", "The sublime, the supernatural and the exotic", "Ballads, fragments and experimental forms", "The poet as prophet or legislator"],
-      "keyAuthors": ["William Blake", "William Wordsworth", "Samuel Taylor Coleridge", "Percy Bysshe Shelley", "John Keats"],
-      "majorWorks": [
-        {"title": "Lyrical Ballads", "author": "William Wordsworth and Samuel Taylor Coleridge", "year": 1798},
-        {"title": "Don Juan", "author": "Lord Byron", "year": 1819},
-        {"title": "Prometheus Unbound", "author": "Percy Bysshe Shelley", "year": 1820},
-        {"title": "Poems", "author": "John Keats", "year": 1820}
+      "characteristics": [
+        "Lyric intensity and the first person voice",
+        "Nature as living, symbolic presence",
+        "The sublime, the supernatural and the exotic",
+        "Ballads, fragments and experimental forms",
+        "The poet as prophet or legislator"
       ],
-      "themes": ["Imagination and nature", "Childhood and memory", "Revolution and liberty", "The solitary self", "Beauty, transience and death"],
+      "keyAuthors": [
+        "William Blake",
+        "William Wordsworth",
+        "Samuel Taylor Coleridge",
+        "Percy Bysshe Shelley",
+        "John Keats"
+      ],
+      "majorWorks": [
+        {
+          "title": "Lyrical Ballads",
+          "author": "William Wordsworth and Samuel Taylor Coleridge",
+          "year": 1798
+        },
+        {
+          "title": "Don Juan",
+          "author": "Lord Byron",
+          "year": 1819
+        },
+        {
+          "title": "Prometheus Unbound",
+          "author": "Percy Bysshe Shelley",
+          "year": 1820
+        },
+        {
+          "title": "Poems",
+          "author": "John Keats",
+          "year": 1820
+        }
+      ],
+      "themes": [
+        "Imagination and nature",
+        "Childhood and memory",
+        "Revolution and liberty",
+        "The solitary self",
+        "Beauty, transience and death"
+      ],
       "legacy": "Romantic ideas of originality, expression and the creative self still govern how many readers think about poetry. Its nature writing feeds modern environmental literature, and its nationalism shaped folk revival across Europe.",
-      "memoryHook": "Imagination over rules: the self, nature and feeling become the poem's authority."
+      "memoryHook": "Imagination over rules: the self, nature and feeling become the poem's authority.",
+      "suggestedReadings": [
+        {
+          "title": "Nature and Revolution in Romantic Poets",
+          "url": "https://www.authormasoncarter.com/2026/09/nature-and-revolution-in-romantic-poets.html"
+        },
+        {
+          "title": "William Blake: Biography, Poems and Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/12/william-blake-biography-poems-and-study.html"
+        },
+        {
+          "title": "William Wordsworth: Biography and Poems",
+          "url": "https://www.authormasoncarter.com/2026/12/william-wordsworth-biography-poems-and.html"
+        },
+        {
+          "title": "John Keats: Biography, Poems and Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/12/john-keats-biography-poems-and-study.html"
+        },
+        {
+          "title": "Kubla Khan by Samuel Taylor Coleridge",
+          "url": "https://www.authormasoncarter.com/2026/12/kubla-khan-samuel-taylor-coleridge.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Romanticism: Key Poets, Ideas and Poems Explained",
+          "note": "Blake, Wordsworth, Coleridge, Shelley and Keats and what united them."
+        },
+        {
+          "title": "Romanticism vs Neoclassicism: Simple Differences",
+          "note": "Feeling and nature against order and reason, side by side."
+        },
+        {
+          "title": "The Romantic Imagination Explained",
+          "note": "Why imagination, not reason alone, became the poet's highest power."
+        }
+      ]
     },
     {
       "name": "Realism",
@@ -213,20 +818,93 @@
       "region": "France, Britain, Russia and America",
       "overview": "Realist novelists set out to represent contemporary society truthfully, in detail, without idealisation. Balzac mapped French life in La Comédie humaine, Flaubert refined style into an instrument of exact observation, and Eliot, Tolstoy and Twain extended the method to provincial, aristocratic and frontier worlds. The realist novel became the dominant literary form of the century.",
       "philosophy": "Truth was to be found in observed social life rather than in romance or allegory. Character is formed by money, class, family and environment, and the narrator's judgement should emerge from the evidence presented.",
-      "characteristics": ["Detailed description of everyday life", "Psychologically complex, flawed characters", "Social range across classes and professions", "Free indirect style and ironic narration", "Money, marriage and work as central pressures"],
-      "keyAuthors": ["Honoré de Balzac", "Gustave Flaubert", "George Eliot", "Leo Tolstoy", "Mark Twain"],
-      "majorWorks": [
-        {"title": "Père Goriot", "author": "Honoré de Balzac", "year": 1835},
-        {"title": "Madame Bovary", "author": "Gustave Flaubert", "year": 1857},
-        {"title": "Middlemarch", "author": "George Eliot", "year": 1872},
-        {"title": "Anna Karenina", "author": "Leo Tolstoy", "year": 1878},
-        {"title": "Adventures of Huckleberry Finn", "author": "Mark Twain", "year": 1884}
+      "characteristics": [
+        "Detailed description of everyday life",
+        "Psychologically complex, flawed characters",
+        "Social range across classes and professions",
+        "Free indirect style and ironic narration",
+        "Money, marriage and work as central pressures"
       ],
-      "themes": ["Class and money", "Marriage and adultery", "Ambition and disillusion", "Provincial and city life", "Moral consequence"],
+      "keyAuthors": [
+        "Honoré de Balzac",
+        "Gustave Flaubert",
+        "George Eliot",
+        "Leo Tolstoy",
+        "Mark Twain"
+      ],
+      "majorWorks": [
+        {
+          "title": "Père Goriot",
+          "author": "Honoré de Balzac",
+          "year": 1835
+        },
+        {
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "year": 1857
+        },
+        {
+          "title": "Middlemarch",
+          "author": "George Eliot",
+          "year": 1872
+        },
+        {
+          "title": "Anna Karenina",
+          "author": "Leo Tolstoy",
+          "year": 1878
+        },
+        {
+          "title": "Adventures of Huckleberry Finn",
+          "author": "Mark Twain",
+          "year": 1884
+        }
+      ],
+      "themes": [
+        "Class and money",
+        "Marriage and adultery",
+        "Ambition and disillusion",
+        "Provincial and city life",
+        "Moral consequence"
+      ],
       "legacy": "Realism remains the default mode of the serious novel, and every later movement, from modernism to magical realism, defines itself partly against it. Its techniques of scene, detail and interiority are now basic craft.",
-      "memoryHook": "Show society as it is: no heroes, no romance, just the evidence of ordinary life."
-    }
-,
+      "memoryHook": "Show society as it is: no heroes, no romance, just the evidence of ordinary life.",
+      "suggestedReadings": [
+        {
+          "title": "Ian Watt's Rise of the Novel: Formal Realism Explained",
+          "url": "https://www.authormasoncarter.com/2026/11/ian-watts-rise-of-novel-formal-realism.html"
+        },
+        {
+          "title": "Huckleberry Finn by Mark Twain: Complete Guide",
+          "url": "https://www.authormasoncarter.com/2026/11/huckleberry-finn-mark-twain-complete.html"
+        },
+        {
+          "title": "Silas Marner by George Eliot: Complete Guide",
+          "url": "https://www.authormasoncarter.com/2026/11/silas-marner-george-eliot-complete.html"
+        },
+        {
+          "title": "The Mill on the Floss by George Eliot: Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/11/the-mill-on-floss-by-george-eliot-study.html"
+        },
+        {
+          "title": "Charles Dickens: Life, Works and Legacy",
+          "url": "https://www.authormasoncarter.com/2026/08/charles-dickens-life-works-legacy.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Realism Explained: Ordinary Life Taken Seriously",
+          "note": "Balzac, Flaubert, Eliot, Tolstoy and Twain and the detailed social novel."
+        },
+        {
+          "title": "George Eliot's Middlemarch: A Simple Guide",
+          "note": "Provincial life, marriage and ambition in the great realist novel."
+        },
+        {
+          "title": "Realism vs Romanticism: Simple Differences",
+          "note": "Everyday truth against ideal feeling, with clear examples."
+        }
+      ]
+    },
     {
       "name": "Transcendentalism",
       "period": "Nineteenth Century",
@@ -236,17 +914,82 @@
       "region": "New England, United States",
       "overview": "Transcendentalism was an American movement of writers and thinkers centred on Concord, Massachusetts. Emerson's Nature of 1836 and Thoreau's Walden urged self reliance and direct experience of the divine in nature, while Margaret Fuller pressed the same logic towards women's rights. It gave the young United States a distinctive philosophical literature.",
       "philosophy": "Truth is known by intuition and inward experience, not only by the senses or by inherited doctrine. The individual soul participates in a universal Oversoul, so self trust and closeness to nature are spiritual duties.",
-      "characteristics": ["Essays, lectures and journals as key forms", "Nature as symbol of spiritual truth", "Self reliance and nonconformity", "Aphoristic, prophetic prose", "Reformist interest in abolition and women's rights"],
-      "keyAuthors": ["Ralph Waldo Emerson", "Henry David Thoreau", "Margaret Fuller", "Bronson Alcott"],
-      "majorWorks": [
-        {"title": "Nature", "author": "Ralph Waldo Emerson", "year": 1836},
-        {"title": "Woman in the Nineteenth Century", "author": "Margaret Fuller", "year": 1845},
-        {"title": "Walden", "author": "Henry David Thoreau", "year": 1854},
-        {"title": "Leaves of Grass", "author": "Walt Whitman", "year": 1855}
+      "characteristics": [
+        "Essays, lectures and journals as key forms",
+        "Nature as symbol of spiritual truth",
+        "Self reliance and nonconformity",
+        "Aphoristic, prophetic prose",
+        "Reformist interest in abolition and women's rights"
       ],
-      "themes": ["Self reliance", "Nature and the divine", "Individual conscience", "Simplicity of life", "Reform and freedom"],
+      "keyAuthors": [
+        "Ralph Waldo Emerson",
+        "Henry David Thoreau",
+        "Margaret Fuller",
+        "Bronson Alcott"
+      ],
+      "majorWorks": [
+        {
+          "title": "Nature",
+          "author": "Ralph Waldo Emerson",
+          "year": 1836
+        },
+        {
+          "title": "Woman in the Nineteenth Century",
+          "author": "Margaret Fuller",
+          "year": 1845
+        },
+        {
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854
+        },
+        {
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855
+        }
+      ],
+      "themes": [
+        "Self reliance",
+        "Nature and the divine",
+        "Individual conscience",
+        "Simplicity of life",
+        "Reform and freedom"
+      ],
       "legacy": "Transcendentalism influenced Whitman, Dickinson, American nature writing and later movements from Beat writing to environmentalism. Thoreau's civil disobedience essay travelled worldwide through Gandhi and Martin Luther King Jr.",
-      "memoryHook": "Trust yourself and read nature: the divine is within and all around you."
+      "memoryHook": "Trust yourself and read nature: the divine is within and all around you.",
+      "suggestedReadings": [
+        {
+          "title": "10 of the Best Walt Whitman Poems",
+          "url": "https://www.authormasoncarter.com/2026/07/10-of-best-walt-whitman-poems-everyone.html"
+        },
+        {
+          "title": "I Hear America Singing by Walt Whitman",
+          "url": "https://www.authormasoncarter.com/2026/07/i-hear-america-singing-walt-whitman.html"
+        },
+        {
+          "title": "Song of Myself by Walt Whitman: Detailed Analysis",
+          "url": "https://www.authormasoncarter.com/2026/07/detailed-analysis-of-song-of-myself-by.html"
+        },
+        {
+          "title": "Little Women by Louisa May Alcott: Complete Guide",
+          "url": "https://www.authormasoncarter.com/2026/11/little-women-louisa-may-alcott-complete.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Transcendentalism Explained: Emerson, Thoreau and the Self",
+          "note": "Nature, intuition and self-reliance in simple language."
+        },
+        {
+          "title": "Thoreau's Walden: Summary and Themes",
+          "note": "Living simply at Walden Pond and what Thoreau learned there."
+        },
+        {
+          "title": "Emerson's Self-Reliance Explained",
+          "note": "Trust yourself: Emerson's essay broken into clear main points."
+        }
+      ]
     },
     {
       "name": "Pre-Raphaelites",
@@ -257,17 +1000,82 @@
       "region": "Britain",
       "overview": "The Pre-Raphaelite Brotherhood formed in London in 1848, uniting painters and poets against what they saw as formulaic academic art. Dante Gabriel Rossetti, Christina Rossetti, William Morris and Algernon Charles Swinburne wrote sensuous, medievalising poetry full of exact natural detail. The circle widened into the Arts and Crafts movement and aesthetic design.",
       "philosophy": "Art should return to the sincerity and close observation found before Raphael, in early Renaissance and medieval work. Truth to nature, intense colour and serious subject matter were moral as well as aesthetic commitments.",
-      "characteristics": ["Medieval and early Renaissance subjects", "Minute observation of nature", "Sensuous, musical and archaic diction", "Symbolic women, gardens and seasons", "Union of poetry, painting and design"],
-      "keyAuthors": ["Dante Gabriel Rossetti", "Christina Rossetti", "William Morris", "Algernon Charles Swinburne"],
-      "majorWorks": [
-        {"title": "The Blessed Damozel", "author": "Dante Gabriel Rossetti", "year": 1850},
-        {"title": "Goblin Market and Other Poems", "author": "Christina Rossetti", "year": 1862},
-        {"title": "Poems and Ballads", "author": "Algernon Charles Swinburne", "year": 1866},
-        {"title": "The Earthly Paradise", "author": "William Morris", "year": 1868}
+      "characteristics": [
+        "Medieval and early Renaissance subjects",
+        "Minute observation of nature",
+        "Sensuous, musical and archaic diction",
+        "Symbolic women, gardens and seasons",
+        "Union of poetry, painting and design"
       ],
-      "themes": ["Love, beauty and death", "Medieval romance", "Nature observed closely", "Faith and renunciation", "Art against industrial ugliness"],
+      "keyAuthors": [
+        "Dante Gabriel Rossetti",
+        "Christina Rossetti",
+        "William Morris",
+        "Algernon Charles Swinburne"
+      ],
+      "majorWorks": [
+        {
+          "title": "The Blessed Damozel",
+          "author": "Dante Gabriel Rossetti",
+          "year": 1850
+        },
+        {
+          "title": "Goblin Market and Other Poems",
+          "author": "Christina Rossetti",
+          "year": 1862
+        },
+        {
+          "title": "Poems and Ballads",
+          "author": "Algernon Charles Swinburne",
+          "year": 1866
+        },
+        {
+          "title": "The Earthly Paradise",
+          "author": "William Morris",
+          "year": 1868
+        }
+      ],
+      "themes": [
+        "Love, beauty and death",
+        "Medieval romance",
+        "Nature observed closely",
+        "Faith and renunciation",
+        "Art against industrial ugliness"
+      ],
       "legacy": "Pre-Raphaelitism fed Aestheticism, symbolism and the Arts and Crafts movement, and Morris's design and socialism reached far beyond poetry. Christina Rossetti is now read as one of the century's major poets.",
-      "memoryHook": "Before Raphael, back to sincerity: paint and write nature leaf by exact leaf."
+      "memoryHook": "Before Raphael, back to sincerity: paint and write nature leaf by exact leaf.",
+      "suggestedReadings": [
+        {
+          "title": "In the Bleak Midwinter by Christina Rossetti",
+          "url": "https://www.authormasoncarter.com/2026/07/in-bleak-midwinter-christina-rossetti.html"
+        },
+        {
+          "title": "The Sick Rose by William Blake",
+          "url": "https://www.authormasoncarter.com/2026/07/the-sick-rose-by-william-blake-story.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "The Pre-Raphaelites Explained: Truth to Nature",
+          "note": "Rossetti, Morris and the brotherhood that rebelled against academic art."
+        },
+        {
+          "title": "Christina Rossetti's Goblin Market Explained",
+          "note": "Sisters, temptation and rescue in a strange and beautiful poem."
+        },
+        {
+          "title": "William Morris: Poet, Designer and Socialist",
+          "note": "How Morris joined art, craft and politics in one life's work."
+        }
+      ]
     },
     {
       "name": "Naturalism",
@@ -278,18 +1086,88 @@
       "region": "France, then Britain, Germany and America",
       "overview": "Naturalism took realism further, presenting human beings as products of heredity, environment and social pressure. Émile Zola built a twenty volume cycle on one family to test these forces, and writers from George Gissing to Stephen Crane and Frank Norris applied the method to slums, mines and city streets. Its frankness about sex, drink and poverty repeatedly provoked censorship.",
       "philosophy": "Drawing on Darwin and experimental science, naturalists treated the novel as a kind of laboratory. Free will is heavily constrained, and characters are studied as organisms in an environment rather than judged as moral agents.",
-      "characteristics": ["Determinism of heredity and milieu", "Working class and marginal settings", "Clinical, accumulative detail", "Decline and degeneration plots", "Frank treatment of the body and appetite"],
-      "keyAuthors": ["Émile Zola", "George Gissing", "Stephen Crane", "Frank Norris", "Theodore Dreiser"],
-      "majorWorks": [
-        {"title": "Thérèse Raquin", "author": "Émile Zola", "year": 1867},
-        {"title": "L'Assommoir", "author": "Émile Zola", "year": 1877},
-        {"title": "Germinal", "author": "Émile Zola", "year": 1885},
-        {"title": "Maggie: A Girl of the Streets", "author": "Stephen Crane", "year": 1893},
-        {"title": "McTeague", "author": "Frank Norris", "year": 1899}
+      "characteristics": [
+        "Determinism of heredity and milieu",
+        "Working class and marginal settings",
+        "Clinical, accumulative detail",
+        "Decline and degeneration plots",
+        "Frank treatment of the body and appetite"
       ],
-      "themes": ["Heredity and environment", "Poverty and labour", "Addiction and desire", "The indifferent city", "Survival of the fittest"],
+      "keyAuthors": [
+        "Émile Zola",
+        "George Gissing",
+        "Stephen Crane",
+        "Frank Norris",
+        "Theodore Dreiser"
+      ],
+      "majorWorks": [
+        {
+          "title": "Thérèse Raquin",
+          "author": "Émile Zola",
+          "year": 1867
+        },
+        {
+          "title": "L'Assommoir",
+          "author": "Émile Zola",
+          "year": 1877
+        },
+        {
+          "title": "Germinal",
+          "author": "Émile Zola",
+          "year": 1885
+        },
+        {
+          "title": "Maggie: A Girl of the Streets",
+          "author": "Stephen Crane",
+          "year": 1893
+        },
+        {
+          "title": "McTeague",
+          "author": "Frank Norris",
+          "year": 1899
+        }
+      ],
+      "themes": [
+        "Heredity and environment",
+        "Poverty and labour",
+        "Addiction and desire",
+        "The indifferent city",
+        "Survival of the fittest"
+      ],
       "legacy": "Naturalism shaped documentary fiction, social realism and much twentieth century writing about poverty and addiction. Its determinism was challenged by modernists, but its social range permanently widened the novel.",
-      "memoryHook": "Realism in the laboratory: heredity plus environment equals the character's fate."
+      "memoryHook": "Realism in the laboratory: heredity plus environment equals the character's fate.",
+      "suggestedReadings": [
+        {
+          "title": "An Episode of Hands by Stephen Crane: Analysis",
+          "url": "https://www.authormasoncarter.com/2026/11/episode-of-hands-crane-analysis-themes.html"
+        },
+        {
+          "title": "Thomas Hardy's Tess of the d'Urbervilles Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/thomas-hardys-tess-of-durbervilles-quiz.html"
+        },
+        {
+          "title": "Hard Times by Charles Dickens: Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/12/hard-times-by-charles-dickens-study.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Naturalism Explained: Heredity, Environment and Fate",
+          "note": "Zola and his followers and the novel as a kind of experiment."
+        },
+        {
+          "title": "Emile Zola's Germinal: Summary and Themes",
+          "note": "Miners, hunger and revolt in Zola's greatest novel."
+        },
+        {
+          "title": "Naturalism vs Realism: Simple Differences",
+          "note": "Why naturalists saw people as trapped where realists saw them choosing."
+        }
+      ]
     },
     {
       "name": "Aestheticism and Decadence",
@@ -300,17 +1178,83 @@
       "region": "France and Britain",
       "overview": "Aestheticism held that art should be valued for beauty rather than moral instruction, summed up in the slogan art for art's sake. Walter Pater, Joris-Karl Huysmans and Oscar Wilde cultivated exquisite style, artifice and sensation against Victorian earnestness. Decadence, its darker sibling, savoured decay, perversity and the end of an age.",
       "philosophy": "Beauty is its own justification, and life should be lived as a work of art. Experience, especially intense and refined sensation, matters more than utility, progress or conventional morality.",
-      "characteristics": ["Art for art's sake", "Ornate, musical and artificial style", "Dandy figures and beautiful interiors", "Decadent themes of decay and excess", "Epigram, paradox and wit"],
-      "keyAuthors": ["Walter Pater", "Joris-Karl Huysmans", "Oscar Wilde", "Arthur Symons", "Ernest Dowson"],
-      "majorWorks": [
-        {"title": "Studies in the History of the Renaissance", "author": "Walter Pater", "year": 1873},
-        {"title": "Against Nature", "author": "Joris-Karl Huysmans", "year": 1884},
-        {"title": "The Picture of Dorian Gray", "author": "Oscar Wilde", "year": 1890},
-        {"title": "The Importance of Being Earnest", "author": "Oscar Wilde", "year": 1895}
+      "characteristics": [
+        "Art for art's sake",
+        "Ornate, musical and artificial style",
+        "Dandy figures and beautiful interiors",
+        "Decadent themes of decay and excess",
+        "Epigram, paradox and wit"
       ],
-      "themes": ["Beauty against morality", "Youth, artifice and decay", "Sensation and experience", "The double life", "Art against nature"],
+      "keyAuthors": [
+        "Walter Pater",
+        "Joris-Karl Huysmans",
+        "Oscar Wilde",
+        "Arthur Symons",
+        "Ernest Dowson"
+      ],
+      "majorWorks": [
+        {
+          "title": "Studies in the History of the Renaissance",
+          "author": "Walter Pater",
+          "year": 1873
+        },
+        {
+          "title": "Against Nature",
+          "author": "Joris-Karl Huysmans",
+          "year": 1884
+        },
+        {
+          "title": "The Picture of Dorian Gray",
+          "author": "Oscar Wilde",
+          "year": 1890
+        },
+        {
+          "title": "The Importance of Being Earnest",
+          "author": "Oscar Wilde",
+          "year": 1895
+        }
+      ],
+      "themes": [
+        "Beauty against morality",
+        "Youth, artifice and decay",
+        "Sensation and experience",
+        "The double life",
+        "Art against nature"
+      ],
       "legacy": "Aestheticism prepared modernism's concern with form and autonomy of art, and Wilde's wit and tragedy made him a lasting cultural figure. Its influence runs through Yeats, Proust and contemporary style conscious writing.",
-      "memoryHook": "Art for art's sake: beauty first, and let morality look after itself."
+      "memoryHook": "Art for art's sake: beauty first, and let morality look after itself.",
+      "suggestedReadings": [
+        {
+          "title": "The Picture of Dorian Gray by Oscar Wilde",
+          "url": "https://www.authormasoncarter.com/2026/11/the-picture-of-dorian-gray-oscar-wilde.html"
+        },
+        {
+          "title": "Critical Analysis of Dorian Gray",
+          "url": "https://www.authormasoncarter.com/2026/12/critical-analysis-of-dorian-gray-oscar.html"
+        },
+        {
+          "title": "Oscar Wilde: Biography, Plays and Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/12/oscar-wilde-biography-plays-and-study.html"
+        },
+        {
+          "title": "The Importance of Being Earnest by Oscar Wilde",
+          "url": "https://www.authormasoncarter.com/2026/12/oscar-wildes-importance-of-being.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Aestheticism Explained: Art for Art's Sake",
+          "note": "Pater, Wilde and beauty valued above moral lessons."
+        },
+        {
+          "title": "Decadence Explained: Wilde, Huysmans and Beautiful Decay",
+          "note": "The late century love of artifice, sensation and decline."
+        },
+        {
+          "title": "Oscar Wilde's Aesthetic Ideas Explained",
+          "note": "Wilde's essays and sayings on art, lying and criticism in plain words."
+        }
+      ]
     },
     {
       "name": "Symbolism",
@@ -321,18 +1265,88 @@
       "region": "France and Belgium, then across Europe",
       "overview": "Symbolism took its name from Jean Moréas's manifesto of 1886 and gathered poets who preferred suggestion to statement. Mallarme, Verlaine and Rimbaud, building on Baudelaire, used musical language and private symbols to evoke states of soul. The movement spread to Yeats, Blok, Rilke and the early modernists.",
       "philosophy": "Reality behind appearances can only be hinted at through symbols, correspondences and music. Poetry should suggest and evoke rather than describe or explain, trusting the reader to complete the meaning.",
-      "characteristics": ["Suggestion over direct statement", "Musicality and free verse experiments", "Private, ambiguous symbols", "Dreams, twilight and interior states", "Correspondences between senses and worlds"],
-      "keyAuthors": ["Charles Baudelaire", "Stéphane Mallarmé", "Paul Verlaine", "Arthur Rimbaud", "W. B. Yeats"],
-      "majorWorks": [
-        {"title": "Les Fleurs du mal", "author": "Charles Baudelaire", "year": 1857},
-        {"title": "Romances sans paroles", "author": "Paul Verlaine", "year": 1874},
-        {"title": "Illuminations", "author": "Arthur Rimbaud", "year": 1886},
-        {"title": "Pelléas et Mélisande", "author": "Maurice Maeterlinck", "year": 1893},
-        {"title": "The Wind Among the Reeds", "author": "W. B. Yeats", "year": 1899}
+      "characteristics": [
+        "Suggestion over direct statement",
+        "Musicality and free verse experiments",
+        "Private, ambiguous symbols",
+        "Dreams, twilight and interior states",
+        "Correspondences between senses and worlds"
       ],
-      "themes": ["Dreams and the unconscious", "Beauty and decay", "Music and suggestion", "The ideal against the real", "Mystery and correspondence"],
+      "keyAuthors": [
+        "Charles Baudelaire",
+        "Stéphane Mallarmé",
+        "Paul Verlaine",
+        "Arthur Rimbaud",
+        "W. B. Yeats"
+      ],
+      "majorWorks": [
+        {
+          "title": "Les Fleurs du mal",
+          "author": "Charles Baudelaire",
+          "year": 1857
+        },
+        {
+          "title": "Romances sans paroles",
+          "author": "Paul Verlaine",
+          "year": 1874
+        },
+        {
+          "title": "Illuminations",
+          "author": "Arthur Rimbaud",
+          "year": 1886
+        },
+        {
+          "title": "Pelléas et Mélisande",
+          "author": "Maurice Maeterlinck",
+          "year": 1893
+        },
+        {
+          "title": "The Wind Among the Reeds",
+          "author": "W. B. Yeats",
+          "year": 1899
+        }
+      ],
+      "themes": [
+        "Dreams and the unconscious",
+        "Beauty and decay",
+        "Music and suggestion",
+        "The ideal against the real",
+        "Mystery and correspondence"
+      ],
       "legacy": "Symbolism is the bridge from nineteenth century poetry to modernism, shaping Eliot, Pound, Stevens and theatre from Maeterlinck to Beckett. Its idea of the suggestive image remains central to lyric poetry.",
-      "memoryHook": "Do not name the thing, evoke it: symbol and music carry what statement cannot."
+      "memoryHook": "Do not name the thing, evoke it: symbol and music carry what statement cannot.",
+      "suggestedReadings": [
+        {
+          "title": "The Role of Symbolism in Modern Fiction",
+          "url": "https://www.authormasoncarter.com/2026/09/the-role-of-symbolism-in-modern-fiction.html"
+        },
+        {
+          "title": "Symbols and Symbolism in Hamlet",
+          "url": "https://www.authormasoncarter.com/2026/09/symbols-and-symbolism-in-hamlet-by.html"
+        },
+        {
+          "title": "The Second Coming by W. B. Yeats: Summary",
+          "url": "https://www.authormasoncarter.com/2026/12/the-second-coming-wb-yeats-summary.html"
+        },
+        {
+          "title": "The Wild Swans at Coole by W. B. Yeats",
+          "url": "https://www.authormasoncarter.com/2026/12/the-wild-swans-at-coole-wb-yeats.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Symbolism Explained: Baudelaire, Mallarme and Suggestion",
+          "note": "Poems that suggest feelings through symbols instead of stating them."
+        },
+        {
+          "title": "Baudelaire's Les Fleurs du mal Explained",
+          "note": "Beauty in evil, city life and modern feeling in Baudelaire's poems."
+        },
+        {
+          "title": "Symbolism and Yeats: From French Poems to Irish Myth",
+          "note": "How Yeats took symbolist methods into his own poetry."
+        }
+      ]
     },
     {
       "name": "Modernism",
@@ -343,18 +1357,92 @@
       "region": "Europe and America, with global reach",
       "overview": "Modernism was a broad revolt against nineteenth century conventions in the face of urbanisation, new science, psychoanalysis and the First World War. Joyce, Woolf, Eliot, Faulkner and others experimented with stream of consciousness, fragmentation, myth and unreliable narration. No single manifesto covers it, but the demand to make it new runs through the period.",
       "philosophy": "Traditional forms and certainties no longer fitted modern experience, so art had to find new structures for a fractured world. Subjective consciousness, time and language itself became central subjects.",
-      "characteristics": ["Stream of consciousness and interior monologue", "Fragmentation and collage", "Myth used to order modern chaos", "Unreliable and multiple narrators", "Difficulty and allusion as deliberate method"],
-      "keyAuthors": ["James Joyce", "Virginia Woolf", "T. S. Eliot", "William Faulkner", "Ezra Pound"],
-      "majorWorks": [
-        {"title": "Heart of Darkness", "author": "Joseph Conrad", "year": 1899},
-        {"title": "Ulysses", "author": "James Joyce", "year": 1922},
-        {"title": "The Waste Land", "author": "T. S. Eliot", "year": 1922},
-        {"title": "Mrs Dalloway", "author": "Virginia Woolf", "year": 1925},
-        {"title": "The Sound and the Fury", "author": "William Faulkner", "year": 1929}
+      "characteristics": [
+        "Stream of consciousness and interior monologue",
+        "Fragmentation and collage",
+        "Myth used to order modern chaos",
+        "Unreliable and multiple narrators",
+        "Difficulty and allusion as deliberate method"
       ],
-      "themes": ["Alienation and the city", "Time, memory and consciousness", "War and cultural collapse", "Identity and the self", "Art against mass culture"],
+      "keyAuthors": [
+        "James Joyce",
+        "Virginia Woolf",
+        "T. S. Eliot",
+        "William Faulkner",
+        "Ezra Pound"
+      ],
+      "majorWorks": [
+        {
+          "title": "Heart of Darkness",
+          "author": "Joseph Conrad",
+          "year": 1899
+        },
+        {
+          "title": "Ulysses",
+          "author": "James Joyce",
+          "year": 1922
+        },
+        {
+          "title": "The Waste Land",
+          "author": "T. S. Eliot",
+          "year": 1922
+        },
+        {
+          "title": "Mrs Dalloway",
+          "author": "Virginia Woolf",
+          "year": 1925
+        },
+        {
+          "title": "The Sound and the Fury",
+          "author": "William Faulkner",
+          "year": 1929
+        }
+      ],
+      "themes": [
+        "Alienation and the city",
+        "Time, memory and consciousness",
+        "War and cultural collapse",
+        "Identity and the self",
+        "Art against mass culture"
+      ],
       "legacy": "Modernism transformed the novel and poem so thoroughly that later writing still works in its shadow, whether extending or resisting it. Its techniques are now taught as basic literary craft.",
-      "memoryHook": "Make it new: old forms broke, so consciousness and fragments carry the story."
+      "memoryHook": "Make it new: old forms broke, so consciousness and fragments carry the story.",
+      "suggestedReadings": [
+        {
+          "title": "Heart of Darkness by Joseph Conrad",
+          "url": "https://www.authormasoncarter.com/2026/11/heart-of-darkness-joseph-conrad.html"
+        },
+        {
+          "title": "Critical Analysis of Heart of Darkness",
+          "url": "https://www.authormasoncarter.com/2026/12/critical-analysis-of-heart-of-darkness.html"
+        },
+        {
+          "title": "James Joyce's Portrait of the Artist",
+          "url": "https://www.authormasoncarter.com/2026/11/james-joyces-portrait-of-artist-as.html"
+        },
+        {
+          "title": "Virginia Woolf's Mrs Dalloway Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/virginia-woolfs-mrs-dalloway-quiz-20.html"
+        },
+        {
+          "title": "T. S. Eliot's The Waste Land Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/ts-eliots-waste-land-quiz-20-mcqs-on.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Modernism Explained: Joyce, Woolf, Eliot and the Broken World",
+          "note": "Stream of consciousness, myth and fragments after the First World War."
+        },
+        {
+          "title": "Modernism vs Postmodernism: Simple Differences",
+          "note": "Two ways of doubting old certainties, compared clearly."
+        },
+        {
+          "title": "Stream of Consciousness Explained with Examples",
+          "note": "How Woolf and Joyce show thought moving inside the mind."
+        }
+      ]
     },
     {
       "name": "Imagism",
@@ -365,17 +1453,83 @@
       "region": "London and America",
       "overview": "Imagism was a short, sharp campaign for precision in poetry, led by Ezra Pound with H.D., Richard Aldington and Amy Lowell. Its rules demanded direct treatment of the thing, no unnecessary words and rhythm composed by musical phrase rather than metronome. Anthologies between 1914 and 1917 spread the programme widely.",
       "philosophy": "An image, presented exactly and without decoration, could carry emotion and thought more powerfully than abstraction or rhetoric. Poetry should be hard, clear and economical, closer to sculpture than to music.",
-      "characteristics": ["Direct presentation of the image", "Economy: no word that does not contribute", "Free verse and musical phrasing", "Concrete, visual detail", "Influence of haiku and classical epigram"],
-      "keyAuthors": ["Ezra Pound", "H.D.", "Richard Aldington", "Amy Lowell", "F. S. Flint"],
-      "majorWorks": [
-        {"title": "Des Imagistes", "author": "Ezra Pound (editor)", "year": 1914},
-        {"title": "Cathay", "author": "Ezra Pound", "year": 1915},
-        {"title": "Some Imagist Poets", "author": "Amy Lowell (editor)", "year": 1915},
-        {"title": "Sea Garden", "author": "H.D.", "year": 1916}
+      "characteristics": [
+        "Direct presentation of the image",
+        "Economy: no word that does not contribute",
+        "Free verse and musical phrasing",
+        "Concrete, visual detail",
+        "Influence of haiku and classical epigram"
       ],
-      "themes": ["Precision and clarity", "The presented image", "Nature in sharp detail", "Emotion through object", "Against Victorian rhetoric"],
+      "keyAuthors": [
+        "Ezra Pound",
+        "H.D.",
+        "Richard Aldington",
+        "Amy Lowell",
+        "F. S. Flint"
+      ],
+      "majorWorks": [
+        {
+          "title": "Des Imagistes",
+          "author": "Ezra Pound (editor)",
+          "year": 1914
+        },
+        {
+          "title": "Cathay",
+          "author": "Ezra Pound",
+          "year": 1915
+        },
+        {
+          "title": "Some Imagist Poets",
+          "author": "Amy Lowell (editor)",
+          "year": 1915
+        },
+        {
+          "title": "Sea Garden",
+          "author": "H.D.",
+          "year": 1916
+        }
+      ],
+      "themes": [
+        "Precision and clarity",
+        "The presented image",
+        "Nature in sharp detail",
+        "Emotion through object",
+        "Against Victorian rhetoric"
+      ],
       "legacy": "Imagism cleared the ground for modernist poetry and its demand for concrete images still shapes writing workshops. Pound moved on to Vorticism, but the imagist discipline survived in Williams, Moore and many others.",
-      "memoryHook": "One clear image, no wasted words: show the thing and trust it to speak."
+      "memoryHook": "One clear image, no wasted words: show the thing and trust it to speak.",
+      "suggestedReadings": [
+        {
+          "title": "An Immorality by Ezra Pound: Summary",
+          "url": "https://www.authormasoncarter.com/2026/11/an-immorality-by-ezra-pound-summary.html"
+        },
+        {
+          "title": "Anticipation by Amy Lowell: Analysis and Themes",
+          "url": "https://www.authormasoncarter.com/2026/11/anticipation-amy-lowell-analysis-themes.html"
+        },
+        {
+          "title": "Introduction to Modern Poetry",
+          "url": "https://www.authormasoncarter.com/2026/08/introduction-to-modern-poetry.html"
+        },
+        {
+          "title": "Free Verse: 10 Famous Poem Examples",
+          "url": "https://www.authormasoncarter.com/2026/10/free-verse-examples-10-famous-poems.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Imagism Explained: Pound, H.D. and the Clear Image",
+          "note": "Short poems, exact words and no decoration: the imagist rules."
+        },
+        {
+          "title": "Ezra Pound's In a Station of the Metro Explained",
+          "note": "Two lines, one image, and why it changed English poetry."
+        },
+        {
+          "title": "H.D. and Amy Lowell: Women of Imagism",
+          "note": "Their poems and their fight over who led the movement."
+        }
+      ]
     },
     {
       "name": "Dada",
@@ -386,17 +1540,83 @@
       "region": "Zurich, Berlin, Paris and New York",
       "overview": "Dada began in Zurich in 1916, in the Cabaret Voltaire, as artists and writers exiled by the First World War turned to nonsense, chance and provocation. Hugo Ball, Tristan Tzara, Marcel Duchamp and Kurt Schwitters mocked the logic and patriotism they blamed for the catastrophe. Dada was anti art, anti war and deliberately impossible to define.",
       "philosophy": "If rational civilisation produced industrial slaughter, then reason and bourgeois art deserved ridicule. Chance, absurdity and negation were honest responses to a world that had lost its meaning.",
-      "characteristics": ["Nonsense poetry and sound poems", "Collage, photomontage and readymades", "Chance procedures and cut up texts", "Manifestos that contradict themselves", "Performance, provocation and cabaret"],
-      "keyAuthors": ["Hugo Ball", "Tristan Tzara", "Marcel Duchamp", "Kurt Schwitters", "Mina Loy"],
-      "majorWorks": [
-        {"title": "Karawane", "author": "Hugo Ball", "year": 1916},
-        {"title": "Fountain", "author": "Marcel Duchamp", "year": 1917},
-        {"title": "Dada Manifesto", "author": "Tristan Tzara", "year": 1918},
-        {"title": "Anna Blume", "author": "Kurt Schwitters", "year": 1919}
+      "characteristics": [
+        "Nonsense poetry and sound poems",
+        "Collage, photomontage and readymades",
+        "Chance procedures and cut up texts",
+        "Manifestos that contradict themselves",
+        "Performance, provocation and cabaret"
       ],
-      "themes": ["War and absurdity", "Against bourgeois logic", "Chance and chaos", "Art and anti art", "Language broken open"],
+      "keyAuthors": [
+        "Hugo Ball",
+        "Tristan Tzara",
+        "Marcel Duchamp",
+        "Kurt Schwitters",
+        "Mina Loy"
+      ],
+      "majorWorks": [
+        {
+          "title": "Karawane",
+          "author": "Hugo Ball",
+          "year": 1916
+        },
+        {
+          "title": "Fountain",
+          "author": "Marcel Duchamp",
+          "year": 1917
+        },
+        {
+          "title": "Dada Manifesto",
+          "author": "Tristan Tzara",
+          "year": 1918
+        },
+        {
+          "title": "Anna Blume",
+          "author": "Kurt Schwitters",
+          "year": 1919
+        }
+      ],
+      "themes": [
+        "War and absurdity",
+        "Against bourgeois logic",
+        "Chance and chaos",
+        "Art and anti art",
+        "Language broken open"
+      ],
       "legacy": "Dada fed directly into surrealism and later into pop art, punk, conceptual art and cut up writing. Its suspicion of grand rational systems anticipates postmodernism.",
-      "memoryHook": "Reason caused the war, so answer with nonsense: Dada means nothing, on purpose."
+      "memoryHook": "Reason caused the war, so answer with nonsense: Dada means nothing, on purpose.",
+      "suggestedReadings": [
+        {
+          "title": "Surreality: Breton's Manifesto and After",
+          "url": "https://www.authormasoncarter.com/2026/09/surreality-bretons-manifesto-and.html"
+        },
+        {
+          "title": "Modern Poetry in English Literature",
+          "url": "https://www.authormasoncarter.com/2026/07/modern-poetry-in-english-literature.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Dada Explained: Nonsense as Protest",
+          "note": "Ball, Tzara and Duchamp and art against war and logic."
+        },
+        {
+          "title": "Duchamp's Fountain Explained: Is a Urinal Art?",
+          "note": "The readymade that still starts arguments in every art class."
+        },
+        {
+          "title": "Dada vs Surrealism: Simple Differences",
+          "note": "Chance and mockery against dreams and the unconscious."
+        }
+      ]
     },
     {
       "name": "Harlem Renaissance",
@@ -407,18 +1627,88 @@
       "region": "Harlem, New York, and Black America",
       "overview": "The Harlem Renaissance was a flowering of Black literature, music and art centred on Harlem after the Great Migration. Langston Hughes, Zora Neale Hurston, Claude McKay and Jean Toomer wrote poetry, fiction and folklore that asserted Black pride and modern identity. Alain Locke's anthology The New Negro of 1925 announced the movement to a wide public.",
       "philosophy": "Black artists should define themselves rather than accept white stereotypes, drawing on African heritage, folk culture, jazz and blues. Art and racial uplift were linked, though writers argued over how political art should be.",
-      "characteristics": ["Jazz and blues rhythms in poetry", "Folk speech, sermon and storytelling forms", "Pride in Black and African heritage", "Urban scenes of migration and nightlife", "Anthologies, journals and patronage networks"],
-      "keyAuthors": ["Langston Hughes", "Zora Neale Hurston", "Claude McKay", "Jean Toomer", "Alain Locke"],
-      "majorWorks": [
-        {"title": "Cane", "author": "Jean Toomer", "year": 1923},
-        {"title": "The New Negro", "author": "Alain Locke (editor)", "year": 1925},
-        {"title": "The Weary Blues", "author": "Langston Hughes", "year": 1926},
-        {"title": "Home to Harlem", "author": "Claude McKay", "year": 1928},
-        {"title": "Their Eyes Were Watching God", "author": "Zora Neale Hurston", "year": 1937}
+      "characteristics": [
+        "Jazz and blues rhythms in poetry",
+        "Folk speech, sermon and storytelling forms",
+        "Pride in Black and African heritage",
+        "Urban scenes of migration and nightlife",
+        "Anthologies, journals and patronage networks"
       ],
-      "themes": ["Black pride and identity", "Migration and the city", "Folk culture and heritage", "Racism and resistance", "Music, joy and survival"],
+      "keyAuthors": [
+        "Langston Hughes",
+        "Zora Neale Hurston",
+        "Claude McKay",
+        "Jean Toomer",
+        "Alain Locke"
+      ],
+      "majorWorks": [
+        {
+          "title": "Cane",
+          "author": "Jean Toomer",
+          "year": 1923
+        },
+        {
+          "title": "The New Negro",
+          "author": "Alain Locke (editor)",
+          "year": 1925
+        },
+        {
+          "title": "The Weary Blues",
+          "author": "Langston Hughes",
+          "year": 1926
+        },
+        {
+          "title": "Home to Harlem",
+          "author": "Claude McKay",
+          "year": 1928
+        },
+        {
+          "title": "Their Eyes Were Watching God",
+          "author": "Zora Neale Hurston",
+          "year": 1937
+        }
+      ],
+      "themes": [
+        "Black pride and identity",
+        "Migration and the city",
+        "Folk culture and heritage",
+        "Racism and resistance",
+        "Music, joy and survival"
+      ],
       "legacy": "The Harlem Renaissance laid foundations for the Black Arts Movement, the civil rights era and modern Black literature worldwide. Hurston and Hughes are now central to the American canon.",
-      "memoryHook": "The New Negro writes himself: jazz, folklore and pride answer the stereotype."
+      "memoryHook": "The New Negro writes himself: jazz, folklore and pride answer the stereotype.",
+      "suggestedReadings": [
+        {
+          "title": "Their Eyes Were Watching God by Zora Neale Hurston",
+          "url": "https://www.authormasoncarter.com/2026/11/zora-neale-hurstons-their-eyes-were.html"
+        },
+        {
+          "title": "Still Here by Langston Hughes",
+          "url": "https://www.authormasoncarter.com/2026/07/still-here-by-langston-hughes-story.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "The Harlem Renaissance Explained: Hughes, Hurston and New Negro Arts",
+          "note": "Black writers, music and pride in 1920s Harlem."
+        },
+        {
+          "title": "Langston Hughes: Key Poems Explained",
+          "note": "Blues, jazz and everyday Black speech in Hughes's poetry."
+        },
+        {
+          "title": "Zora Neale Hurston and Their Eyes Were Watching God",
+          "note": "Janie's voice, love and freedom in Hurston's great novel."
+        }
+      ]
     },
     {
       "name": "Lost Generation",
@@ -429,19 +1719,83 @@
       "region": "American expatriates in Paris and Europe",
       "overview": "The Lost Generation label, popularised by Hemingway, described young Americans disillusioned by the First World War who gathered in Paris in the 1920s. Hemingway, Fitzgerald, Gertrude Stein and John Dos Passos wrote of expatriate drift, wealth, drink and damaged ideals. Their spare styles and moral scepticism defined an era.",
       "philosophy": "Inherited values had been discredited by the war, leaving individuals to improvise codes of honour, pleasure or endurance. Understatement and irony replaced Victorian moralising.",
-      "characteristics": ["Spare, understated prose", "Expatriate settings in Paris and Europe", "Disillusion after the First World War", "Jazz Age wealth, parties and collapse", "Codes of grace under pressure"],
-      "keyAuthors": ["Ernest Hemingway", "F. Scott Fitzgerald", "Gertrude Stein", "John Dos Passos"],
-      "majorWorks": [
-        {"title": "This Side of Paradise", "author": "F. Scott Fitzgerald", "year": 1920},
-        {"title": "The Great Gatsby", "author": "F. Scott Fitzgerald", "year": 1925},
-        {"title": "The Sun Also Rises", "author": "Ernest Hemingway", "year": 1926},
-        {"title": "A Farewell to Arms", "author": "Ernest Hemingway", "year": 1929}
+      "characteristics": [
+        "Spare, understated prose",
+        "Expatriate settings in Paris and Europe",
+        "Disillusion after the First World War",
+        "Jazz Age wealth, parties and collapse",
+        "Codes of grace under pressure"
       ],
-      "themes": ["Disillusion and drift", "Wealth and the American dream", "Love after catastrophe", "Honour and endurance", "Youth and waste"],
+      "keyAuthors": [
+        "Ernest Hemingway",
+        "F. Scott Fitzgerald",
+        "Gertrude Stein",
+        "John Dos Passos"
+      ],
+      "majorWorks": [
+        {
+          "title": "This Side of Paradise",
+          "author": "F. Scott Fitzgerald",
+          "year": 1920
+        },
+        {
+          "title": "The Great Gatsby",
+          "author": "F. Scott Fitzgerald",
+          "year": 1925
+        },
+        {
+          "title": "The Sun Also Rises",
+          "author": "Ernest Hemingway",
+          "year": 1926
+        },
+        {
+          "title": "A Farewell to Arms",
+          "author": "Ernest Hemingway",
+          "year": 1929
+        }
+      ],
+      "themes": [
+        "Disillusion and drift",
+        "Wealth and the American dream",
+        "Love after catastrophe",
+        "Honour and endurance",
+        "Youth and waste"
+      ],
       "legacy": "Hemingway's iceberg style and Fitzgerald's Gatsby became permanent reference points in American writing. The expatriate myth they created still shapes ideas of the writer abroad.",
-      "memoryHook": "After the war, Paris and understatement: say less, and let the damage show."
-    }
-,
+      "memoryHook": "After the war, Paris and understatement: say less, and let the damage show.",
+      "suggestedReadings": [
+        {
+          "title": "F. Scott Fitzgerald's The Great Gatsby Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/f-scott-fitzgeralds-great-gatsby-quiz.html"
+        },
+        {
+          "title": "Lifting Belly by Gertrude Stein: Analysis",
+          "url": "https://www.authormasoncarter.com/2026/11/lifting-belly-gertrude-stein-analysis.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "The Lost Generation Explained: Hemingway, Fitzgerald and After the War",
+          "note": "Exiles in Paris and writing stripped of fine phrases."
+        },
+        {
+          "title": "Hemingway's Iceberg Theory Explained",
+          "note": "What he leaves out and why the silence carries the feeling."
+        },
+        {
+          "title": "The Great Gatsby: The American Dream Explained",
+          "note": "Wealth, longing and the green light in Fitzgerald's novel."
+        }
+      ]
+    },
     {
       "name": "Surrealism",
       "period": "Early Twentieth Century",
@@ -451,17 +1805,83 @@
       "region": "Paris, then worldwide",
       "overview": "Surrealism grew out of Dada and was launched by André Breton's manifesto of 1924. Breton, Paul Eluard, Louis Aragon and later Aimé Césaire used dream logic, automatic writing and startling juxtapositions to free the imagination from rational control. The movement spread through painting, film, photography and anti colonial politics.",
       "philosophy": "Influenced by Freud, surrealists believed dreams and the unconscious held truths that waking reason suppressed. Liberating desire and imagination was both an artistic and a political revolution.",
-      "characteristics": ["Automatic writing and dream records", "Startling juxtapositions of unlike images", "Chance, games and found objects", "Manifestos and group discipline", "Erotic, violent and oneiric imagery"],
-      "keyAuthors": ["André Breton", "Paul Eluard", "Louis Aragon", "Aimé Césaire", "Leonora Carrington"],
-      "majorWorks": [
-        {"title": "The Magnetic Fields", "author": "André Breton and Philippe Soupault", "year": 1920},
-        {"title": "Manifesto of Surrealism", "author": "André Breton", "year": 1924},
-        {"title": "Nadja", "author": "André Breton", "year": 1928},
-        {"title": "Notebook of a Return to the Native Land", "author": "Aimé Césaire", "year": 1939}
+      "characteristics": [
+        "Automatic writing and dream records",
+        "Startling juxtapositions of unlike images",
+        "Chance, games and found objects",
+        "Manifestos and group discipline",
+        "Erotic, violent and oneiric imagery"
       ],
-      "themes": ["Dreams and the unconscious", "Desire and liberation", "Chance and encounter", "Revolt against bourgeois order", "The marvellous in everyday life"],
+      "keyAuthors": [
+        "André Breton",
+        "Paul Eluard",
+        "Louis Aragon",
+        "Aimé Césaire",
+        "Leonora Carrington"
+      ],
+      "majorWorks": [
+        {
+          "title": "The Magnetic Fields",
+          "author": "André Breton and Philippe Soupault",
+          "year": 1920
+        },
+        {
+          "title": "Manifesto of Surrealism",
+          "author": "André Breton",
+          "year": 1924
+        },
+        {
+          "title": "Nadja",
+          "author": "André Breton",
+          "year": 1928
+        },
+        {
+          "title": "Notebook of a Return to the Native Land",
+          "author": "Aimé Césaire",
+          "year": 1939
+        }
+      ],
+      "themes": [
+        "Dreams and the unconscious",
+        "Desire and liberation",
+        "Chance and encounter",
+        "Revolt against bourgeois order",
+        "The marvellous in everyday life"
+      ],
       "legacy": "Surrealism reshaped poetry, film and advertising, and its methods travelled to Latin America, the Caribbean and the Beat writers. Cesaire and others turned its revolt towards anti colonial liberation.",
-      "memoryHook": "Write the dream before reason wakes: the unconscious is the true author."
+      "memoryHook": "Write the dream before reason wakes: the unconscious is the true author.",
+      "suggestedReadings": [
+        {
+          "title": "Surreality: Breton's Manifesto and After",
+          "url": "https://www.authormasoncarter.com/2026/09/surreality-bretons-manifesto-and.html"
+        },
+        {
+          "title": "A Dream by Edgar Allan Poe: Summary",
+          "url": "https://www.authormasoncarter.com/2026/11/a-dream-edgar-allan-poe-summary.html"
+        },
+        {
+          "title": "Lucid Dreaming Masterclass",
+          "url": "https://www.authormasoncarter.com/2026/09/lucid-dreaming-masterclass.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Surrealism Explained: Breton, Dreams and Automatic Writing",
+          "note": "The unconscious, chance meetings and strange images in plain words."
+        },
+        {
+          "title": "Andre Breton's Surrealist Manifesto Explained",
+          "note": "His definition of surrealism and the methods he proposed."
+        },
+        {
+          "title": "Women Surrealists: Carrington, Kahlo and Others",
+          "note": "Artists long pushed aside and now read at the centre."
+        }
+      ]
     },
     {
       "name": "Existentialist Literature",
@@ -472,18 +1892,87 @@
       "region": "France, with roots in Germany and Denmark",
       "overview": "Existentialist literature gave philosophical ideas narrative and dramatic form, above all in the work of Jean-Paul Sartre, Albert Camus and Simone de Beauvoir. Novels and plays such as Nausea, The Stranger and No Exit stage characters confronting absurdity, freedom and responsibility without divine guarantees. The movement flourished in postwar Paris and influenced writers far beyond France.",
       "philosophy": "Existence precedes essence: human beings have no fixed nature given in advance and must create themselves through choices. Freedom is total and therefore anguishing, and bad faith means pretending otherwise.",
-      "characteristics": ["Philosophical novels and thesis plays", "Characters facing absurd or extreme situations", "First person narration and stark settings", "Freedom, anguish and responsibility as motifs", "Rejection of comforting explanations"],
-      "keyAuthors": ["Jean-Paul Sartre", "Albert Camus", "Simone de Beauvoir", "Samuel Beckett"],
-      "majorWorks": [
-        {"title": "Nausea", "author": "Jean-Paul Sartre", "year": 1938},
-        {"title": "The Stranger", "author": "Albert Camus", "year": 1942},
-        {"title": "The Myth of Sisyphus", "author": "Albert Camus", "year": 1942},
-        {"title": "No Exit", "author": "Jean-Paul Sartre", "year": 1944},
-        {"title": "The Second Sex", "author": "Simone de Beauvoir", "year": 1949}
+      "characteristics": [
+        "Philosophical novels and thesis plays",
+        "Characters facing absurd or extreme situations",
+        "First person narration and stark settings",
+        "Freedom, anguish and responsibility as motifs",
+        "Rejection of comforting explanations"
       ],
-      "themes": ["Freedom and responsibility", "The absurd", "Bad faith and authenticity", "Death and meaning", "Other people and judgement"],
+      "keyAuthors": [
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "Simone de Beauvoir",
+        "Samuel Beckett"
+      ],
+      "majorWorks": [
+        {
+          "title": "Nausea",
+          "author": "Jean-Paul Sartre",
+          "year": 1938
+        },
+        {
+          "title": "The Stranger",
+          "author": "Albert Camus",
+          "year": 1942
+        },
+        {
+          "title": "The Myth of Sisyphus",
+          "author": "Albert Camus",
+          "year": 1942
+        },
+        {
+          "title": "No Exit",
+          "author": "Jean-Paul Sartre",
+          "year": 1944
+        },
+        {
+          "title": "The Second Sex",
+          "author": "Simone de Beauvoir",
+          "year": 1949
+        }
+      ],
+      "themes": [
+        "Freedom and responsibility",
+        "The absurd",
+        "Bad faith and authenticity",
+        "Death and meaning",
+        "Other people and judgement"
+      ],
       "legacy": "Existentialism shaped postwar theatre, the Theatre of the Absurd, feminist thought through Beauvoir and much later fiction about choice and identity. Its vocabulary entered everyday language.",
-      "memoryHook": "No essence, no excuses: you are what your choices make you."
+      "memoryHook": "No essence, no excuses: you are what your choices make you.",
+      "suggestedReadings": [
+        {
+          "title": "Samuel Beckett's Waiting for Godot Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/samuel-becketts-waiting-for-godot-quiz.html"
+        },
+        {
+          "title": "Theatre of the Absurd: Characteristics",
+          "url": "https://www.authormasoncarter.com/2026/10/theatre-of-absurd-characteristics.html"
+        },
+        {
+          "title": "Fyodor Dostoevsky",
+          "url": "https://www.authormasoncarter.com/2026/08/fyodor-dostoevsky.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Existentialist Literature Explained: Sartre, Camus and Freedom",
+          "note": "No given meaning, so each person must choose and answer for it."
+        },
+        {
+          "title": "Camus and the Absurd Explained: The Myth of Sisyphus",
+          "note": "Why Camus says we must imagine Sisyphus happy."
+        },
+        {
+          "title": "Simone de Beauvoir's The Second Sex Explained",
+          "note": "How woman became the Other and what freedom requires."
+        }
+      ]
     },
     {
       "name": "Beat Generation",
@@ -494,17 +1983,83 @@
       "region": "New York and San Francisco, United States",
       "overview": "The Beats were a loose circle of American writers who met in the 1940s and broke through in the 1950s with Howl, On the Road and Naked Lunch. Jack Kerouac, Allen Ginsberg and William S. Burroughs celebrated spontaneity, jazz, travel, drugs and spiritual seeking against suburban conformity. Their readings and obscenity trials made them countercultural celebrities.",
       "philosophy": "Beat suggested both beaten down and beatific: exhausted by materialist America, yet open to ecstasy and holiness in ordinary or marginal life. Spontaneous composition was meant to keep writing as alive as jazz improvisation.",
-      "characteristics": ["Spontaneous, breath based prose and verse", "Road journeys and hitchhiking America", "Jazz rhythms and oral performance", "Confessional candour about sex and drugs", "Buddhist and mystical seeking"],
-      "keyAuthors": ["Jack Kerouac", "Allen Ginsberg", "William S. Burroughs", "Lawrence Ferlinghetti", "Diane di Prima"],
-      "majorWorks": [
-        {"title": "Howl", "author": "Allen Ginsberg", "year": 1956},
-        {"title": "On the Road", "author": "Jack Kerouac", "year": 1957},
-        {"title": "A Coney Island of the Mind", "author": "Lawrence Ferlinghetti", "year": 1958},
-        {"title": "Naked Lunch", "author": "William S. Burroughs", "year": 1959}
+      "characteristics": [
+        "Spontaneous, breath based prose and verse",
+        "Road journeys and hitchhiking America",
+        "Jazz rhythms and oral performance",
+        "Confessional candour about sex and drugs",
+        "Buddhist and mystical seeking"
       ],
-      "themes": ["Freedom against conformity", "The road and America", "Ecstasy and madness", "Friendship and community", "Spiritual hunger"],
+      "keyAuthors": [
+        "Jack Kerouac",
+        "Allen Ginsberg",
+        "William S. Burroughs",
+        "Lawrence Ferlinghetti",
+        "Diane di Prima"
+      ],
+      "majorWorks": [
+        {
+          "title": "Howl",
+          "author": "Allen Ginsberg",
+          "year": 1956
+        },
+        {
+          "title": "On the Road",
+          "author": "Jack Kerouac",
+          "year": 1957
+        },
+        {
+          "title": "A Coney Island of the Mind",
+          "author": "Lawrence Ferlinghetti",
+          "year": 1958
+        },
+        {
+          "title": "Naked Lunch",
+          "author": "William S. Burroughs",
+          "year": 1959
+        }
+      ],
+      "themes": [
+        "Freedom against conformity",
+        "The road and America",
+        "Ecstasy and madness",
+        "Friendship and community",
+        "Spiritual hunger"
+      ],
       "legacy": "The Beats prepared the 1960s counterculture, performance poetry, punk and much confessional and spoken word writing. Their censorship battles widened what American literature could print.",
-      "memoryHook": "First thought, best thought: hit the road and write it like jazz."
+      "memoryHook": "First thought, best thought: hit the road and write it like jazz.",
+      "suggestedReadings": [
+        {
+          "title": "Modern Poetry in English Literature",
+          "url": "https://www.authormasoncarter.com/2026/07/modern-poetry-in-english-literature.html"
+        },
+        {
+          "title": "Free Verse: 10 Famous Poem Examples",
+          "url": "https://www.authormasoncarter.com/2026/10/free-verse-examples-10-famous-poems.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "The Beat Generation Explained: Kerouac, Ginsberg and the Road",
+          "note": "Spontaneous writing, jazz rhythms and revolt against conformity."
+        },
+        {
+          "title": "Allen Ginsberg's Howl Explained",
+          "note": "The long lines, the madness and the trial that freed the poem."
+        },
+        {
+          "title": "Jack Kerouac's On the Road: Summary and Themes",
+          "note": "Speed, friendship and searching across America."
+        }
+      ]
     },
     {
       "name": "Magical Realism",
@@ -515,18 +2070,88 @@
       "region": "Latin America first, then worldwide",
       "overview": "Magical realism tells stories in which marvellous events occur within an otherwise realistic world and are narrated without surprise. Alejo Carpentier's idea of the marvellous real and Miguel Ángel Asturias prepared the way for Gabriel García Márquez, whose One Hundred Years of Solitude made the mode globally famous. Writers from Salman Rushdie to Isabel Allende adapted it to their own histories.",
       "philosophy": "For many of its writers, European realism could not capture realities shaped by colonialism, myth, oral tradition and political violence. The marvellous is presented as part of lived reality, not as escape from it.",
-      "characteristics": ["Marvellous events in a realistic setting", "Matter of fact narration of the impossible", "Myth, folklore and oral storytelling", "Cyclical time and repeating names", "Political history retold through fable"],
-      "keyAuthors": ["Gabriel García Márquez", "Alejo Carpentier", "Miguel Ángel Asturias", "Isabel Allende", "Salman Rushdie"],
-      "majorWorks": [
-        {"title": "The Kingdom of This World", "author": "Alejo Carpentier", "year": 1949},
-        {"title": "Men of Maize", "author": "Miguel Ángel Asturias", "year": 1949},
-        {"title": "One Hundred Years of Solitude", "author": "Gabriel García Márquez", "year": 1967},
-        {"title": "Midnight's Children", "author": "Salman Rushdie", "year": 1981},
-        {"title": "Like Water for Chocolate", "author": "Laura Esquivel", "year": 1989}
+      "characteristics": [
+        "Marvellous events in a realistic setting",
+        "Matter of fact narration of the impossible",
+        "Myth, folklore and oral storytelling",
+        "Cyclical time and repeating names",
+        "Political history retold through fable"
       ],
-      "themes": ["History and myth", "Colonialism and power", "Family and cyclical time", "Love, death and ghosts", "The marvellous everyday"],
+      "keyAuthors": [
+        "Gabriel García Márquez",
+        "Alejo Carpentier",
+        "Miguel Ángel Asturias",
+        "Isabel Allende",
+        "Salman Rushdie"
+      ],
+      "majorWorks": [
+        {
+          "title": "The Kingdom of This World",
+          "author": "Alejo Carpentier",
+          "year": 1949
+        },
+        {
+          "title": "Men of Maize",
+          "author": "Miguel Ángel Asturias",
+          "year": 1949
+        },
+        {
+          "title": "One Hundred Years of Solitude",
+          "author": "Gabriel García Márquez",
+          "year": 1967
+        },
+        {
+          "title": "Midnight's Children",
+          "author": "Salman Rushdie",
+          "year": 1981
+        },
+        {
+          "title": "Like Water for Chocolate",
+          "author": "Laura Esquivel",
+          "year": 1989
+        }
+      ],
+      "themes": [
+        "History and myth",
+        "Colonialism and power",
+        "Family and cyclical time",
+        "Love, death and ghosts",
+        "The marvellous everyday"
+      ],
       "legacy": "Magical realism transformed world fiction and gave postcolonial writers a mode that honoured local belief and oral forms. It remains influential, though critics warn against treating it as a formula for whole continents.",
-      "memoryHook": "Ghosts at the breakfast table, reported like weather: the marvellous is real here."
+      "memoryHook": "Ghosts at the breakfast table, reported like weather: the marvellous is real here.",
+      "suggestedReadings": [
+        {
+          "title": "Magical Realism: From Franz Roh to Latin America",
+          "url": "https://www.authormasoncarter.com/2026/09/magical-realism-from-franz-roh-to-latin.html"
+        },
+        {
+          "title": "The Ultimate Database of Magical Realism",
+          "url": "https://www.authormasoncarter.com/2026/07/ultimate-database-of-magical-realism.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Magical Realism Explained: Garcia Marquez and the Marvellous Real",
+          "note": "Magic told plainly inside everyday life, with clear examples."
+        },
+        {
+          "title": "One Hundred Years of Solitude: A Simple Guide",
+          "note": "The Buendia family, Macondo and repeating history explained."
+        },
+        {
+          "title": "Magical Realism vs Fantasy: Simple Differences",
+          "note": "Why the magic stays inside the real world in one and leaves it in the other."
+        }
+      ]
     },
     {
       "name": "Theatre of the Absurd",
@@ -537,17 +2162,83 @@
       "region": "Paris, London and beyond",
       "overview": "The Theatre of the Absurd, a label coined by critic Martin Esslin, gathered postwar playwrights such as Samuel Beckett, Eugène Ionesco and Harold Pinter. Their plays strip away plot, character psychology and meaningful dialogue to stage a world without purpose. Waiting for Godot, first performed in Paris in 1953, became the movement's emblem.",
       "philosophy": "After the world wars, inherited beliefs about meaning, progress and communication seemed bankrupt. Rather than argue the absurd as existentialists did, these plays present it directly in form: waiting, repetition and failed speech.",
-      "characteristics": ["Minimal plot and circular structure", "Repetitive, nonsensical or menacing dialogue", "Bare stages and vaudeville routines", "Characters trapped in waiting or routine", "Comedy fused with dread"],
-      "keyAuthors": ["Samuel Beckett", "Eugène Ionesco", "Harold Pinter", "Jean Genet", "Tom Stoppard"],
-      "majorWorks": [
-        {"title": "The Bald Soprano", "author": "Eugène Ionesco", "year": 1950},
-        {"title": "Waiting for Godot", "author": "Samuel Beckett", "year": 1953},
-        {"title": "The Caretaker", "author": "Harold Pinter", "year": 1960},
-        {"title": "Rosencrantz and Guildenstern Are Dead", "author": "Tom Stoppard", "year": 1966}
+      "characteristics": [
+        "Minimal plot and circular structure",
+        "Repetitive, nonsensical or menacing dialogue",
+        "Bare stages and vaudeville routines",
+        "Characters trapped in waiting or routine",
+        "Comedy fused with dread"
       ],
-      "themes": ["Meaninglessness and waiting", "Failure of language", "Power and menace", "Habit against despair", "Death and time"],
+      "keyAuthors": [
+        "Samuel Beckett",
+        "Eugène Ionesco",
+        "Harold Pinter",
+        "Jean Genet",
+        "Tom Stoppard"
+      ],
+      "majorWorks": [
+        {
+          "title": "The Bald Soprano",
+          "author": "Eugène Ionesco",
+          "year": 1950
+        },
+        {
+          "title": "Waiting for Godot",
+          "author": "Samuel Beckett",
+          "year": 1953
+        },
+        {
+          "title": "The Caretaker",
+          "author": "Harold Pinter",
+          "year": 1960
+        },
+        {
+          "title": "Rosencrantz and Guildenstern Are Dead",
+          "author": "Tom Stoppard",
+          "year": 1966
+        }
+      ],
+      "themes": [
+        "Meaninglessness and waiting",
+        "Failure of language",
+        "Power and menace",
+        "Habit against despair",
+        "Death and time"
+      ],
       "legacy": "Absurdist drama permanently widened what theatre could do and influenced comedy, performance art and later playwrights from Caryl Churchill to Martin McDonagh. Godot is revived wherever people feel history has stalled.",
-      "memoryHook": "Nothing happens, twice: waiting itself becomes the play."
+      "memoryHook": "Nothing happens, twice: waiting itself becomes the play.",
+      "suggestedReadings": [
+        {
+          "title": "Theatre of the Absurd: Characteristics",
+          "url": "https://www.authormasoncarter.com/2026/10/theatre-of-absurd-characteristics.html"
+        },
+        {
+          "title": "Samuel Beckett's Waiting for Godot Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/samuel-becketts-waiting-for-godot-quiz.html"
+        },
+        {
+          "title": "Jean Genet: Complete Guide to His Life and Work",
+          "url": "https://www.authormasoncarter.com/2026/08/jean-genet-complete-guide-to-life.html"
+        },
+        {
+          "title": "Modern Drama: Free Online Course",
+          "url": "https://www.authormasoncarter.com/2026/07/modern-drama-free-online-course.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Theatre of the Absurd Explained: Beckett, Ionesco and Waiting",
+          "note": "Plays where language fails and nothing quite happens, on purpose."
+        },
+        {
+          "title": "Waiting for Godot Explained: Who Is Godot?",
+          "note": "The main readings of Beckett's play in simple language."
+        },
+        {
+          "title": "Harold Pinter and the Comedy of Menace",
+          "note": "Pauses, rooms and quiet threats in Pinter's plays."
+        }
+      ]
     },
     {
       "name": "Postcolonial Literature",
@@ -558,18 +2249,88 @@
       "region": "Africa, the Caribbean, South Asia and diasporas worldwide",
       "overview": "Postcolonial literature writes back against empire, examining how colonisation shaped land, language, identity and history. Frantz Fanon's analysis, Chinua Achebe's Things Fall Apart and Jean Rhys's rewriting of Jane Eyre showed colonised peoples reclaiming the story. Edward Said's Orientalism of 1978 helped found postcolonial criticism as an academic field.",
       "philosophy": "Colonial power worked through representation as well as armies, so literature must expose stereotypes and recover suppressed histories. Writers negotiate inherited languages, often English or French, bending them to local experience.",
-      "characteristics": ["Rewriting canonical colonial texts", "Hybrid language and code switching", "Recovered oral traditions and histories", "Migration, exile and diaspora narratives", "Critique of empire and its afterlives"],
-      "keyAuthors": ["Frantz Fanon", "Chinua Achebe", "Jean Rhys", "Edward Said", "Ngugi wa Thiong'o"],
-      "majorWorks": [
-        {"title": "Black Skin, White Masks", "author": "Frantz Fanon", "year": 1952},
-        {"title": "Things Fall Apart", "author": "Chinua Achebe", "year": 1958},
-        {"title": "Wide Sargasso Sea", "author": "Jean Rhys", "year": 1966},
-        {"title": "Orientalism", "author": "Edward Said", "year": 1978},
-        {"title": "The Empire Writes Back", "author": "Bill Ashcroft, Gareth Griffiths and Helen Tiffin", "year": 1989}
+      "characteristics": [
+        "Rewriting canonical colonial texts",
+        "Hybrid language and code switching",
+        "Recovered oral traditions and histories",
+        "Migration, exile and diaspora narratives",
+        "Critique of empire and its afterlives"
       ],
-      "themes": ["Empire and resistance", "Identity and hybridity", "Language and power", "Migration and home", "History retold"],
+      "keyAuthors": [
+        "Frantz Fanon",
+        "Chinua Achebe",
+        "Jean Rhys",
+        "Edward Said",
+        "Ngugi wa Thiong'o"
+      ],
+      "majorWorks": [
+        {
+          "title": "Black Skin, White Masks",
+          "author": "Frantz Fanon",
+          "year": 1952
+        },
+        {
+          "title": "Things Fall Apart",
+          "author": "Chinua Achebe",
+          "year": 1958
+        },
+        {
+          "title": "Wide Sargasso Sea",
+          "author": "Jean Rhys",
+          "year": 1966
+        },
+        {
+          "title": "Orientalism",
+          "author": "Edward Said",
+          "year": 1978
+        },
+        {
+          "title": "The Empire Writes Back",
+          "author": "Bill Ashcroft, Gareth Griffiths and Helen Tiffin",
+          "year": 1989
+        }
+      ],
+      "themes": [
+        "Empire and resistance",
+        "Identity and hybridity",
+        "Language and power",
+        "Migration and home",
+        "History retold"
+      ],
       "legacy": "Postcolonial writing reshaped the canon, university syllabuses and the global novel, with Nobel laureates from several continents. Its questions about who tells the story now reach into every literary field.",
-      "memoryHook": "The empire writes back: the colonised reclaim the story and the language."
+      "memoryHook": "The empire writes back: the colonised reclaim the story and the language.",
+      "suggestedReadings": [
+        {
+          "title": "Chinua Achebe's Things Fall Apart Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/chinua-achebes-things-fall-apart-quiz.html"
+        },
+        {
+          "title": "Jean Rhys's Wide Sargasso Sea Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/jean-rhyss-wide-sargasso-sea-quiz-20.html"
+        },
+        {
+          "title": "Posthumanism and the Colonial Construction of Humanity",
+          "url": "https://www.authormasoncarter.com/2026/09/posthumanism-and-colonial-construction.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Postcolonial Literature Explained: Achebe, Rhys, Said and Empire",
+          "note": "Writing back to empire and reclaiming history and language."
+        },
+        {
+          "title": "Things Fall Apart Explained: Okonkwo and Colonial Change",
+          "note": "Achebe's novel and the world the missionaries broke."
+        },
+        {
+          "title": "Edward Said's Orientalism Explained Simply",
+          "note": "How the West invented the East it claimed only to describe."
+        }
+      ]
     },
     {
       "name": "Kitchen Sink Realism",
@@ -580,18 +2341,88 @@
       "region": "Britain",
       "overview": "Kitchen sink realism brought working class life to the British stage, screen and novel in the late 1950s. John Osborne's Look Back in Anger of 1956 announced the angry young man, and Shelagh Delaney, Alan Sillitoe and John Braine wrote of cramped rooms, factories, pubs and frustrated ambition. The label was often used dismissively, but the work changed British culture.",
       "philosophy": "Against drawing room drama and cosy film, these writers insisted that ordinary working class experience deserved serious, unsentimental treatment. Class, housing, sex and boredom were political subjects.",
-      "characteristics": ["Working class homes and workplaces", "Regional speech and blunt dialogue", "Angry, frustrated young protagonists", "Domestic detail: the literal kitchen sink", "Sexual candour and social criticism"],
-      "keyAuthors": ["John Osborne", "Shelagh Delaney", "Alan Sillitoe", "John Braine", "Keith Waterhouse"],
-      "majorWorks": [
-        {"title": "Look Back in Anger", "author": "John Osborne", "year": 1956},
-        {"title": "Room at the Top", "author": "John Braine", "year": 1957},
-        {"title": "A Taste of Honey", "author": "Shelagh Delaney", "year": 1958},
-        {"title": "Saturday Night and Sunday Morning", "author": "Alan Sillitoe", "year": 1958},
-        {"title": "Billy Liar", "author": "Keith Waterhouse", "year": 1959}
+      "characteristics": [
+        "Working class homes and workplaces",
+        "Regional speech and blunt dialogue",
+        "Angry, frustrated young protagonists",
+        "Domestic detail: the literal kitchen sink",
+        "Sexual candour and social criticism"
       ],
-      "themes": ["Class and ambition", "Anger at the establishment", "Sex, pregnancy and respectability", "Work and boredom", "Escape from the provinces"],
+      "keyAuthors": [
+        "John Osborne",
+        "Shelagh Delaney",
+        "Alan Sillitoe",
+        "John Braine",
+        "Keith Waterhouse"
+      ],
+      "majorWorks": [
+        {
+          "title": "Look Back in Anger",
+          "author": "John Osborne",
+          "year": 1956
+        },
+        {
+          "title": "Room at the Top",
+          "author": "John Braine",
+          "year": 1957
+        },
+        {
+          "title": "A Taste of Honey",
+          "author": "Shelagh Delaney",
+          "year": 1958
+        },
+        {
+          "title": "Saturday Night and Sunday Morning",
+          "author": "Alan Sillitoe",
+          "year": 1958
+        },
+        {
+          "title": "Billy Liar",
+          "author": "Keith Waterhouse",
+          "year": 1959
+        }
+      ],
+      "themes": [
+        "Class and ambition",
+        "Anger at the establishment",
+        "Sex, pregnancy and respectability",
+        "Work and boredom",
+        "Escape from the provinces"
+      ],
       "legacy": "Kitchen sink work opened British theatre and cinema to new voices and subjects, preparing the way for social realism in film and television. Delaney's success at nineteen remains a landmark for women playwrights.",
-      "memoryHook": "No drawing rooms: the cramped flat and the factory gate become the stage."
+      "memoryHook": "No drawing rooms: the cramped flat and the factory gate become the stage.",
+      "suggestedReadings": [
+        {
+          "title": "Modern Drama: Free Online Course",
+          "url": "https://www.authormasoncarter.com/2026/07/modern-drama-free-online-course.html"
+        },
+        {
+          "title": "Of Mice and Men by John Steinbeck: Complete Guide",
+          "url": "https://www.authormasoncarter.com/2026/11/of-mice-and-men-john-steinbeck-complete.html"
+        },
+        {
+          "title": "Hard Times by Charles Dickens: Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/12/hard-times-by-charles-dickens-study.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Kitchen Sink Realism Explained: Osborne, Delaney and Angry Young Men",
+          "note": "Working class rooms, real speech and postwar anger on stage."
+        },
+        {
+          "title": "Look Back in Anger Explained: Jimmy Porter and His Age",
+          "note": "Why one angry speech changed British theatre."
+        },
+        {
+          "title": "A Taste of Honey by Shelagh Delaney Explained",
+          "note": "Jo, her mother and tenderness inside a hard life."
+        }
+      ]
     },
     {
       "name": "Confessional Poetry",
@@ -602,18 +2433,88 @@
       "region": "United States",
       "overview": "Confessional poetry broke the modernist rule of impersonality, writing directly about mental illness, family, sexuality and shame. Robert Lowell's Life Studies of 1959 opened the way for Sylvia Plath, Anne Sexton, W. D. Snodgrass and John Berryman. The label was applied by critics and not all the poets welcomed it.",
       "philosophy": "Private suffering, honestly examined, could carry public and artistic truth. The poem became a site of self scrutiny rather than a mask, though artifice and persona never disappeared.",
-      "characteristics": ["First person, autobiographical material", "Mental illness and family history", "Direct address and intimate detail", "Formal control under emotional pressure", "Taboo subjects treated openly"],
-      "keyAuthors": ["Robert Lowell", "Sylvia Plath", "Anne Sexton", "John Berryman", "W. D. Snodgrass"],
-      "majorWorks": [
-        {"title": "Life Studies", "author": "Robert Lowell", "year": 1959},
-        {"title": "Heart's Needle", "author": "W. D. Snodgrass", "year": 1959},
-        {"title": "To Bedlam and Part Way Back", "author": "Anne Sexton", "year": 1960},
-        {"title": "Ariel", "author": "Sylvia Plath", "year": 1965},
-        {"title": "The Dream Songs", "author": "John Berryman", "year": 1969}
+      "characteristics": [
+        "First person, autobiographical material",
+        "Mental illness and family history",
+        "Direct address and intimate detail",
+        "Formal control under emotional pressure",
+        "Taboo subjects treated openly"
       ],
-      "themes": ["Madness and recovery", "Family and inheritance", "The body and sexuality", "Death and suicide", "Self against society"],
+      "keyAuthors": [
+        "Robert Lowell",
+        "Sylvia Plath",
+        "Anne Sexton",
+        "John Berryman",
+        "W. D. Snodgrass"
+      ],
+      "majorWorks": [
+        {
+          "title": "Life Studies",
+          "author": "Robert Lowell",
+          "year": 1959
+        },
+        {
+          "title": "Heart's Needle",
+          "author": "W. D. Snodgrass",
+          "year": 1959
+        },
+        {
+          "title": "To Bedlam and Part Way Back",
+          "author": "Anne Sexton",
+          "year": 1960
+        },
+        {
+          "title": "Ariel",
+          "author": "Sylvia Plath",
+          "year": 1965
+        },
+        {
+          "title": "The Dream Songs",
+          "author": "John Berryman",
+          "year": 1969
+        }
+      ],
+      "themes": [
+        "Madness and recovery",
+        "Family and inheritance",
+        "The body and sexuality",
+        "Death and suicide",
+        "Self against society"
+      ],
       "legacy": "Confessional writing reshaped American poetry and memoir, licensing later generations to treat personal trauma as serious material. Its risks, sensationalism and blurred fact, are still debated.",
-      "memoryHook": "The mask comes off: my breakdown, my family, my poem."
+      "memoryHook": "The mask comes off: my breakdown, my family, my poem.",
+      "suggestedReadings": [
+        {
+          "title": "Night Sweat by Robert Lowell: Summary",
+          "url": "https://www.authormasoncarter.com/2026/07/night-sweat-robert-lowell-summary.html"
+        },
+        {
+          "title": "Sylvia Plath's The Bell Jar Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/sylvia-plaths-bell-jar-quiz-20-mcqs-on.html"
+        },
+        {
+          "title": "Metaphor vs Simile: Shakespeare to Plath",
+          "url": "https://www.authormasoncarter.com/2026/09/metaphor-vs-simile-literary-comparison.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Confessional Poetry Explained: Plath, Lowell and Sexton",
+          "note": "Private pain made into public art, and the risks of doing so."
+        },
+        {
+          "title": "Sylvia Plath's Ariel Poems Explained",
+          "note": "Lady Lazarus, Daddy and the voice of Ariel in plain words."
+        },
+        {
+          "title": "Robert Lowell's Life Studies Explained",
+          "note": "The book that opened American poetry to family secrets."
+        }
+      ]
     },
     {
       "name": "Oulipo",
@@ -624,18 +2525,88 @@
       "region": "France, then international",
       "overview": "Oulipo, the workshop of potential literature, was founded in Paris in 1960 by Raymond Queneau and François Le Lionnais. Its members invent constraints, such as writing without a chosen letter, and treat them as engines of invention rather than restrictions. Georges Perec's lipogram novel and Italo Calvino's combinatorial fiction are its best known achievements.",
       "philosophy": "Constraint liberates: a strict formal rule forces writers past habit and cliche into discoveries they would never choose freely. Literature can be explored systematically, almost mathematically, for its unrealised possibilities.",
-      "characteristics": ["Self imposed formal constraints", "Lipograms, palindromes and combinatorial texts", "Mathematics and games as structures", "Playfulness with serious intent", "Collaborative invention of new forms"],
-      "keyAuthors": ["Raymond Queneau", "Georges Perec", "Italo Calvino", "Harry Mathews", "Anne Garréta"],
-      "majorWorks": [
-        {"title": "Exercises in Style", "author": "Raymond Queneau", "year": 1947},
-        {"title": "A Hundred Thousand Billion Poems", "author": "Raymond Queneau", "year": 1961},
-        {"title": "The Void", "author": "Georges Perec", "year": 1969},
-        {"title": "Life: A User's Manual", "author": "Georges Perec", "year": 1978},
-        {"title": "If on a winter's night a traveller", "author": "Italo Calvino", "year": 1979}
+      "characteristics": [
+        "Self imposed formal constraints",
+        "Lipograms, palindromes and combinatorial texts",
+        "Mathematics and games as structures",
+        "Playfulness with serious intent",
+        "Collaborative invention of new forms"
       ],
-      "themes": ["Constraint and freedom", "Language as material", "Play and system", "Memory and absence", "Infinite combinations"],
+      "keyAuthors": [
+        "Raymond Queneau",
+        "Georges Perec",
+        "Italo Calvino",
+        "Harry Mathews",
+        "Anne Garréta"
+      ],
+      "majorWorks": [
+        {
+          "title": "Exercises in Style",
+          "author": "Raymond Queneau",
+          "year": 1947
+        },
+        {
+          "title": "A Hundred Thousand Billion Poems",
+          "author": "Raymond Queneau",
+          "year": 1961
+        },
+        {
+          "title": "The Void",
+          "author": "Georges Perec",
+          "year": 1969
+        },
+        {
+          "title": "Life: A User's Manual",
+          "author": "Georges Perec",
+          "year": 1978
+        },
+        {
+          "title": "If on a winter's night a traveller",
+          "author": "Italo Calvino",
+          "year": 1979
+        }
+      ],
+      "themes": [
+        "Constraint and freedom",
+        "Language as material",
+        "Play and system",
+        "Memory and absence",
+        "Infinite combinations"
+      ],
       "legacy": "Oulipo influenced experimental writing, digital literature and the idea of the writer as designer of systems. Its exercises are now common in creative writing teaching.",
-      "memoryHook": "Ban a letter, gain a novel: the rule is the muse."
+      "memoryHook": "Ban a letter, gain a novel: the rule is the muse.",
+      "suggestedReadings": [
+        {
+          "title": "How a Novel Works: Narrators, Techniques, Characters",
+          "url": "https://www.authormasoncarter.com/2026/11/how-novel-works-narrators-techniques.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        },
+        {
+          "title": "Class with Mason",
+          "url": "https://www.authormasoncarter.com/p/class-with-mason-school-of-literary.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Oulipo Explained: Queneau, Perec and Writing by Rules",
+          "note": "Constraints as games that set the imagination free."
+        },
+        {
+          "title": "Georges Perec's A Void: The Novel Without the Letter E",
+          "note": "How Perec wrote a whole novel missing one letter, and why."
+        },
+        {
+          "title": "Try It: Oulipo Writing Games for Students",
+          "note": "Simple constraint exercises to try in class or alone."
+        }
+      ]
     },
     {
       "name": "Feminist Writing",
@@ -646,20 +2617,89 @@
       "region": "International, with strong British and American currents",
       "overview": "Modern feminist writing gathered force with second wave feminism in the 1960s, building on earlier work by Mary Wollstonecraft, Virginia Woolf and Simone de Beauvoir. Betty Friedan, Kate Millett and Germaine Greer attacked patriarchal arrangements in criticism, while Angela Carter, Margaret Atwood and Toni Morrison remade fiction from women's experience. Later waves widened the movement across race, class, sexuality and nation.",
       "philosophy": "Literature both reflects and enforces the subordination of women, so writing must expose that system and imagine alternatives. The personal is political: domestic and bodily experience are proper subjects for serious art.",
-      "characteristics": ["Critique of patriarchy in text and canon", "Recovery of neglected women writers", "Rewriting myths and fairy tales", "Body, sexuality and domestic life as subjects", "Experiment with voice and form"],
-      "keyAuthors": ["Simone de Beauvoir", "Germaine Greer", "Angela Carter", "Margaret Atwood", "Toni Morrison"],
-      "majorWorks": [
-        {"title": "The Feminine Mystique", "author": "Betty Friedan", "year": 1963},
-        {"title": "Sexual Politics", "author": "Kate Millett", "year": 1970},
-        {"title": "The Female Eunuch", "author": "Germaine Greer", "year": 1970},
-        {"title": "The Bloody Chamber", "author": "Angela Carter", "year": 1979},
-        {"title": "The Handmaid's Tale", "author": "Margaret Atwood", "year": 1985}
+      "characteristics": [
+        "Critique of patriarchy in text and canon",
+        "Recovery of neglected women writers",
+        "Rewriting myths and fairy tales",
+        "Body, sexuality and domestic life as subjects",
+        "Experiment with voice and form"
       ],
-      "themes": ["Patriarchy and power", "The body and sexuality", "Motherhood and domestic labour", "Voice and silencing", "Rewritten myths"],
+      "keyAuthors": [
+        "Simone de Beauvoir",
+        "Germaine Greer",
+        "Angela Carter",
+        "Margaret Atwood",
+        "Toni Morrison"
+      ],
+      "majorWorks": [
+        {
+          "title": "The Feminine Mystique",
+          "author": "Betty Friedan",
+          "year": 1963
+        },
+        {
+          "title": "Sexual Politics",
+          "author": "Kate Millett",
+          "year": 1970
+        },
+        {
+          "title": "The Female Eunuch",
+          "author": "Germaine Greer",
+          "year": 1970
+        },
+        {
+          "title": "The Bloody Chamber",
+          "author": "Angela Carter",
+          "year": 1979
+        },
+        {
+          "title": "The Handmaid's Tale",
+          "author": "Margaret Atwood",
+          "year": 1985
+        }
+      ],
+      "themes": [
+        "Patriarchy and power",
+        "The body and sexuality",
+        "Motherhood and domestic labour",
+        "Voice and silencing",
+        "Rewritten myths"
+      ],
       "legacy": "Feminist writing transformed the canon, criticism and publishing, and feminist presses and prizes changed who gets read. Its debates, including intersectional critiques, continue to shape contemporary literature.",
-      "memoryHook": "The personal is political: women's lives move from margin to centre."
-    }
-,
+      "memoryHook": "The personal is political: women's lives move from margin to centre.",
+      "suggestedReadings": [
+        {
+          "title": "Women as Protagonists in Contemporary Novels",
+          "url": "https://www.authormasoncarter.com/2026/09/women-as-protagonists-in-contemporary.html"
+        },
+        {
+          "title": "Toni Morrison: Biography and Novels",
+          "url": "https://www.authormasoncarter.com/2026/12/toni-morrison-biography-novels-and.html"
+        },
+        {
+          "title": "Jane Eyre by Charlotte Bronte: Study Guide",
+          "url": "https://www.authormasoncarter.com/2026/12/jane-eyre-by-charlotte-bronte-study.html"
+        },
+        {
+          "title": "Top 10 Women's Rights Speeches",
+          "url": "https://www.authormasoncarter.com/2026/09/top-10-womens-rights-speeches-everyone.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Feminist Writing Explained: Beauvoir to Atwood and Morrison",
+          "note": "Key books, arguments and stories that changed who gets heard."
+        },
+        {
+          "title": "Margaret Atwood's The Handmaid's Tale Explained",
+          "note": "Gilead, control of women's bodies and Offred's quiet resistance."
+        },
+        {
+          "title": "Angela Carter's The Bloody Chamber Explained",
+          "note": "Fairy tales retold with women awake and dangerous."
+        }
+      ]
+    },
     {
       "name": "Black Arts Movement",
       "period": "Postwar",
@@ -669,18 +2709,88 @@
       "region": "United States",
       "overview": "The Black Arts Movement was the cultural arm of Black Power, launched after Malcolm X's assassination in 1965 when Amiri Baraka founded the Black Arts Repertory Theatre School in Harlem. Poets and playwrights such as Gwendolyn Brooks, Sonia Sanchez and Nikki Giovanni built Black presses, journals and theatres. Art was to serve Black liberation and speak in Black voices.",
       "philosophy": "A Black aesthetic, rooted in African and African American culture, should replace white standards of beauty and value. Literature was a weapon and a communal act, judged by its use to Black people.",
-      "characteristics": ["Black vernacular, sermon and blues forms", "Direct political address and exhortation", "Black owned presses and theatres", "African heritage and cultural nationalism", "Performance and communal reading"],
-      "keyAuthors": ["Amiri Baraka", "Gwendolyn Brooks", "Sonia Sanchez", "Nikki Giovanni", "Haki Madhubuti"],
-      "majorWorks": [
-        {"title": "Blues People", "author": "Amiri Baraka", "year": 1963},
-        {"title": "Dutchman", "author": "Amiri Baraka", "year": 1964},
-        {"title": "Black Fire", "author": "Amiri Baraka and Larry Neal (editors)", "year": 1968},
-        {"title": "In the Mecca", "author": "Gwendolyn Brooks", "year": 1968},
-        {"title": "For Colored Girls Who Have Considered Suicide", "author": "Ntozake Shange", "year": 1976}
+      "characteristics": [
+        "Black vernacular, sermon and blues forms",
+        "Direct political address and exhortation",
+        "Black owned presses and theatres",
+        "African heritage and cultural nationalism",
+        "Performance and communal reading"
       ],
-      "themes": ["Black liberation", "Cultural nationalism", "Racism and resistance", "African heritage", "Community and self definition"],
+      "keyAuthors": [
+        "Amiri Baraka",
+        "Gwendolyn Brooks",
+        "Sonia Sanchez",
+        "Nikki Giovanni",
+        "Haki Madhubuti"
+      ],
+      "majorWorks": [
+        {
+          "title": "Blues People",
+          "author": "Amiri Baraka",
+          "year": 1963
+        },
+        {
+          "title": "Dutchman",
+          "author": "Amiri Baraka",
+          "year": 1964
+        },
+        {
+          "title": "Black Fire",
+          "author": "Amiri Baraka and Larry Neal (editors)",
+          "year": 1968
+        },
+        {
+          "title": "In the Mecca",
+          "author": "Gwendolyn Brooks",
+          "year": 1968
+        },
+        {
+          "title": "For Colored Girls Who Have Considered Suicide",
+          "author": "Ntozake Shange",
+          "year": 1976
+        }
+      ],
+      "themes": [
+        "Black liberation",
+        "Cultural nationalism",
+        "Racism and resistance",
+        "African heritage",
+        "Community and self definition"
+      ],
       "legacy": "The movement built lasting Black literary institutions and fed hip hop, spoken word and later Black feminist writing. Its insistence that aesthetics are political remains influential far beyond its decade.",
-      "memoryHook": "Art for liberation: Black voices, Black presses, Black standards of beauty."
+      "memoryHook": "Art for liberation: Black voices, Black presses, Black standards of beauty.",
+      "suggestedReadings": [
+        {
+          "title": "Still Here by Langston Hughes",
+          "url": "https://www.authormasoncarter.com/2026/07/still-here-by-langston-hughes-story.html"
+        },
+        {
+          "title": "Toni Morrison: Biography and Novels",
+          "url": "https://www.authormasoncarter.com/2026/12/toni-morrison-biography-novels-and.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "The Black Arts Movement Explained: Baraka, Brooks and Black Pride",
+          "note": "Art as weapon and celebration in 1960s Black America."
+        },
+        {
+          "title": "Gwendolyn Brooks: Key Poems Explained",
+          "note": "Chicago life, form and quiet power in Brooks's poetry."
+        },
+        {
+          "title": "Amiri Baraka's Dutchman Explained",
+          "note": "A subway meeting that turns into a national argument."
+        }
+      ]
     },
     {
       "name": "Postmodernism",
@@ -691,18 +2801,88 @@
       "region": "America and Europe, then worldwide",
       "overview": "Postmodernism describes writing sceptical of grand narratives, stable selves and the boundary between high and popular culture. Thomas Pynchon, Don DeLillo, Angela Carter and Salman Rushdie mixed metafiction, parody, history and genre play. Jean-François Lyotard's The Postmodern Condition of 1979 gave the tendency its best known philosophical statement.",
       "philosophy": "Truth and meaning are constructed in language and culture rather than simply found, so texts draw attention to their own making. Irony, intertextuality and suspicion of authority replace modernist faith in depth and progress.",
-      "characteristics": ["Metafiction and self conscious narration", "Parody, pastiche and intertextuality", "Mixing high and popular culture", "Fragmented, multiple or unreliable selves", "Historiographic metafiction"],
-      "keyAuthors": ["Thomas Pynchon", "Don DeLillo", "Angela Carter", "Jorge Luis Borges", "Italo Calvino"],
-      "majorWorks": [
-        {"title": "Slaughterhouse-Five", "author": "Kurt Vonnegut", "year": 1969},
-        {"title": "Gravity's Rainbow", "author": "Thomas Pynchon", "year": 1973},
-        {"title": "The Postmodern Condition", "author": "Jean-François Lyotard", "year": 1979},
-        {"title": "Midnight's Children", "author": "Salman Rushdie", "year": 1981},
-        {"title": "White Noise", "author": "Don DeLillo", "year": 1985}
+      "characteristics": [
+        "Metafiction and self conscious narration",
+        "Parody, pastiche and intertextuality",
+        "Mixing high and popular culture",
+        "Fragmented, multiple or unreliable selves",
+        "Historiographic metafiction"
       ],
-      "themes": ["Simulation and media", "History as construction", "Identity and fragmentation", "Paranoia and systems", "Language and reality"],
+      "keyAuthors": [
+        "Thomas Pynchon",
+        "Don DeLillo",
+        "Angela Carter",
+        "Jorge Luis Borges",
+        "Italo Calvino"
+      ],
+      "majorWorks": [
+        {
+          "title": "Slaughterhouse-Five",
+          "author": "Kurt Vonnegut",
+          "year": 1969
+        },
+        {
+          "title": "Gravity's Rainbow",
+          "author": "Thomas Pynchon",
+          "year": 1973
+        },
+        {
+          "title": "The Postmodern Condition",
+          "author": "Jean-François Lyotard",
+          "year": 1979
+        },
+        {
+          "title": "Midnight's Children",
+          "author": "Salman Rushdie",
+          "year": 1981
+        },
+        {
+          "title": "White Noise",
+          "author": "Don DeLillo",
+          "year": 1985
+        }
+      ],
+      "themes": [
+        "Simulation and media",
+        "History as construction",
+        "Identity and fragmentation",
+        "Paranoia and systems",
+        "Language and reality"
+      ],
       "legacy": "Postmodern techniques are now part of the mainstream toolkit, and reactions against its irony produced movements such as New Sincerity. Its critique of grand narratives still frames cultural debate.",
-      "memoryHook": "No grand story survives: the text knows it is a text, and winks."
+      "memoryHook": "No grand story survives: the text knows it is a text, and winks.",
+      "suggestedReadings": [
+        {
+          "title": "Kurt Vonnegut's Slaughterhouse-Five Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/kurt-vonneguts-slaughterhouse-five-quiz.html"
+        },
+        {
+          "title": "How a Novel Works: Narrators, Techniques, Characters",
+          "url": "https://www.authormasoncarter.com/2026/11/how-novel-works-narrators-techniques.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Postmodernism Explained: Pynchon, Borges and Playful Doubt",
+          "note": "Irony, pastiche and stories about stories in simple language."
+        },
+        {
+          "title": "Modernism vs Postmodernism: Simple Differences",
+          "note": "Two ways of doubting old certainties, compared clearly."
+        },
+        {
+          "title": "Metafiction Explained with Examples",
+          "note": "Novels that know they are novels, from Borges to Carter."
+        }
+      ]
     },
     {
       "name": "Cyberpunk",
@@ -713,17 +2893,83 @@
       "region": "United States and Canada, then worldwide",
       "overview": "Cyberpunk fused hard boiled crime writing with near future technology: cyberspace, implants, megacorporations and street level hackers. William Gibson's Neuromancer of 1984 defined the mode, and Bruce Sterling's Mirrorshades anthology named its generation. Its vision of networked, corporate dominated futures proved strikingly prescient.",
       "philosophy": "Technology is not a distant wonder but a street level force that reshapes bodies, crime and power. The future arrives unevenly, and the interesting stories belong to those hacking the system from below.",
-      "characteristics": ["Cyberspace and virtual reality", "Body modification and implants", "Megacorporations and weak states", "Noir, hard boiled narration", "Dense, slangy technical diction"],
-      "keyAuthors": ["William Gibson", "Bruce Sterling", "Pat Cadigan", "Neal Stephenson", "Rudy Rucker"],
-      "majorWorks": [
-        {"title": "Neuromancer", "author": "William Gibson", "year": 1984},
-        {"title": "Mirrorshades", "author": "Bruce Sterling (editor)", "year": 1986},
-        {"title": "Snow Crash", "author": "Neal Stephenson", "year": 1992},
-        {"title": "Synners", "author": "Pat Cadigan", "year": 1991}
+      "characteristics": [
+        "Cyberspace and virtual reality",
+        "Body modification and implants",
+        "Megacorporations and weak states",
+        "Noir, hard boiled narration",
+        "Dense, slangy technical diction"
       ],
-      "themes": ["Technology and the body", "Corporate power", "Identity online and offline", "Crime and the street", "Artificial intelligence"],
+      "keyAuthors": [
+        "William Gibson",
+        "Bruce Sterling",
+        "Pat Cadigan",
+        "Neal Stephenson",
+        "Rudy Rucker"
+      ],
+      "majorWorks": [
+        {
+          "title": "Neuromancer",
+          "author": "William Gibson",
+          "year": 1984
+        },
+        {
+          "title": "Mirrorshades",
+          "author": "Bruce Sterling (editor)",
+          "year": 1986
+        },
+        {
+          "title": "Snow Crash",
+          "author": "Neal Stephenson",
+          "year": 1992
+        },
+        {
+          "title": "Synners",
+          "author": "Pat Cadigan",
+          "year": 1991
+        }
+      ],
+      "themes": [
+        "Technology and the body",
+        "Corporate power",
+        "Identity online and offline",
+        "Crime and the street",
+        "Artificial intelligence"
+      ],
       "legacy": "Cyberpunk supplied the vocabulary of cyberspace and shaped film, games, fashion and how the internet was imagined. Later writers, including Afrofuturists, revised its futures for other cultures and climates.",
-      "memoryHook": "High tech, low life: hackers and implants under corporate neon."
+      "memoryHook": "High tech, low life: hackers and implants under corporate neon.",
+      "suggestedReadings": [
+        {
+          "title": "The Time Machine by H. G. Wells: Complete Guide",
+          "url": "https://www.authormasoncarter.com/2026/11/the-time-machine-h-g-wells-complete.html"
+        },
+        {
+          "title": "The War of the Worlds by H. G. Wells: Complete Guide",
+          "url": "https://www.authormasoncarter.com/2026/11/the-war-of-worlds-h-g-wells-complete.html"
+        },
+        {
+          "title": "Aldous Huxley's Brave New World Quiz",
+          "url": "https://www.authormasoncarter.com/2026/11/aldous-huxleys-brave-new-world-quiz-20.html"
+        },
+        {
+          "title": "Can Literature Predict the Future?",
+          "url": "https://www.authormasoncarter.com/2026/09/can-literature-predict-future.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Cyberpunk Explained: Gibson, Neuromancer and High Tech Low Life",
+          "note": "Hackers, corporations and cyberspace in plain words."
+        },
+        {
+          "title": "William Gibson's Neuromancer: Summary and Themes",
+          "note": "Case, Molly and the run that invented a genre."
+        },
+        {
+          "title": "Cyberpunk vs Steampunk: Simple Differences",
+          "note": "Future computers against steam age machines."
+        }
+      ]
     },
     {
       "name": "Dirty Realism",
@@ -734,17 +2980,83 @@
       "region": "United States",
       "overview": "Dirty realism was named by Granta editor Bill Buford in 1983 for spare American stories about ordinary, often marginal lives. Raymond Carver, Richard Ford, Tobias Wolff and Denis Johnson wrote of waitresses, drinkers, drifters and failing marriages in plain, unsentimental prose. The short story was its characteristic form.",
       "philosophy": "Truth lies in the unadorned detail of everyday American life, without postmodern games or lyrical inflation. Understatement and omission let emotional pressure build beneath flat surfaces.",
-      "characteristics": ["Spare, plain prose and short sentences", "Working class and marginal characters", "Alcohol, work and broken relationships", "Endings that withhold resolution", "The short story as central form"],
-      "keyAuthors": ["Raymond Carver", "Richard Ford", "Tobias Wolff", "Denis Johnson", "Jayne Anne Phillips"],
-      "majorWorks": [
-        {"title": "Cathedral", "author": "Raymond Carver", "year": 1983},
-        {"title": "The Sportswriter", "author": "Richard Ford", "year": 1986},
-        {"title": "Where I'm Calling From", "author": "Raymond Carver", "year": 1988},
-        {"title": "Jesus' Son", "author": "Denis Johnson", "year": 1992}
+      "characteristics": [
+        "Spare, plain prose and short sentences",
+        "Working class and marginal characters",
+        "Alcohol, work and broken relationships",
+        "Endings that withhold resolution",
+        "The short story as central form"
       ],
-      "themes": ["Ordinary failure and endurance", "Addiction and recovery", "Marriage and loneliness", "Work and money", "Small moments of grace"],
+      "keyAuthors": [
+        "Raymond Carver",
+        "Richard Ford",
+        "Tobias Wolff",
+        "Denis Johnson",
+        "Jayne Anne Phillips"
+      ],
+      "majorWorks": [
+        {
+          "title": "Cathedral",
+          "author": "Raymond Carver",
+          "year": 1983
+        },
+        {
+          "title": "The Sportswriter",
+          "author": "Richard Ford",
+          "year": 1986
+        },
+        {
+          "title": "Where I'm Calling From",
+          "author": "Raymond Carver",
+          "year": 1988
+        },
+        {
+          "title": "Jesus' Son",
+          "author": "Denis Johnson",
+          "year": 1992
+        }
+      ],
+      "themes": [
+        "Ordinary failure and endurance",
+        "Addiction and recovery",
+        "Marriage and loneliness",
+        "Work and money",
+        "Small moments of grace"
+      ],
       "legacy": "Dirty realism reset American short fiction and influenced writers worldwide who wanted realism without rhetoric. Carver's edited and unedited versions still fuel debate about style and editing.",
-      "memoryHook": "Plain sentences, hard lives: say little and let the silence ache."
+      "memoryHook": "Plain sentences, hard lives: say little and let the silence ache.",
+      "suggestedReadings": [
+        {
+          "title": "Ian Watt's Rise of the Novel: Formal Realism Explained",
+          "url": "https://www.authormasoncarter.com/2026/11/ian-watts-rise-of-novel-formal-realism.html"
+        },
+        {
+          "title": "How a Novel Works: Narrators, Techniques, Characters",
+          "url": "https://www.authormasoncarter.com/2026/11/how-novel-works-narrators-techniques.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Dirty Realism Explained: Carver and the Plain Sentence",
+          "note": "Small lives, short sentences and feelings left unsaid."
+        },
+        {
+          "title": "Raymond Carver's Cathedral Explained",
+          "note": "A blind man, a drawing and a moment of seeing."
+        },
+        {
+          "title": "Minimalism in Fiction Explained with Examples",
+          "note": "How leaving things out can make a story heavier."
+        }
+      ]
     },
     {
       "name": "New Formalism",
@@ -755,17 +3067,83 @@
       "region": "United States, with British parallels",
       "overview": "New Formalism was a return to rhyme, metre and traditional forms in American poetry after decades of free verse dominance. Dana Gioia, Vikram Seth, Marilyn Hacker and Rhina Espaillat showed that sonnets, villanelles and narrative verse could carry contemporary subjects. Anthologies such as Rebel Angels in 1996 presented the movement to a broad readership.",
       "philosophy": "Form is not a cage but a resource: metre and rhyme aid memory, music and meaning, and connect new poems to a long tradition. Expansive poetry also revived narrative and dramatic modes alongside lyric.",
-      "characteristics": ["Rhyme, metre and stanza forms revived", "Sonnets, villanelles and narrative verse", "Contemporary subjects in traditional shapes", "Clarity and memorability valued", "Dialogue with earlier poetry"],
-      "keyAuthors": ["Dana Gioia", "Vikram Seth", "Marilyn Hacker", "Rhina Espaillat", "Timothy Steele"],
-      "majorWorks": [
-        {"title": "Daily Horoscope", "author": "Dana Gioia", "year": 1986},
-        {"title": "The Golden Gate", "author": "Vikram Seth", "year": 1986},
-        {"title": "Expansive Poetry", "author": "Frederick Feirstein (editor)", "year": 1989},
-        {"title": "Rebel Angels", "author": "Mark Jarman and David Mason (editors)", "year": 1996}
+      "characteristics": [
+        "Rhyme, metre and stanza forms revived",
+        "Sonnets, villanelles and narrative verse",
+        "Contemporary subjects in traditional shapes",
+        "Clarity and memorability valued",
+        "Dialogue with earlier poetry"
       ],
-      "themes": ["Tradition and renewal", "Music and memory", "Everyday life in form", "Narrative and character", "Craft against fashion"],
+      "keyAuthors": [
+        "Dana Gioia",
+        "Vikram Seth",
+        "Marilyn Hacker",
+        "Rhina Espaillat",
+        "Timothy Steele"
+      ],
+      "majorWorks": [
+        {
+          "title": "Daily Horoscope",
+          "author": "Dana Gioia",
+          "year": 1986
+        },
+        {
+          "title": "The Golden Gate",
+          "author": "Vikram Seth",
+          "year": 1986
+        },
+        {
+          "title": "Expansive Poetry",
+          "author": "Frederick Feirstein (editor)",
+          "year": 1989
+        },
+        {
+          "title": "Rebel Angels",
+          "author": "Mark Jarman and David Mason (editors)",
+          "year": 1996
+        }
+      ],
+      "themes": [
+        "Tradition and renewal",
+        "Music and memory",
+        "Everyday life in form",
+        "Narrative and character",
+        "Craft against fashion"
+      ],
       "legacy": "New Formalism widened the options for poets and helped normalise formal verse in journals and classrooms again. Many contemporary poets now move freely between free and formal modes.",
-      "memoryHook": "Rhyme is not dead: old forms, new subjects, music you can remember."
+      "memoryHook": "Rhyme is not dead: old forms, new subjects, music you can remember.",
+      "suggestedReadings": [
+        {
+          "title": "Poetry Scansion Masterclass",
+          "url": "https://www.authormasoncarter.com/2026/09/poetry-scansion-masterclass.html"
+        },
+        {
+          "title": "Lyric Poetry: Definition and Characteristics",
+          "url": "https://www.authormasoncarter.com/2026/09/lyric-poetry-definition-characteristics.html"
+        },
+        {
+          "title": "Introduction to Prosody",
+          "url": "https://www.authormasoncarter.com/2026/08/introduction-to-prosody.html"
+        },
+        {
+          "title": "Sonnet 18 by William Shakespeare",
+          "url": "https://www.authormasoncarter.com/2026/08/sonnet-18-by-william-shakespeare.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "New Formalism Explained: Rhyme and Metre Fight Back",
+          "note": "Gioia, Seth and Hacker and the return of form in poetry."
+        },
+        {
+          "title": "Why Form Matters in Poetry: A Simple Guide",
+          "note": "How metre and rhyme shape feeling and memory."
+        },
+        {
+          "title": "Vikram Seth's The Golden Gate Explained",
+          "note": "A whole novel in sonnets, and why the form fits the story."
+        }
+      ]
     },
     {
       "name": "Ecopoetry",
@@ -776,18 +3154,88 @@
       "region": "International, with strong American and British currents",
       "overview": "Ecopoetry writes from ecological awareness, treating the more than human world as subject rather than scenery. Building on Gary Snyder, Wendell Berry and Mary Oliver, poets such as Juliana Spahr and Camille Dungy address climate, extinction and environmental justice. Anthologies and journals from the 2000s gave the field a name and a canon.",
       "philosophy": "Human beings are part of interdependent ecosystems, not masters standing outside nature. Poetry should attend closely, question consumption and anthropocentrism, and imagine more careful ways of dwelling.",
-      "characteristics": ["Close attention to place and species", "Climate change and extinction as subjects", "Field notes, lists and documentary forms", "Environmental justice perspectives", "Questioning of the human centred lyric"],
-      "keyAuthors": ["Gary Snyder", "Wendell Berry", "Mary Oliver", "Juliana Spahr", "Camille Dungy"],
-      "majorWorks": [
-        {"title": "Turtle Island", "author": "Gary Snyder", "year": 1974},
-        {"title": "Ecopoetry: A Critical Introduction", "author": "J. Scott Bryson (editor)", "year": 2002},
-        {"title": "Black Nature", "author": "Camille Dungy (editor)", "year": 2009},
-        {"title": "The Ecopoetry Anthology", "author": "Ann Fisher-Wirth and Laura-Gray Street (editors)", "year": 2013},
-        {"title": "That Winter the Wolf Came", "author": "Juliana Spahr", "year": 2015}
+      "characteristics": [
+        "Close attention to place and species",
+        "Climate change and extinction as subjects",
+        "Field notes, lists and documentary forms",
+        "Environmental justice perspectives",
+        "Questioning of the human centred lyric"
       ],
-      "themes": ["Climate and extinction", "Place and belonging", "Interdependence", "Environmental justice", "Attention and care"],
+      "keyAuthors": [
+        "Gary Snyder",
+        "Wendell Berry",
+        "Mary Oliver",
+        "Juliana Spahr",
+        "Camille Dungy"
+      ],
+      "majorWorks": [
+        {
+          "title": "Turtle Island",
+          "author": "Gary Snyder",
+          "year": 1974
+        },
+        {
+          "title": "Ecopoetry: A Critical Introduction",
+          "author": "J. Scott Bryson (editor)",
+          "year": 2002
+        },
+        {
+          "title": "Black Nature",
+          "author": "Camille Dungy (editor)",
+          "year": 2009
+        },
+        {
+          "title": "The Ecopoetry Anthology",
+          "author": "Ann Fisher-Wirth and Laura-Gray Street (editors)",
+          "year": 2013
+        },
+        {
+          "title": "That Winter the Wolf Came",
+          "author": "Juliana Spahr",
+          "year": 2015
+        }
+      ],
+      "themes": [
+        "Climate and extinction",
+        "Place and belonging",
+        "Interdependence",
+        "Environmental justice",
+        "Attention and care"
+      ],
       "legacy": "Ecopoetry has become a major field linking literature, science and activism, and it reshapes how nature writing is taught. Its questions now reach into fiction, drama and Cli-Fi.",
-      "memoryHook": "The poem as ecosystem: attend to the more than human world, it is not scenery."
+      "memoryHook": "The poem as ecosystem: attend to the more than human world, it is not scenery.",
+      "suggestedReadings": [
+        {
+          "title": "Wild Geese by Mary Oliver: Summary",
+          "url": "https://www.authormasoncarter.com/2026/08/wild-geese-by-mary-oliver-summary.html"
+        },
+        {
+          "title": "Ecology by A. K. Ramanujan: Summary and Analysis",
+          "url": "https://www.authormasoncarter.com/2026/08/ecology-by-ak-ramanujan-summary-and.html"
+        },
+        {
+          "title": "Social Ecology in Literary Theory",
+          "url": "https://www.authormasoncarter.com/2026/07/social-ecology-in-literary-theory.html"
+        },
+        {
+          "title": "Nature and Revolution in Romantic Poets",
+          "url": "https://www.authormasoncarter.com/2026/09/nature-and-revolution-in-romantic-poets.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Ecopoetry Explained: Snyder, Oliver and Attention to Nature",
+          "note": "Poems that listen to the nonhuman world instead of using it."
+        },
+        {
+          "title": "Mary Oliver's Key Poems Explained",
+          "note": "Wild Geese, attention and gratitude in Oliver's work."
+        },
+        {
+          "title": "Ecopoetry vs Nature Poetry: Simple Differences",
+          "note": "Romantic scenery against ecological responsibility."
+        }
+      ]
     },
     {
       "name": "Afrofuturism",
@@ -798,18 +3246,88 @@
       "region": "African diaspora, centred in the United States",
       "overview": "Afrofuturism imagines Black futures through science fiction, fantasy, music and art, drawing on African mythology and diaspora history. Mark Dery coined the term in 1993, looking back to figures such as Sun Ra and Octavia Butler. N. K. Jemisin, Nnedi Okorafor and others have carried it to the centre of contemporary speculative fiction.",
       "philosophy": "Black people belong in the future and in the technologies and myths that imagine it. Speculative forms can retell histories of slavery and colonialism and project liberation beyond them.",
-      "characteristics": ["Science fiction and fantasy with African roots", "Time travel, aliens and advanced technology", "Mythology fused with futurism", "Diaspora history retold speculatively", "Music and visual art alongside literature"],
-      "keyAuthors": ["Octavia Butler", "N. K. Jemisin", "Nnedi Okorafor", "Samuel R. Delany", "Tade Thompson"],
-      "majorWorks": [
-        {"title": "Kindred", "author": "Octavia Butler", "year": 1979},
-        {"title": "Parable of the Sower", "author": "Octavia Butler", "year": 1993},
-        {"title": "Dark Matter", "author": "Sheree R. Thomas (editor)", "year": 2000},
-        {"title": "The Fifth Season", "author": "N. K. Jemisin", "year": 2015},
-        {"title": "Binti", "author": "Nnedi Okorafor", "year": 2015}
+      "characteristics": [
+        "Science fiction and fantasy with African roots",
+        "Time travel, aliens and advanced technology",
+        "Mythology fused with futurism",
+        "Diaspora history retold speculatively",
+        "Music and visual art alongside literature"
       ],
-      "themes": ["Black futures and liberation", "Slavery and its afterlives", "Technology and identity", "African mythology", "Survival and community"],
+      "keyAuthors": [
+        "Octavia Butler",
+        "N. K. Jemisin",
+        "Nnedi Okorafor",
+        "Samuel R. Delany",
+        "Tade Thompson"
+      ],
+      "majorWorks": [
+        {
+          "title": "Kindred",
+          "author": "Octavia Butler",
+          "year": 1979
+        },
+        {
+          "title": "Parable of the Sower",
+          "author": "Octavia Butler",
+          "year": 1993
+        },
+        {
+          "title": "Dark Matter",
+          "author": "Sheree R. Thomas (editor)",
+          "year": 2000
+        },
+        {
+          "title": "The Fifth Season",
+          "author": "N. K. Jemisin",
+          "year": 2015
+        },
+        {
+          "title": "Binti",
+          "author": "Nnedi Okorafor",
+          "year": 2015
+        }
+      ],
+      "themes": [
+        "Black futures and liberation",
+        "Slavery and its afterlives",
+        "Technology and identity",
+        "African mythology",
+        "Survival and community"
+      ],
       "legacy": "Afrofuturism has transformed speculative fiction, film and music, and opened publishing to a generation of Black writers. Butler's work, once marginal, is now widely taught and adapted.",
-      "memoryHook": "Black to the future: African myth and diaspora history aboard the starship."
+      "memoryHook": "Black to the future: African myth and diaspora history aboard the starship.",
+      "suggestedReadings": [
+        {
+          "title": "Posthumanism and the Decentring of the Human Subject",
+          "url": "https://www.authormasoncarter.com/2026/09/posthumanism-and-decentring-of-human.html"
+        },
+        {
+          "title": "Can Literature Predict the Future?",
+          "url": "https://www.authormasoncarter.com/2026/09/can-literature-predict-future.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Afrofuturism Explained: Butler, Jemisin and Black Futures",
+          "note": "Science fiction, history and liberation imagined together."
+        },
+        {
+          "title": "Octavia Butler's Kindred Explained",
+          "note": "Time travel into slavery and what the past demands of Dana."
+        },
+        {
+          "title": "N. K. Jemisin's The Fifth Season: A Simple Guide",
+          "note": "Broken earth, orogenes and a world ending on purpose."
+        }
+      ]
     },
     {
       "name": "New Sincerity",
@@ -820,17 +3338,83 @@
       "region": "United States, then wider Anglophone writing",
       "overview": "New Sincerity names a turn away from postmodern irony towards earnestness, vulnerability and emotional directness. David Foster Wallace argued for it in the 1990s, and Dave Eggers, Jonathan Safran Foer and later writers made memoir and fiction that risk sentiment openly. The label covers a mood as much as a school.",
       "philosophy": "Irony had become a defence that prevented writers from meaning anything, so sincerity, attention and kindness became radical choices. Fiction and memoir should risk embarrassment to reach real feeling and ethical seriousness.",
-      "characteristics": ["Earnest, vulnerable first person voice", "Memoir and autofiction forms", "Attention to others as ethical act", "Suspicion of cheap irony", "Playful form in service of feeling"],
-      "keyAuthors": ["David Foster Wallace", "Dave Eggers", "Jonathan Safran Foer", "Miranda July", "Sheila Heti"],
-      "majorWorks": [
-        {"title": "Infinite Jest", "author": "David Foster Wallace", "year": 1996},
-        {"title": "A Heartbreaking Work of Staggering Genius", "author": "Dave Eggers", "year": 2000},
-        {"title": "Everything Is Illuminated", "author": "Jonathan Safran Foer", "year": 2002},
-        {"title": "How Should a Person Be?", "author": "Sheila Heti", "year": 2010}
+      "characteristics": [
+        "Earnest, vulnerable first person voice",
+        "Memoir and autofiction forms",
+        "Attention to others as ethical act",
+        "Suspicion of cheap irony",
+        "Playful form in service of feeling"
       ],
-      "themes": ["Sincerity against irony", "Attention and kindness", "Grief and family", "Addiction and recovery", "Self consciousness"],
+      "keyAuthors": [
+        "David Foster Wallace",
+        "Dave Eggers",
+        "Jonathan Safran Foer",
+        "Miranda July",
+        "Sheila Heti"
+      ],
+      "majorWorks": [
+        {
+          "title": "Infinite Jest",
+          "author": "David Foster Wallace",
+          "year": 1996
+        },
+        {
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "year": 2000
+        },
+        {
+          "title": "Everything Is Illuminated",
+          "author": "Jonathan Safran Foer",
+          "year": 2002
+        },
+        {
+          "title": "How Should a Person Be?",
+          "author": "Sheila Heti",
+          "year": 2010
+        }
+      ],
+      "themes": [
+        "Sincerity against irony",
+        "Attention and kindness",
+        "Grief and family",
+        "Addiction and recovery",
+        "Self consciousness"
+      ],
       "legacy": "New Sincerity influenced memoir, autofiction and the confessional modes of social media era writing. Critics debate whether it escaped irony or merely rebranded it, but its emotional directness is now mainstream.",
-      "memoryHook": "Drop the wink: risk meaning it, and let the feeling be real."
+      "memoryHook": "Drop the wink: risk meaning it, and let the feeling be real.",
+      "suggestedReadings": [
+        {
+          "title": "How a Novel Works: Narrators, Techniques, Characters",
+          "url": "https://www.authormasoncarter.com/2026/11/how-novel-works-narrators-techniques.html"
+        },
+        {
+          "title": "Critical Literary Theory",
+          "url": "https://www.authormasoncarter.com/p/critical-literary-theory.html"
+        },
+        {
+          "title": "History of English Literature",
+          "url": "https://www.authormasoncarter.com/p/history-of-english-literature.html"
+        },
+        {
+          "title": "The Literary Dictionary",
+          "url": "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "New Sincerity Explained: Wallace, Eggers and Meaning It",
+          "note": "Irony set aside and feeling risked in plain sight."
+        },
+        {
+          "title": "David Foster Wallace's Infinite Jest: A Simple Guide",
+          "note": "Addiction, entertainment and attention in a very long novel."
+        },
+        {
+          "title": "Irony vs Sincerity in Modern Fiction",
+          "note": "How writers moved from mocking feeling to risking it."
+        }
+      ]
     },
     {
       "name": "Cli-Fi",
@@ -841,18 +3425,88 @@
       "region": "International",
       "overview": "Cli-Fi, short for climate fiction, gathers novels and stories that confront climate change and its human consequences. The term was popularised around 2011, though earlier works had treated environmental catastrophe. Barbara Kingsolver, Kim Stanley Robinson and Amitav Ghosh, whose criticism challenged literary fiction to face the crisis, define the field's range from realism to epic systems novels.",
       "philosophy": "Climate change is the defining condition of the present, and fiction must find forms for slow, planetary, collective crisis. Storytelling can make abstract data felt and imagine adaptation, grief and political change.",
-      "characteristics": ["Climate change as central condition", "Systems, infrastructure and policy in fiction", "Realism blended with speculative futures", "Grief, adaptation and resilience plots", "Science integrated into narrative"],
-      "keyAuthors": ["Kim Stanley Robinson", "Barbara Kingsolver", "Amitav Ghosh", "Jeff VanderMeer", "Paolo Bacigalupi"],
-      "majorWorks": [
-        {"title": "Solar", "author": "Ian McEwan", "year": 2010},
-        {"title": "Flight Behavior", "author": "Barbara Kingsolver", "year": 2012},
-        {"title": "The Great Derangement", "author": "Amitav Ghosh", "year": 2016},
-        {"title": "New York 2140", "author": "Kim Stanley Robinson", "year": 2017},
-        {"title": "The Ministry for the Future", "author": "Kim Stanley Robinson", "year": 2020}
+      "characteristics": [
+        "Climate change as central condition",
+        "Systems, infrastructure and policy in fiction",
+        "Realism blended with speculative futures",
+        "Grief, adaptation and resilience plots",
+        "Science integrated into narrative"
       ],
-      "themes": ["Climate crisis and responsibility", "Adaptation and survival", "Grief for species and places", "Politics, money and systems", "Hope against despair"],
+      "keyAuthors": [
+        "Kim Stanley Robinson",
+        "Barbara Kingsolver",
+        "Amitav Ghosh",
+        "Jeff VanderMeer",
+        "Paolo Bacigalupi"
+      ],
+      "majorWorks": [
+        {
+          "title": "Solar",
+          "author": "Ian McEwan",
+          "year": 2010
+        },
+        {
+          "title": "Flight Behavior",
+          "author": "Barbara Kingsolver",
+          "year": 2012
+        },
+        {
+          "title": "The Great Derangement",
+          "author": "Amitav Ghosh",
+          "year": 2016
+        },
+        {
+          "title": "New York 2140",
+          "author": "Kim Stanley Robinson",
+          "year": 2017
+        },
+        {
+          "title": "The Ministry for the Future",
+          "author": "Kim Stanley Robinson",
+          "year": 2020
+        }
+      ],
+      "themes": [
+        "Climate crisis and responsibility",
+        "Adaptation and survival",
+        "Grief for species and places",
+        "Politics, money and systems",
+        "Hope against despair"
+      ],
       "legacy": "Cli-Fi has moved climate from background to centre in literary fiction and opened new territory for the novel. Its methods overlap with ecopoetry and Afrofuturism as writers imagine survivable futures.",
-      "memoryHook": "The planet is the plot: climate crisis moves from backdrop to main character."
+      "memoryHook": "The planet is the plot: climate crisis moves from backdrop to main character.",
+      "suggestedReadings": [
+        {
+          "title": "Climate Masterclass",
+          "url": "https://www.authormasoncarter.com/2026/09/climate-masterclass.html"
+        },
+        {
+          "title": "Anthropocentrism in Contemporary Environmental Fiction",
+          "url": "https://www.authormasoncarter.com/2026/09/anthropocentrism-in-contemporary.html"
+        },
+        {
+          "title": "Social Ecology in Literary Theory",
+          "url": "https://www.authormasoncarter.com/2026/07/social-ecology-in-literary-theory.html"
+        },
+        {
+          "title": "Ecology by A. K. Ramanujan: Summary and Analysis",
+          "url": "https://www.authormasoncarter.com/2026/08/ecology-by-ak-ramanujan-summary-and.html"
+        }
+      ],
+      "deepDives": [
+        {
+          "title": "Cli-Fi Explained: Climate Fiction and the Stories We Need",
+          "note": "Robinson, Kingsolver and Ghosh on a warming world."
+        },
+        {
+          "title": "Amitav Ghosh's The Great Derangement Explained",
+          "note": "Why serious fiction struggled to face climate change."
+        },
+        {
+          "title": "Kim Stanley Robinson's Ministry for the Future Explained",
+          "note": "Policy, hope and disaster in one big climate novel."
+        }
+      ]
     }
   ]
 }

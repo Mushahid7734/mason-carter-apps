@@ -76,12 +76,12 @@ check("psychoanalytic has all 12 defence mechanisms", !!psycho && defence12.ever
     /defence mechanisms/i.test(k.group || ""))));
 check("psychoanalytic dream terms", !!psycho && ["manifest content","latent content","dream-work","condensation","symbolisation","secondary revision","wish fulfilment","day residue"].every(name =>
   psychoTerms.some(k => String(k.term).toLowerCase() === name)));
-check("psychoanalytic deep dives planned", !!psycho && (psycho.deepDives || []).some(d => /12 Defence Mechanisms/.test(d.title)) &&
+check("psychoanalytic planned articles", !!psycho && (psycho.deepDives || []).some(d => /12 Defence Mechanisms/.test(d.title)) &&
   (psycho.deepDives || []).some(d => /Dream Interpretation/.test(d.title)));
 const totalTerms = (theory.theories || []).reduce((n,t) => n + (t.thinkers||[]).reduce((m,th)=>m+(th.terms||[]).length,0) + (t.sharedTerms||[]).length, 0);
 const totalDives = (theory.theories || []).reduce((n,t) => n + (t.deepDives || []).length, 0);
 check("theory key terms total >= 600", totalTerms >= 600);
-check("theory deep dives total >= 80", totalDives >= 80);
+check("theory planned articles total >= 80", totalDives >= 80);
 const majors = ["Freud","Lacan","Derrida","Foucault","Gramsci","Bookchin","Butler","Said","Kristeva","Bakhtin","Genette","Eagleton","Spivak","Fanon","Haraway","Sedgwick","Berlant","Morton","Bennett"];
 let majorsOk = true;
 for (const t of theory.theories || []) for (const th of t.thinkers || []) {
@@ -92,7 +92,7 @@ const lacan = psycho && (psycho.thinkers || []).find(th => /Lacan/.test(th.name)
 check("lacan comprehensive", !!lacan && lacan.terms.length >= 20 &&
   ["mirror stage","objet petit a","jouissance","sexuation","borromean knot","sinthome","anamorphosis"].every(n =>
     lacan.terms.some(k => k.term.toLowerCase().indexOf(n) !== -1)));
-check("lacan deep dives", !!psycho && psycho.deepDives.some(d => d.title === "Lacan's Mirror Stage Explained") &&
+check("lacan planned articles", !!psycho && psycho.deepDives.some(d => d.title === "Lacan's Mirror Stage Explained") &&
   psycho.deepDives.some(d => d.title === "Objet Petit a and the Desire of the Mother"));
 
 try {
@@ -144,6 +144,55 @@ for (const m of movements.movements || []) {
 check("movements required fields", moveFields);
 check("movements no duplicates", !moveDupes);
 check("movements chronological", chronological);
+
+/* Movements suggested readings link to articles already on the
+   site, plus planned articles named per movement for
+   later publication. Every reading slug must exist in the sitemap
+   index (or be an allowed resource page); planned items carry
+   no URL. */
+let moveReadingTotal = 0, moveDiveTotal = 0;
+let moveReadingsOk = true, moveDivesOk = true;
+for (const m of movements.movements || []) {
+  if (!arr(m.suggestedReadings, 3) || m.suggestedReadings.length > 5) moveReadingsOk = false;
+  const urls = new Set();
+  for (const r of m.suggestedReadings || []) {
+    moveReadingTotal++;
+    if (!(nonEmpty(r.title) &&
+          /^https:\/\/www\.authormasoncarter\.com\//.test(r.url || ""))) moveReadingsOk = false;
+    if (urls.has(r.url)) moveReadingsOk = false;
+    urls.add(r.url);
+  }
+  if (!arr(m.deepDives, 2) || m.deepDives.length > 4) moveDivesOk = false;
+  for (const d of m.deepDives || []) {
+    moveDiveTotal++;
+    if (!(nonEmpty(d.title) && nonEmpty(d.note)) || d.url) moveDivesOk = false;
+  }
+}
+check("movements suggested readings 3 to 5, well-formed, no duplicates per movement", moveReadingsOk);
+check("movements reading total >= 117", moveReadingTotal >= 117);
+check("movements planned articles 2 to 4 per movement, no URLs", moveDivesOk);
+check("movements planned articles total >= 78", moveDiveTotal >= 78);
+try {
+  const sitemapMove = fs.readFileSync("/home/hatch/workspace/vocab-grammar/SITEMAP_INDEX.md", "utf8");
+  const allowedMovePages = [
+    "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html",
+    "https://www.authormasoncarter.com/p/critical-literary-theory.html",
+    "https://www.authormasoncarter.com/p/history-of-english-literature.html",
+    "https://www.authormasoncarter.com/p/class-with-mason-school-of-literary.html"
+  ];
+  let moveSlugsOk = true;
+  for (const m of movements.movements || []) {
+    for (const r of m.suggestedReadings || []) {
+      if (allowedMovePages.indexOf(r.url) !== -1) continue;
+      const slug = r.url.replace("https://www.authormasoncarter.com/", "").replace(/\.html$/, "");
+      if (sitemapMove.indexOf("- " + slug) === -1) moveSlugsOk = false;
+    }
+  }
+  check("movements suggested readings in sitemap index", moveSlugsOk);
+} catch (e) { check("movements sitemap read (" + e.message + ")", false); }
+check("movements app renders suggested readings and planned articles sections",
+  /Suggested readings on this site/.test(fs.readFileSync(path.join(ROOT, "movements/app.js"), "utf8")) &&
+  /More articles coming to this site/.test(fs.readFileSync(path.join(ROOT, "movements/app.js"), "utf8")));
 
 /* ---------- History ---------- */
 const history = loadJson("history/data.json");
@@ -211,9 +260,9 @@ try {
   }
   check("history link slugs in sitemap index", histSlugsOk);
 } catch (e) { check("history sitemap read (" + e.message + ")", false); }
-check("history app renders read-on-site and coming sections",
+check("history app renders read-on-site and planned articles sections",
   /Read on this site/.test(fs.readFileSync(path.join(ROOT, "history/app.js"), "utf8")) &&
-  /Coming to this site/.test(fs.readFileSync(path.join(ROOT, "history/app.js"), "utf8")));
+  /More articles coming to this site/.test(fs.readFileSync(path.join(ROOT, "history/app.js"), "utf8")));
 
 /* ---------- Dash scan across all app files ---------- */
 const files = [
@@ -226,6 +275,15 @@ for (const rel of files) {
   const text = fs.readFileSync(path.join(ROOT, rel), "utf8");
   check("no em/en dash in " + rel, !/[\u2014\u2013]/.test(text));
   check("no Fullscreen API in " + rel, !/requestFullscreen|exitFullscreen|fullscreenElement/.test(text));
+}
+
+/* Owner banned phrase: planned articles sections must use plain
+   wording. Scan every app script and widget shell. */
+for (const rel of ["theory/app.js", "theory/widget.html",
+                   "movements/app.js", "movements/widget.html",
+                   "history/app.js", "history/widget.html"]) {
+  const text = fs.readFileSync(path.join(ROOT, rel), "utf8");
+  check("no banned phrase in " + rel, !/deep[\s-]dive/i.test(text));
 }
 
 /* ---------- Search helper sanity ---------- */
@@ -245,6 +303,10 @@ try {
   check("movements search finds romanticism", hits.length > 0 && /romantic/i.test(hits[0].name));
   const byAuthor = m.searchMovements(movements.movements, "woolf", "All", false, []);
   check("movements search by author", byAuthor.length > 0);
+  const byReading = m.searchMovements(movements.movements, "goblin market", "All", false, []);
+  check("movements search by planned article title", byReading.length > 0 && /Pre-Raphaelites/.test(byReading[0].name));
+  const byDive = m.searchMovements(movements.movements, "neuromancer", "All", false, []);
+  check("movements search finds cyberpunk planned article", byDive.length > 0 && /Cyberpunk/.test(byDive[0].name));
 } catch (e) { check("movements helpers load (" + e.message + ")", false); }
 
 try {

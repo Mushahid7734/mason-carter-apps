@@ -453,10 +453,10 @@
     }
 
     if (theory.deepDives && theory.deepDives.length) {
-      section(card, "Deep dives coming to this site");
-      card.appendChild(el("p", "mcapp-deep-note",
+      section(card, "More articles coming to this site");
+      card.appendChild(el("p", "mcapp-planned-note",
         "Planned full articles expanding this entry. They will be linked here as each one is published."));
-      var diveList = el("ul", "mcapp-deep-dives");
+      var diveList = el("ul", "mcapp-planned-articles");
       theory.deepDives.forEach(function (dive) {
         var li = el("li");
         li.appendChild(el("strong", null, dive.title));
