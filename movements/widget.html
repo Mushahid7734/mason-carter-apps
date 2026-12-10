@@ -1,0 +1,208 @@
+<!-- Literary Movements: page introduction and launch card for Blogger.
+     The engine, shared styles and movement data live in the
+     mason-carter-apps GitHub repo and load lazily from jsDelivr when
+     the launch card approaches the screen, so the page stays light
+     and launching feels instant. The app itself opens as an overlay
+     inside the browser window.
+     To pin a release, change MOVEMENTS_VERSION below from main to a
+     tag or commit. -->
+<style>
+#movements-intro,#movements-launch-card{max-width:980px;margin:0 auto;color:#33404d;
+  font-family:Georgia,"Times New Roman",serif}
+#movements-intro .movements-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;
+  color:#9a5b13;font-family:Verdana,Geneva,sans-serif;font-weight:700}
+#movements-intro h2{margin:4px 0 2px;font-size:34px;line-height:1.1;color:#263238}
+#movements-intro .movements-subtitle{margin:0 0 12px;font-size:18px;color:#7a3b2e;font-style:italic}
+#movements-intro p{line-height:1.6;margin:0 0 12px;max-width:68ch}
+#movements-intro ul{line-height:1.6;margin:0 0 16px;padding-left:22px;max-width:68ch}
+#movements-launch-card{box-sizing:border-box;text-align:center;margin-bottom:18px;
+  background:linear-gradient(180deg,#fffdf6,#f8f3e6);border:1px solid #dcd0b8;
+  border-radius:16px;padding:26px 22px 28px;box-shadow:0 10px 34px rgba(94,72,40,.14)}
+#movements-launch-card .movements-launch-icon{width:190px;margin:0 auto}
+#movements-launch-card .movements-launch-icon svg{width:100%;height:auto;display:block}
+#movements-launch-card h3{margin:8px 0 4px;font-size:24px;color:#263238}
+#movements-launch-card .movements-launch-note{margin:0 auto 16px;max-width:52ch;line-height:1.55;color:#5d6b78}
+#movements-launch-btn{font-family:Verdana,Geneva,sans-serif;font-size:16px;font-weight:700;
+  cursor:pointer;border:1px solid #9a5b13;border-radius:999px;padding:14px 28px;
+  background:#9a5b13;color:#fffdf6;box-shadow:0 6px 18px rgba(154,91,19,.35);
+  transition:transform .15s ease,background .15s ease}
+#movements-launch-btn:hover{background:#7a3b2e;transform:translateY(-2px)}
+#movements-launch-btn svg{vertical-align:-3px;margin-right:8px}
+#movements-launch-card .movements-launch-small{margin:12px 0 0;font-size:13px;color:#5d6b78;
+  font-family:Verdana,Geneva,sans-serif}
+#movements-launch-status{margin:10px 0 0;font-size:13.5px;color:#7a3b2e;min-height:18px}
+@media (max-width:760px){
+  #movements-intro h2{font-size:27px}
+  #movements-launch-card .movements-launch-icon{width:150px}
+  #movements-launch-btn{font-size:15px;padding:13px 20px}
+}
+</style>
+
+<div id="movements-intro">
+  <div class="movements-kicker">Reference shelf</div>
+  <h2>Literary Movements</h2>
+  <p class="movements-subtitle">Thirty nine movements on one timeline, from Classical Antiquity to Cli-Fi</p>
+  <p>Literary history is often taught as a parade of labels: Romanticism, Realism, Modernism,
+  Postmodernism. The labels only help when you can see what each movement believed, what it
+  reacted against, who wrote in it and which works carry its signature. This timeline lays
+  thirty nine movements out in chronological order, from Homer and medieval allegory to
+  Afrofuturism and climate fiction, so the sequence itself becomes a study tool.</p>
+  <p>Open any movement for its overview, philosophy, characteristics, key authors, major works
+  with dates, central themes and legacy, plus a one line memory hook for revision. Search by
+  movement, author, work or theme, filter by period, and keep a favourites shelf of the
+  movements your course keeps demanding.</p>
+  <ul>
+    <li><strong>Ancient and medieval:</strong> Classical Antiquity and Medieval Allegory, the
+    foundations every later movement inherits or resists.</li>
+    <li><strong>Renaissance to Enlightenment:</strong> humanism, metaphysical poetry,
+    neoclassicism, Enlightenment thought, Gothic terror and Sturm und Drang.</li>
+    <li><strong>Nineteenth century:</strong> Romanticism, Realism, Transcendentalism, the
+    Pre-Raphaelites, Naturalism, Aestheticism and Symbolism.</li>
+    <li><strong>Early twentieth century:</strong> Modernism, Imagism, Dada, the Harlem
+    Renaissance, the Lost Generation, Surrealism and existentialist literature.</li>
+    <li><strong>Postwar to contemporary:</strong> the Beats, magical realism, the absurd,
+    postcolonial and feminist writing, postmodernism, cyberpunk, ecopoetry, Afrofuturism,
+    New Sincerity and Cli-Fi.</li>
+  </ul>
+  <p>Free, with no sign up. Launch it below and keep it open beside your essay.</p>
+</div>
+
+<div id="movements-launch-card">
+  <div class="movements-launch-icon" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" role="img" aria-label="A timeline of literary movements">
+      <path d="M12 78 C48 40 72 104 108 66 C144 28 168 92 228 52" fill="none" stroke="#dcd0b8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="12" y1="78" x2="228" y2="78" stroke="#9a5b13" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#fffdf6" stroke="#9a5b13" stroke-width="3">
+        <circle cx="28" cy="78" r="8"/><circle cx="72" cy="78" r="8"/>
+        <circle cx="116" cy="78" r="10" fill="#9a5b13"/><circle cx="160" cy="78" r="8"/>
+        <circle cx="204" cy="78" r="8"/>
+      </g>
+      <g fill="#7a3b2e">
+        <circle cx="28" cy="78" r="3"/><circle cx="72" cy="78" r="3"/>
+        <circle cx="160" cy="78" r="3"/><circle cx="204" cy="78" r="3"/>
+      </g>
+      <g stroke="#b9a888" stroke-width="3" stroke-linecap="round">
+        <path d="M28 58 L28 42"/><path d="M72 98 L72 112"/>
+        <path d="M116 56 L116 36"/><path d="M160 98 L160 112"/>
+        <path d="M204 58 L204 42"/>
+      </g>
+      <g fill="#5d6b78" font-family="Verdana,Geneva,sans-serif" font-size="10.5" text-anchor="middle">
+        <text x="28" y="34">750 BCE</text><text x="72" y="126">1600</text>
+        <text x="116" y="28">1798</text><text x="160" y="126">1924</text>
+        <text x="204" y="34">today</text>
+      </g>
+    </svg>
+  </div>
+  <h3>One timeline, thirty nine movements.</h3>
+  <p class="movements-launch-note">The timeline opens full screen within your browser window.
+  Close it whenever you like; your search, your place and your favourites will still be there
+  when you return.</p>
+  <button type="button" id="movements-launch-btn"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><line x1="2" y1="14" x2="22" y2="14" stroke="#fffdf6" stroke-width="2.2" stroke-linecap="round"/><g fill="#fffdf6"><circle cx="5" cy="14" r="2.6"/><circle cx="12" cy="14" r="3.2"/><circle cx="19" cy="14" r="2.6"/></g><path d="M2 8 C6 4 9 11 12 7 C15 3 18 10 22 6" fill="none" stroke="#fffdf6" stroke-width="1.8" stroke-linecap="round"/></svg><span id="movements-launch-btn-text">Launch Literary Movements</span></button>
+  <p class="movements-launch-small">Free &middot; No sign up &middot; 39 movements</p>
+  <p id="movements-launch-status" role="status"></p>
+  <noscript><p>Literary Movements needs JavaScript to search its timeline. Please enable it,
+  or browse the study guides on this site instead.</p></noscript>
+</div>
+
+<div id="movements-app" class="mcapp-scope"></div>
+
+<details class="ac">
+  <summary>What does the timeline cover?</summary>
+  <p>Thirty nine literary movements in chronological order, from Classical Antiquity and
+  Medieval Allegory through Romanticism, Realism, Modernism and the Harlem Renaissance to
+  magical realism, postcolonial literature, Afrofuturism, ecopoetry and Cli-Fi. Each entry
+  gives an overview, philosophy, characteristics, key authors, major works with dates,
+  themes, legacy and a memory hook.</p>
+</details>
+<details class="ac">
+  <summary>How do I find a movement quickly?</summary>
+  <p>Type in the search box and results narrow as you type; you can search by movement,
+  author, work or theme, so Woolf, Frankenstein and alienation all work. Filter by period
+  with the chips, click any point on the timeline strip, press the slash key to jump to
+  search, and use the arrow keys to walk the list in chronological order.</p>
+</details>
+<details class="ac">
+  <summary>Can I save movements for revision?</summary>
+  <p>Yes. Star any movement to add it to your favourites, stored in your own browser, and
+  filter to favourites when revising. You can also copy a summary of any movement, credit
+  included, to paste into your notes.</p>
+</details>
+<details class="ac">
+  <summary>Is it suitable for examinations?</summary>
+  <p>It is written for students and lecturers, including CSS, PPSC, UGC NET and IELTS
+  candidates. Dates, authors and major works are given for every movement, and the memory
+  hooks are designed for quick revision before papers on literary history and criticism.</p>
+</details>
+<details class="ac">
+  <summary>Is it free?</summary>
+  <p>Yes, with no sign up. The movement summaries are free to reuse with attribution to
+  Mason Carter | Author.</p>
+</details>
+
+<p id="movements-credit" style="font-size:12.5px;color:#5d6b78;text-align:center">
+Literary Movements by <a href="https://www.authormasoncarter.com">Mason Carter | Author</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LearningResource","name":"Literary Movements","description":"Thirty nine literary movements on one chronological timeline, from Classical Antiquity to Cli-Fi, each with overview, philosophy, characteristics, key authors, major works, themes, legacy and a memory hook.","url":"https://www.authormasoncarter.com/p/literary-movements.html","inLanguage":"en-GB","author":{"@type":"Person","name":"Mason Carter","url":"https://www.authormasoncarter.com"},"publisher":{"@type":"Organization","name":"Class with Mason","url":"https://www.authormasoncarter.com"}}
+</script>
+<script>
+(function () {
+  var MOVEMENTS_VERSION = "main";
+  window.MOVEMENTS_VERSION = MOVEMENTS_VERSION;
+  var BASE = "https://cdn.jsdelivr.net/gh/Mushahid7734/mason-carter-apps@" + MOVEMENTS_VERSION + "/";
+  var card = document.getElementById("movements-launch-card");
+  var btn = document.getElementById("movements-launch-btn");
+  var btnText = document.getElementById("movements-launch-btn-text");
+  var status = document.getElementById("movements-launch-status");
+  if (!card || !btn) return;
+  var started = false;
+
+  window.__movementsSetLaunchLoading = function (loading) {
+    btn.disabled = !!loading;
+    btnText.textContent = loading ? "Opening the movements timeline..." : "Launch Literary Movements";
+  };
+
+  function load() {
+    if (started) return;
+    started = true;
+    var css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = BASE + "shared/apps.css";
+    document.head.appendChild(css);
+    var js = document.createElement("script");
+    js.src = BASE + "movements/app.js";
+    js.async = true;
+    js.onerror = function () {
+      started = false;
+      window.__movementsLaunchQueued = false;
+      window.__movementsSetLaunchLoading(false);
+      status.textContent = "The movements timeline could not be loaded. Check your connection and try again.";
+    };
+    document.body.appendChild(js);
+  }
+
+  btn.addEventListener("click", function () {
+    status.textContent = "";
+    if (window.MovementsApp && window.MovementsApp.isReady()) {
+      window.MovementsApp.launch();
+      return;
+    }
+    /* Assets not ready yet: queue the launch, show it on the button, and
+       app.js opens the timeline the moment the data have loaded. */
+    window.__movementsLaunchQueued = true;
+    window.__movementsSetLaunchLoading(true);
+    load();
+  });
+
+  /* Warm the assets as the card approaches the screen so launch is instant. */
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { observer.disconnect(); load(); }
+    }, { rootMargin: "400px" });
+    observer.observe(card);
+  } else {
+    load();
+  }
+  card.addEventListener("pointerdown", load, { once: true });
+})();
+</script>

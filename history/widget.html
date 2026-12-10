@@ -1,0 +1,199 @@
+<!-- History of English Literature: page introduction and launch card for Blogger.
+     The engine, shared styles and data live in the mason-carter-apps GitHub repo
+     and load lazily from jsDelivr when the launch card approaches the screen,
+     so the page stays light and launching feels instant. The app itself opens
+     full screen within the browser window, with no Fullscreen API.
+     To pin a release, change HISTORY_VERSION below from main to a tag or commit. -->
+<style>
+#history-intro,#history-launch-card{max-width:980px;margin:0 auto;color:#33404d;
+  font-family:Georgia,"Times New Roman",serif}
+#history-intro .history-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;
+  color:#9a5b13;font-family:Verdana,Geneva,sans-serif;font-weight:700}
+#history-intro h2{margin:4px 0 2px;font-size:34px;line-height:1.1;color:#263238}
+#history-intro .history-subtitle{margin:0 0 12px;font-size:18px;color:#7a3b2e;font-style:italic}
+#history-intro p{line-height:1.6;margin:0 0 12px;max-width:68ch}
+#history-intro ul{line-height:1.6;margin:0 0 16px;padding-left:22px;max-width:68ch}
+#history-launch-card{box-sizing:border-box;text-align:center;margin-bottom:18px;
+  background:linear-gradient(180deg,#fffdf6,#f8f3e6);border:1px solid #dcd0b8;
+  border-radius:16px;padding:26px 22px 28px;box-shadow:0 10px 34px rgba(94,72,40,.14)}
+#history-launch-card .history-launch-icon{width:118px;margin:0 auto}
+#history-launch-card .history-launch-icon svg{width:100%;height:auto;display:block}
+#history-launch-card h3{margin:8px 0 4px;font-size:24px;color:#263238}
+#history-launch-card .history-launch-note{margin:0 auto 16px;max-width:52ch;line-height:1.55;color:#5d6b78}
+#history-launch-btn{font-family:Verdana,Geneva,sans-serif;font-size:16px;font-weight:700;
+  cursor:pointer;border:1px solid #9a5b13;border-radius:999px;padding:14px 28px;
+  background:#9a5b13;color:#fffdf6;box-shadow:0 6px 18px rgba(154,91,19,.35);
+  transition:transform .15s ease,background .15s ease}
+#history-launch-btn:hover{background:#7a3b2e;transform:translateY(-2px)}
+#history-launch-btn:disabled{opacity:.75;cursor:wait;transform:none}
+#history-launch-btn svg{vertical-align:-3px;margin-right:8px}
+#history-launch-card .history-launch-small{margin:12px 0 0;font-size:13px;color:#5d6b78;
+  font-family:Verdana,Geneva,sans-serif}
+#history-launch-status{margin:10px 0 0;font-size:13.5px;color:#7a3b2e;min-height:18px}
+@media (max-width:760px){
+  #history-intro h2{font-size:27px}
+  #history-launch-card .history-launch-icon{width:92px}
+  #history-launch-btn{font-size:15px;padding:13px 20px}
+}
+</style>
+
+<div id="history-intro">
+  <div class="history-kicker">Reference shelf</div>
+  <h2>History of English Literature</h2>
+  <p class="history-subtitle">Nine ages and thirty nine periods, from Old English song to the present day</p>
+  <p>English literature is fifteen centuries of one long conversation: heroic songs in a
+  mead hall, Chaucer's pilgrims on the Canterbury road, Shakespeare and Milton remaking
+  the language, Romantic poets answering revolution, Victorian novelists mapping a new
+  industrial world, and modern writers breaking every rule their predecessors set. This
+  timeline arranges that story into nine ages and thirty nine periods, so you can see
+  where any writer belongs and what came before and after.</p>
+  <p>Walk the timeline from the Pre-Classical age to the contemporary scene, open any
+  period for its key writers and works, its language and context, a one line mnemonic to
+  fix it in memory, and a fact worth repeating in an essay. Search by writer, work,
+  period or age, and keep a favourites shelf of the periods your course keeps demanding.</p>
+  <ul>
+    <li><strong>Old and Middle English:</strong> Beowulf, Caedmon and Alfred, then Chaucer,
+    Langland, the Gawain poet and Malory as English finds its voice again.</li>
+    <li><strong>Renaissance to Neoclassical:</strong> Spenser, Shakespeare, Donne and Milton,
+    followed by Dryden, Pope, Swift and the rise of the novel.</li>
+    <li><strong>Romantic and Victorian:</strong> Blake, Wordsworth, Keats and Austen, then
+    Dickens, the Brontes, Eliot, Hardy and Wilde.</li>
+    <li><strong>Modern to contemporary:</strong> war poetry, Woolf and Joyce, Orwell and
+    Larkin, then Rushdie, Mantel, Evaristo and the global literature of today.</li>
+  </ul>
+  <p>Free, with no sign up. Launch it below and keep it open beside your essay or revision notes.</p>
+</div>
+
+<div id="history-launch-card">
+  <div class="history-launch-icon" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-label="An hourglass beside a scroll">
+      <ellipse cx="100" cy="146" rx="72" ry="9" fill="#2e2620" opacity="0.16"/>
+      <path d="M28 34 C48 26 72 26 92 34 L92 128 C72 120 48 120 28 128 Z" fill="#f8f3e6" stroke="#dcd0b8" stroke-width="3"/>
+      <path d="M28 34 C20 34 16 40 16 47 C16 54 20 60 28 60 Z" fill="#7a3b2e"/>
+      <path d="M28 102 C20 102 16 108 16 115 C16 122 20 128 28 128 Z" fill="#7a3b2e"/>
+      <g stroke="#b9a888" stroke-width="3.4" stroke-linecap="round">
+        <path d="M40 52 C54 47 68 47 82 52"/><path d="M40 68 C54 63 68 63 82 68"/>
+        <path d="M40 84 C54 79 68 79 82 84"/><path d="M40 100 C54 95 68 95 82 100"/>
+      </g>
+      <rect x="118" y="22" width="58" height="9" rx="4" fill="#7a3b2e"/>
+      <rect x="118" y="129" width="58" height="9" rx="4" fill="#7a3b2e"/>
+      <path d="M126 31 L126 52 C126 66 140 72 147 80 C154 72 168 66 168 52 L168 31 Z" fill="#fffdf6" stroke="#9a5b13" stroke-width="3"/>
+      <path d="M126 129 L126 108 C126 94 140 88 147 80 C154 88 168 94 168 108 L168 129 Z" fill="#fffdf6" stroke="#9a5b13" stroke-width="3"/>
+      <path d="M133 40 L161 40 C159 54 152 60 147 66 C142 60 135 54 133 40 Z" fill="#9a5b13"/>
+      <path d="M147 80 L147 104" stroke="#9a5b13" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 6"/>
+      <path d="M132 124 C138 112 156 112 162 124 Z" fill="#9a5b13"/>
+    </svg>
+  </div>
+  <h3>Fifteen centuries, one timeline.</h3>
+  <p class="history-launch-note">The timeline opens full screen within your browser window. Close it
+  whenever you like; your search, your place and your favourites will still be there when you
+  return.</p>
+  <button type="button" id="history-launch-btn"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 L18 3 L18 5 C18 9 14 10.5 12 12 C10 10.5 6 9 6 5 Z" fill="#fffdf6"/><path d="M6 21 L18 21 L18 19 C18 15 14 13.5 12 12 C10 13.5 6 15 6 19 Z" fill="#fffdf6"/><path d="M5 2 L19 2 M5 22 L19 22" stroke="#fffdf6" stroke-width="2" stroke-linecap="round"/></svg><span id="history-launch-btn-text">Launch History of English Literature</span></button>
+  <p class="history-launch-small">Free &middot; No sign up &middot; 9 ages &middot; 39 periods</p>
+  <p id="history-launch-status" role="status"></p>
+  <noscript><p>The History of English Literature timeline needs JavaScript to search its periods.
+  Please enable it, or browse the study guides on this site instead.</p></noscript>
+</div>
+
+<div id="history-app" class="mcapp-scope"></div>
+
+<details class="ac">
+  <summary>What does the timeline cover?</summary>
+  <p>Nine ages from Pre-Classical Old English to the contemporary scene, divided into
+  thirty nine periods. Each period gives a summary, key writers with named works and
+  years, a note on language and context, a mnemonic, and a did you know fact, with the
+  wider age explained alongside.</p>
+</details>
+<details class="ac">
+  <summary>How do I find a writer or period quickly?</summary>
+  <p>Type in the search box and matching periods appear at once, whether you search a
+  writer such as Chaucer, a work such as Frankenstein, a period or an age. You can also
+  tap an age on the timeline strip, filter by age, press the slash key to jump to
+  search, and use the arrow keys to walk the list.</p>
+</details>
+<details class="ac">
+  <summary>Can I save periods for revision?</summary>
+  <p>Yes. Star any period to add it to your favourites shelf, stored in your own browser,
+  and filter to favourites when revising. You can also copy a period summary, credit
+  included, for your notes.</p>
+</details>
+<details class="ac">
+  <summary>Is it suitable for examinations?</summary>
+  <p>It is written for students and lecturers, including CSS, PPSC, UGC NET and IELTS
+  candidates. Dates, writers and works are the ones examiners expect, and the mnemonics
+  help fix the order of ages and periods in memory.</p>
+</details>
+<details class="ac">
+  <summary>Is it free?</summary>
+  <p>Yes, with no sign up. The material is free to reuse with attribution to
+  Mason Carter | Author.</p>
+</details>
+
+<p id="history-credit" style="font-size:12.5px;color:#5d6b78;text-align:center">
+History of English Literature by <a href="https://www.authormasoncarter.com">Mason Carter | Author</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LearningResource","name":"History of English Literature","description":"Nine ages and thirty nine periods of English literature, from Old English song to the present day, with key writers, works, dates, mnemonics and context.","url":"https://www.authormasoncarter.com/p/history-of-english-literature.html","inLanguage":"en-GB","author":{"@type":"Person","name":"Mason Carter","url":"https://www.authormasoncarter.com"},"publisher":{"@type":"Organization","name":"Class with Mason","url":"https://www.authormasoncarter.com"}}
+</script>
+<script>
+(function () {
+  var HISTORY_VERSION = "main";
+  window.HISTORY_VERSION = HISTORY_VERSION;
+  var BASE = "https://cdn.jsdelivr.net/gh/Mushahid7734/mason-carter-apps@" + HISTORY_VERSION + "/";
+  var card = document.getElementById("history-launch-card");
+  var btn = document.getElementById("history-launch-btn");
+  var btnText = document.getElementById("history-launch-btn-text");
+  var status = document.getElementById("history-launch-status");
+  if (!card || !btn) return;
+  var started = false;
+
+  window.__historySetLaunchLoading = function (loading) {
+    btn.classList.toggle("history-launch-loading", !!loading);
+    btn.disabled = !!loading;
+    btnText.textContent = loading ? "Opening the history timeline..." : "Launch History of English Literature";
+  };
+
+  function load() {
+    if (started) return;
+    started = true;
+    var css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = BASE + "shared/apps.css";
+    document.head.appendChild(css);
+    var js = document.createElement("script");
+    js.src = BASE + "history/app.js";
+    js.async = true;
+    js.onerror = function () {
+      started = false;
+      window.__historyLaunchQueued = false;
+      window.__historySetLaunchLoading(false);
+      status.textContent = "The history timeline could not be loaded. Check your connection and try again.";
+    };
+    document.body.appendChild(js);
+  }
+
+  btn.addEventListener("click", function () {
+    status.textContent = "";
+    if (window.HistoryApp && window.HistoryApp.isReady()) {
+      window.HistoryApp.launch();
+      return;
+    }
+    /* Assets not ready yet: queue the launch, show it on the button, and
+       app.js opens the timeline the moment the data has loaded. */
+    window.__historyLaunchQueued = true;
+    window.__historySetLaunchLoading(true);
+    load();
+  });
+
+  /* Warm the assets as the card approaches the screen so launch is instant. */
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { observer.disconnect(); load(); }
+    }, { rootMargin: "400px" });
+    observer.observe(card);
+  } else {
+    load();
+  }
+  card.addEventListener("pointerdown", load, { once: true });
+})();
+</script>

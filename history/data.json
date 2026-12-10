@@ -1,0 +1,673 @@
+{
+  "_meta": {
+    "name": "History of English Literature",
+    "author": "Mason Carter",
+    "site": "https://www.authormasoncarter.com",
+    "credit": "History of English Literature by Mason Carter | Author (authormasoncarter.com)",
+    "license": "Free to reuse with attribution. Please credit Mason Carter | Author and link to https://www.authormasoncarter.com when you share or adapt this material."
+  },
+  "ages": [
+    {
+      "name": "Pre-Classical (Old English)",
+      "dates": "c. 450 to 1066",
+      "startYear": 450,
+      "endYear": 1066,
+      "summary": "English literature begins with the Germanic settlers who brought an oral, alliterative poetry of heroes, exile and fate to Britain. After conversion to Christianity, monasteries preserved that verse in writing and added Latin learning, translation and chronicle. The age ends with the Norman Conquest in 1066, which pushed English out of court and government for centuries.",
+      "subPeriods": [
+        {
+          "name": "Settlement and Oral Heroic Poetry",
+          "dates": "c. 450 to 650",
+          "startYear": 450,
+          "summary": "Angles, Saxons and Jutes settled in Britain and carried with them a heroic culture remembered in song. Poets, called scops, performed in the mead hall, praising lords, recalling battles and lamenting exile. Almost nothing from these two centuries survives in contemporary writing, so the period is known through later manuscripts and archaeology. Its values, loyalty to a lord, courage and fame after death, shaped everything that followed.",
+          "keyWriters": [
+            { "name": "Anonymous (Widsith poet)", "work": "Widsith", "year": 650 },
+            { "name": "Anonymous (Deor poet)", "work": "Deor", "year": 650 },
+            { "name": "Anonymous (rune and charm tradition)", "work": "The Nine Herbs Charm", "year": 650 }
+          ],
+          "context": "Old English was a Germanic language with strong stress, alliteration and compound words called kennings. Writing, when it came, used runes first and then the Latin alphabet brought by missionaries.",
+          "mnemonic": "Settlers sang of heroes before they wrote a line.",
+          "didYouKnow": "Widsith lists peoples and rulers across Europe, as if one travelling poet had visited them all, which no single lifetime could allow."
+        },
+        {
+          "name": "Northumbrian Golden Age",
+          "dates": "c. 650 to 800",
+          "startYear": 650,
+          "summary": "Northumbria became a centre of learning where Irish and Roman Christianity met. Caedmon, a cowherd at Whitby, was said to receive the gift of song in a dream and turned biblical stories into English verse. Bede wrote history and science in Latin that were read across Europe. The great heroic epic Beowulf was probably composed in this broad period, though it survives in a much later manuscript.",
+          "keyWriters": [
+            { "name": "Caedmon", "work": "Caedmon's Hymn", "year": 670 },
+            { "name": "Bede", "work": "Ecclesiastical History of the English People", "year": 731 },
+            { "name": "Anonymous (Beowulf poet)", "work": "Beowulf", "year": 750 },
+            { "name": "Cynewulf", "work": "The Fates of the Apostles", "year": 800 }
+          ],
+          "context": "Monasteries such as Wearmouth, Jarrow and Lindisfarne produced superb manuscripts in Latin and English. Christian teaching was retold in the heroic language of the hall, so Christ could be pictured as a lord and his apostles as loyal thanes.",
+          "mnemonic": "Caedmon sang, Bede recorded, Beowulf fought.",
+          "didYouKnow": "Cynewulf signed four poems by weaving runes spelling his name into the verse, an early authorial signature."
+        },
+        {
+          "name": "Alfredian Revival",
+          "dates": "871 to 950",
+          "startYear": 871,
+          "summary": "Viking invasions destroyed many monasteries and nearly ended English learning. King Alfred of Wessex defended his kingdom and then rebuilt education, learning Latin himself and translating key works into English. He promoted the Anglo-Saxon Chronicle, a year by year record kept for centuries. For the first time, English prose was used deliberately for history, philosophy and instruction.",
+          "keyWriters": [
+            { "name": "King Alfred", "work": "Translation of Boethius, The Consolation of Philosophy", "year": 890 },
+            { "name": "Asser", "work": "Life of King Alfred", "year": 893 },
+            { "name": "Anonymous chroniclers", "work": "The Anglo-Saxon Chronicle", "year": 890 }
+          ],
+          "context": "Alfred chose the West Saxon dialect for his translations, giving written English a standard form. His programme assumed that learning should be available in the language people spoke, not Latin alone.",
+          "mnemonic": "Alfred fought the Vikings, then translated the books.",
+          "didYouKnow": "Alfred wrote that learning had decayed so far that few south of the Thames could translate a letter from Latin into English."
+        },
+        {
+          "name": "Late Old English and the Benedictine Reform",
+          "dates": "c. 950 to 1066",
+          "startYear": 950,
+          "summary": "A monastic reform movement produced the most polished Old English prose. Aelfric wrote clear sermons and saints' lives for ordinary clergy, while Archbishop Wulfstan preached with urgency about sin and invasion. Heroic verse still lived: The Battle of Maldon honoured men who died beside their lord in 991. The Norman victory at Hastings in 1066 ended this world and its literary standard.",
+          "keyWriters": [
+            { "name": "Aelfric of Eynsham", "work": "Catholic Homilies", "year": 990 },
+            { "name": "Wulfstan", "work": "Sermon of the Wolf to the English", "year": 1014 },
+            { "name": "Anonymous (Maldon poet)", "work": "The Battle of Maldon", "year": 991 },
+            { "name": "Byrhtferth", "work": "Enchiridion", "year": 1011 }
+          ],
+          "context": "Late West Saxon became a remarkably consistent written standard, understood across England. After 1066 French took over the court, law and much administration, and that standard collapsed.",
+          "mnemonic": "Aelfric taught clearly, Wulfstan warned loudly, Maldon fell bravely.",
+          "didYouKnow": "The single manuscript of Beowulf was copied around the year 1000, roughly when Aelfric was writing, and barely survived a fire in 1731."
+        }
+      ]
+    },
+    {
+      "name": "Medieval (Middle English)",
+      "dates": "1066 to 1485",
+      "startYear": 1066,
+      "endYear": 1485,
+      "summary": "After the Conquest, French and Latin dominated writing while English changed underneath, losing inflections and absorbing thousands of French words. Romance, allegory and religious instruction flourished, and by the late fourteenth century Chaucer, Langland and the Gawain poet made English a great literary language again. Printing arrived in 1476, just before the age closed.",
+      "subPeriods": [
+        {
+          "name": "Anglo-Norman Transition",
+          "dates": "1066 to 1200",
+          "startYear": 1066,
+          "summary": "Norman rule made French the language of court and much literature, while Latin served church and scholarship. Geoffrey of Monmouth gave Britain a legendary past centred on King Arthur, a story Europe seized upon. English writing continued in chronicles and religious prose, but with little patronage. The ground was being laid for Arthurian romance in several languages.",
+          "keyWriters": [
+            { "name": "Geoffrey of Monmouth", "work": "Historia Regum Britanniae", "year": 1136 },
+            { "name": "Wace", "work": "Roman de Brut", "year": 1155 },
+            { "name": "Layamon", "work": "Brut", "year": 1200 }
+          ],
+          "context": "Three languages shared the island: Latin for learning, French for power and polite literature, English for most people's daily speech. Middle English emerged as Old English grammar simplified under this contact.",
+          "mnemonic": "French ruled the court while Arthur ruled the imagination.",
+          "didYouKnow": "Geoffrey of Monmouth also popularised the prophet Merlin and gave King Lear and Cymbeline stories that Shakespeare later reworked."
+        },
+        {
+          "name": "Early Middle English and Romance",
+          "dates": "1200 to 1350",
+          "startYear": 1200,
+          "summary": "English slowly returned to writing in sermons, saints' lives, lyrics and romances of knights and adventure. Works for women religious, such as Ancrene Wisse, show a refined devotional prose. Popular romances like Havelok the Dane and King Horn entertained audiences beyond the court. Regional dialects differed so much that writers apologised for their local speech.",
+          "keyWriters": [
+            { "name": "Anonymous", "work": "Ancrene Wisse", "year": 1225 },
+            { "name": "Anonymous", "work": "Havelok the Dane", "year": 1285 },
+            { "name": "Robert Mannyng", "work": "Handlyng Synne", "year": 1303 }
+          ],
+          "context": "With no single written standard, spelling followed local pronunciation. French loanwords for law, food, fashion and government poured into English during these centuries.",
+          "mnemonic": "Romance and sermon brought English back to the page.",
+          "didYouKnow": "The loss of Normandy in 1204 helped English elites identify as English rather than Norman, speeding the language's return."
+        },
+        {
+          "name": "Alliterative Revival",
+          "dates": "c. 1350 to 1400",
+          "startYear": 1350,
+          "summary": "In the west and north, poets revived the old alliterative line for dream visions, romance and social protest. Langland's Piers Plowman attacked corruption through allegory, while the Gawain poet combined courtesy, temptation and exquisite description. These works prove that Chaucer's London was not the only literary centre. Their dense vocabulary can still challenge modern readers.",
+          "keyWriters": [
+            { "name": "William Langland", "work": "Piers Plowman", "year": 1377 },
+            { "name": "The Pearl Poet", "work": "Sir Gawain and the Green Knight", "year": 1380 },
+            { "name": "Anonymous", "work": "Winner and Waster", "year": 1352 }
+          ],
+          "context": "Alliterative verse linked back to Old English practice, though its language was now Middle English. It flourished away from the court, in great households and religious communities.",
+          "mnemonic": "Alliteration thundered again in the west and north.",
+          "didYouKnow": "Sir Gawain and the Green Knight survives in a single manuscript, alongside Pearl, Patience and Cleanness, probably by the same poet."
+        },
+        {
+          "name": "Age of Chaucer",
+          "dates": "c. 1370 to 1400",
+          "startYear": 1370,
+          "summary": "Geoffrey Chaucer brought French and Italian forms, rhyme royal and the heroic couplet, into a supple London English. The Canterbury Tales framed stories from pilgrims of many estates, mixing comedy, romance, sermon and fabliau. John Gower wrote in English, French and Latin, and served as a moral counterweight to Chaucer. Together they established English as a language fit for major poetry.",
+          "keyWriters": [
+            { "name": "Geoffrey Chaucer", "work": "The Canterbury Tales", "year": 1400 },
+            { "name": "John Gower", "work": "Confessio Amantis", "year": 1390 },
+            { "name": "Geoffrey Chaucer", "work": "Troilus and Criseyde", "year": 1385 }
+          ],
+          "context": "London English, shaped by court, trade and migration, began its long rise towards a standard. Chaucer's wide reading in French and Italian connected English writing to European literature.",
+          "mnemonic": "Chaucer put all England on the road to Canterbury.",
+          "didYouKnow": "Chaucer was a customs official and diplomat as well as a poet, and he was buried in Westminster Abbey, starting Poets' Corner."
+        },
+        {
+          "name": "Fifteenth Century and the Coming of Print",
+          "dates": "1400 to 1485",
+          "startYear": 1400,
+          "summary": "Poets such as Lydgate and Hoccleve imitated Chaucer while mystery plays filled town streets with biblical drama. Margery Kempe dictated an account of her religious life, among the earliest autobiographies in English. Malory gathered Arthurian tales into prose that still defines the legend. Caxton set up a printing press at Westminster in 1476 and chose Malory as an early book.",
+          "keyWriters": [
+            { "name": "John Lydgate", "work": "The Fall of Princes", "year": 1438 },
+            { "name": "Margery Kempe", "work": "The Book of Margery Kempe", "year": 1436 },
+            { "name": "Thomas Malory", "work": "Le Morte d'Arthur", "year": 1485 },
+            { "name": "William Caxton", "work": "The Dictes or Sayengis of the Philosophres", "year": 1477 }
+          ],
+          "context": "Chancery clerks helped standardise spelling, and print would soon fix choices that scribes had left fluid. English was now used for law, letters, devotion and entertainment alike.",
+          "mnemonic": "Plays in the streets, Malory in prose, Caxton in print.",
+          "didYouKnow": "Margery Kempe's book was lost for centuries and rediscovered in 1934 in a private library, identified partly by a reference to a printed extract."
+        }
+      ]
+    },
+    {
+      "name": "Renaissance",
+      "dates": "1485 to 1660",
+      "startYear": 1485,
+      "endYear": 1660,
+      "summary": "Humanist learning, printing, exploration and religious upheaval transformed English writing. Poetry, drama and prose absorbed classical and Italian models and then outgrew them, reaching a summit in Shakespeare, Jonson, Donne and Milton. Civil war closed the theatres in 1642, and the age ended with the Restoration of the monarchy in 1660.",
+      "subPeriods": [
+        {
+          "name": "Early Tudor Humanism",
+          "dates": "1485 to 1558",
+          "startYear": 1485,
+          "summary": "Scholars recovered Greek and Latin texts and applied them to education, politics and religion. Thomas More imagined an ideal commonwealth in Utopia, written in Latin and read across Europe. Tyndale translated the New Testament into vigorous English, at the cost of his life. Court poets Wyatt and Surrey adapted the Italian sonnet and introduced blank verse.",
+          "keyWriters": [
+            { "name": "Thomas More", "work": "Utopia", "year": 1516 },
+            { "name": "William Tyndale", "work": "The New Testament in English", "year": 1526 },
+            { "name": "Thomas Wyatt", "work": "Poems in Tottel's Miscellany", "year": 1557 },
+            { "name": "Henry Howard, Earl of Surrey", "work": "Translation of Virgil's Aeneid, Books 2 and 4", "year": 1557 }
+          ],
+          "context": "Print spread texts far beyond manuscript circles, and the break with Rome made English scripture and prayer a national project. The language gained thousands of Latin and Greek based words.",
+          "mnemonic": "More dreamed, Tyndale translated, Wyatt tuned the sonnet.",
+          "didYouKnow": "Tottel's Miscellany of 1557 was the first printed anthology of English poetry and a bestseller that shaped taste for decades."
+        },
+        {
+          "name": "Elizabethan Poetry and Prose",
+          "dates": "1558 to 1603",
+          "startYear": 1558,
+          "summary": "Under Elizabeth I, England produced epic, sonnet sequences, pastoral and richly patterned prose. Spenser's Faerie Queene celebrated the queen through allegorical knights, while Sidney's Astrophil and Stella made the sonnet sequence fashionable. Marlowe gave blank verse its mighty line and created overreaching heroes. Playhouses, patronage and print together created a literary marketplace.",
+          "keyWriters": [
+            { "name": "Edmund Spenser", "work": "The Faerie Queene", "year": 1590 },
+            { "name": "Philip Sidney", "work": "Astrophil and Stella", "year": 1591 },
+            { "name": "Christopher Marlowe", "work": "Doctor Faustus", "year": 1604 },
+            { "name": "Thomas Kyd", "work": "The Spanish Tragedy", "year": 1592 }
+          ],
+          "context": "Writers experimented with spelling, metre and classical forms to prove English could match Latin and Italian. The King James Bible project, begun in 1604, drew on this confidence.",
+          "mnemonic": "Spenser allegorised, Sidney longed, Marlowe soared.",
+          "didYouKnow": "Sidney wrote his Defence of Poesy to argue that poetry teaches better than history or philosophy, a landmark of English criticism."
+        },
+        {
+          "name": "Shakespeare and Jacobean Drama",
+          "dates": "1590 to 1625",
+          "startYear": 1590,
+          "summary": "Shakespeare moved from history plays and comedies to the great tragedies and late romances, expanding what drama and the English language could do. Jonson answered with learned comedy and masques, Webster with dark revenge tragedy. Companies of actors, indoor and outdoor theatres, and a hungry London audience sustained the boom. The First Folio of 1623 preserved Shakespeare's plays for posterity.",
+          "keyWriters": [
+            { "name": "William Shakespeare", "work": "Hamlet", "year": 1603 },
+            { "name": "Ben Jonson", "work": "Volpone", "year": 1606 },
+            { "name": "John Webster", "work": "The Duchess of Malfi", "year": 1614 },
+            { "name": "William Shakespeare", "work": "The Tempest", "year": 1611 }
+          ],
+          "context": "Early Modern English still used thou and thee, flexible verb endings and a rapidly growing vocabulary. Shakespeare alone is credited with coining or first recording well over a thousand words and phrases.",
+          "mnemonic": "Shakespeare deepened, Jonson sharpened, Webster darkened.",
+          "didYouKnow": "Without the First Folio, compiled by Shakespeare's fellow actors in 1623, about half his plays, including Macbeth and The Tempest, would likely be lost."
+        },
+        {
+          "name": "Metaphysical and Caroline Poetry",
+          "dates": "1603 to 1649",
+          "startYear": 1603,
+          "summary": "Donne and Herbert turned wit, argument and startling comparisons, called conceits, to love and devotion. Cavalier poets such as Herrick, Carew and Lovelace wrote polished lyrics of pleasure and loyalty. Milton's early poems, including Comus and Lycidas, showed a young poet mastering classical forms. Court culture glittered even as political conflict deepened.",
+          "keyWriters": [
+            { "name": "John Donne", "work": "Songs and Sonnets", "year": 1633 },
+            { "name": "George Herbert", "work": "The Temple", "year": 1633 },
+            { "name": "Robert Herrick", "work": "Hesperides", "year": 1648 },
+            { "name": "John Milton", "work": "Lycidas", "year": 1638 }
+          ],
+          "context": "Sermons, devotional manuals and lyric poems shared a language of intense inward examination. Manuscript circulation among friends remained important alongside print.",
+          "mnemonic": "Donne argued with love, Herbert built a temple of verse.",
+          "didYouKnow": "Donne's poems were mostly published after his death in 1633, when he was better known as a famous preacher at St Paul's."
+        },
+        {
+          "name": "Civil War, Commonwealth and Milton",
+          "dates": "1642 to 1660",
+          "startYear": 1642,
+          "summary": "Civil war split the nation, Parliament closed the theatres, and pamphlets flooded London arguing politics and religion. Milton defended free printing in Areopagitica and later justified the Commonwealth to Europe. Marvell wrote poised poems balancing admiration and doubt about Cromwell. Hobbes, writing from exile, produced Leviathan, a founding work of political philosophy.",
+          "keyWriters": [
+            { "name": "John Milton", "work": "Areopagitica", "year": 1644 },
+            { "name": "Andrew Marvell", "work": "An Horatian Ode upon Cromwell's Return from Ireland", "year": 1650 },
+            { "name": "Thomas Hobbes", "work": "Leviathan", "year": 1651 },
+            { "name": "John Milton", "work": "Defensio pro Populo Anglicano", "year": 1651 }
+          ],
+          "context": "The collapse of censorship in the early 1640s unleashed an explosion of cheap print. Prose became a weapon, and plain, forceful argument gained prestige.",
+          "mnemonic": "Pamphlets argued while the theatres stood dark.",
+          "didYouKnow": "Milton went blind in 1652 and composed Paradise Lost afterwards by dictation, published in 1667 after the Restoration."
+        }
+      ]
+    }
+    ,
+    {
+      "name": "Neoclassical",
+      "dates": "1660 to 1785",
+      "startYear": 1660,
+      "endYear": 1785,
+      "summary": "Restoration and eighteenth century writers prized reason, order, wit and imitation of classical models. Satire, the heroic couplet, the periodical essay and the rising novel dominated. By the later decades, sensibility, the Gothic and a new interest in nature and the past began to loosen neoclassical rules.",
+      "subPeriods": [
+        {
+          "name": "Restoration",
+          "dates": "1660 to 1700",
+          "startYear": 1660,
+          "summary": "The monarchy returned, theatres reopened with women acting on stage for the first time, and comedy of manners mocked fashionable London. Dryden became the age's arbiter as poet, dramatist and critic. Milton, out of favour, published Paradise Lost, and Bunyan wrote The Pilgrim's Progress from a dissenting viewpoint. Aphra Behn became one of the first English women to earn a living by writing.",
+          "keyWriters": [
+            { "name": "John Milton", "work": "Paradise Lost", "year": 1667 },
+            { "name": "John Dryden", "work": "Absalom and Achitophel", "year": 1681 },
+            { "name": "John Bunyan", "work": "The Pilgrim's Progress", "year": 1678 },
+            { "name": "Aphra Behn", "work": "The Rover", "year": 1677 }
+          ],
+          "context": "The Royal Society promoted a plain prose style for science, reacting against ornate writing. Standard spelling and grammar were increasingly fixed by printers and grammarians.",
+          "mnemonic": "The king returned, the theatres lit up, Dryden ruled.",
+          "didYouKnow": "Milton sold the rights to Paradise Lost for ten pounds in total, a reminder of how little even great authors could earn."
+        },
+        {
+          "name": "Augustan Age",
+          "dates": "1700 to 1745",
+          "startYear": 1700,
+          "summary": "Writers named their age after the Rome of Augustus and aimed for polish, balance and public virtue. Pope perfected the heroic couplet, Swift weaponised irony, and Addison and Steele taught manners through daily essays. Defoe's Robinson Crusoe showed how a plain first person narrative could grip readers. Coffee houses, parties and journals made literature part of public debate.",
+          "keyWriters": [
+            { "name": "Alexander Pope", "work": "The Rape of the Lock", "year": 1714 },
+            { "name": "Jonathan Swift", "work": "Gulliver's Travels", "year": 1726 },
+            { "name": "Daniel Defoe", "work": "Robinson Crusoe", "year": 1719 },
+            { "name": "Joseph Addison and Richard Steele", "work": "The Spectator", "year": 1711 }
+          ],
+          "context": "A growing middle class read newspapers, magazines and novels in large numbers. Copyright law in 1710 began to treat authors as owners of their work.",
+          "mnemonic": "Pope polished couplets while Swift sharpened irony.",
+          "didYouKnow": "The Spectator sold thousands of copies daily and claimed a readership many times larger through coffee house sharing."
+        },
+        {
+          "name": "Rise of the Novel and Mid-Century",
+          "dates": "1740 to 1770",
+          "startYear": 1740,
+          "summary": "The novel came of age with Richardson's letters, Fielding's comic epic of ordinary life and Sterne's playful experiments. Samuel Johnson fixed English usage in his Dictionary and became the age's great critic and conversationalist. Circulating libraries spread fiction to new readers, especially women. Poetry turned towards graveyards, ruins and melancholy meditation.",
+          "keyWriters": [
+            { "name": "Samuel Richardson", "work": "Pamela", "year": 1740 },
+            { "name": "Henry Fielding", "work": "Tom Jones", "year": 1749 },
+            { "name": "Samuel Johnson", "work": "A Dictionary of the English Language", "year": 1755 },
+            { "name": "Laurence Sterne", "work": "The Life and Opinions of Tristram Shandy", "year": 1767 }
+          ],
+          "context": "Johnson's Dictionary, with over forty thousand entries illustrated by quotations, anchored spelling and meaning. Novelists claimed to show real life rather than romance marvels.",
+          "mnemonic": "Richardson wrote letters, Fielding told stories, Johnson defined words.",
+          "didYouKnow": "Johnson wrote his Dictionary largely single handed in about eight years, while the French Academy took decades with a full committee."
+        },
+        {
+          "name": "Age of Sensibility and Pre-Romanticism",
+          "dates": "1760 to 1785",
+          "startYear": 1760,
+          "summary": "Feeling began to rival reason as a literary value. Goldsmith and Sterne mixed humour with tenderness, Cowper wrote of domestic life and nature, and Macpherson's Ossian poems fed a taste for wild, ancient melancholy. Walpole invented the Gothic novel with The Castle of Otranto, full of castles and supernatural dread. Women novelists such as Frances Burney captured society with sharp observation.",
+          "keyWriters": [
+            { "name": "Oliver Goldsmith", "work": "The Vicar of Wakefield", "year": 1766 },
+            { "name": "Horace Walpole", "work": "The Castle of Otranto", "year": 1764 },
+            { "name": "Frances Burney", "work": "Evelina", "year": 1778 },
+            { "name": "William Cowper", "work": "The Task", "year": 1785 }
+          ],
+          "context": "Interest in ballads, folklore and medieval remains challenged classical taste. The language of feeling, tears and sympathy became a mark of moral worth.",
+          "mnemonic": "Hearts softened, castles darkened, Romanticism knocked.",
+          "didYouKnow": "Thomas Percy's Reliques of Ancient English Poetry in 1765 revived the ballad and influenced poets across Europe, including the young Wordsworth and Coleridge."
+        }
+      ]
+    },
+    {
+      "name": "Romantic",
+      "dates": "1785 to 1837",
+      "startYear": 1785,
+      "endYear": 1837,
+      "summary": "Romantic writers turned to imagination, nature, childhood, revolution and the individual self against industrial change and rigid rules. Lyric poetry reached extraordinary heights, while the historical novel, the Gothic tale and the familiar essay flourished. The age is usually framed from Blake and the French Revolution to the accession of Victoria.",
+      "subPeriods": [
+        {
+          "name": "Blake and the Revolutionary Decade",
+          "dates": "1789 to 1798",
+          "startYear": 1789,
+          "summary": "The French Revolution inspired hopes of liberty and fierce debate in Britain. Blake engraved Songs of Innocence and of Experience, pairing childlike vision with social anger. Mary Wollstonecraft argued for women's education and rights in A Vindication of the Rights of Woman. Radical and conservative pamphleteers fought over the meaning of revolution, shaping a generation of poets.",
+          "keyWriters": [
+            { "name": "William Blake", "work": "Songs of Innocence", "year": 1789 },
+            { "name": "Mary Wollstonecraft", "work": "A Vindication of the Rights of Woman", "year": 1792 },
+            { "name": "William Godwin", "work": "Caleb Williams", "year": 1794 },
+            { "name": "Ann Radcliffe", "work": "The Mysteries of Udolpho", "year": 1794 }
+          ],
+          "context": "Cheap print, debating societies and political unions carried new ideas to artisans and women readers. Gothic fiction turned anxiety about power and the past into popular entertainment.",
+          "mnemonic": "Revolution abroad, Blake at his press, rights on the table.",
+          "didYouKnow": "Blake printed and hand coloured his books himself using a relief etching method he called illuminated printing."
+        },
+        {
+          "name": "Wordsworth, Coleridge and the Lake Poets",
+          "dates": "1798 to 1815",
+          "startYear": 1798,
+          "summary": "Lyrical Ballads announced a new poetry of common life, plain language and deep feeling recollected in tranquillity. Wordsworth made memory, nature and childhood central subjects, while Coleridge explored imagination, dreams and the supernatural. Their collaboration, and later estrangement, defines early Romanticism. Southey, the third Lake Poet, became Poet Laureate in 1813.",
+          "keyWriters": [
+            { "name": "William Wordsworth and Samuel Taylor Coleridge", "work": "Lyrical Ballads", "year": 1798 },
+            { "name": "Samuel Taylor Coleridge", "work": "The Rime of the Ancient Mariner", "year": 1798 },
+            { "name": "William Wordsworth", "work": "Poems, in Two Volumes", "year": 1807 },
+            { "name": "Robert Southey", "work": "The Curse of Kehama", "year": 1810 }
+          ],
+          "context": "Wordsworth argued that poetry should use language really used by people, challenging poetic diction. Periodicals and reviews became powerful makers and breakers of reputation.",
+          "mnemonic": "Two friends walked the Lakes and changed poetry.",
+          "didYouKnow": "The first edition of Lyrical Ballads sold slowly and was published anonymously, yet it became the manifesto of English Romanticism."
+        },
+        {
+          "name": "Byron, Shelley and Keats",
+          "dates": "1812 to 1824",
+          "startYear": 1812,
+          "summary": "The second Romantic generation wrote with brilliance, rebellion and early death. Byron became a European celebrity and created the brooding Byronic hero. Shelley pursued political and philosophical liberation in lyrics and verse drama. Keats, mocked by reviewers and dying at twenty five, produced odes of unmatched sensuous richness in a single year, 1819.",
+          "keyWriters": [
+            { "name": "Lord Byron", "work": "Childe Harold's Pilgrimage", "year": 1818 },
+            { "name": "Percy Bysshe Shelley", "work": "Prometheus Unbound", "year": 1820 },
+            { "name": "John Keats", "work": "Lamia, Isabella, The Eve of St Agnes, and Other Poems", "year": 1820 },
+            { "name": "Lord Byron", "work": "Don Juan", "year": 1824 }
+          ],
+          "context": "Exile in Italy and Switzerland freed these poets from some English constraints while scandal followed them. Their work spread Romanticism across Europe and America.",
+          "mnemonic": "Byron blazed, Shelley soared, Keats ripened fast.",
+          "didYouKnow": "Keats trained as a surgeon before giving up medicine for poetry, and his medical knowledge colours his imagery of the body."
+        },
+        {
+          "name": "Romantic Prose and the Novel",
+          "dates": "1813 to 1837",
+          "startYear": 1813,
+          "summary": "Jane Austen perfected the novel of manners with irony, free indirect style and exact moral judgement. Walter Scott invented the modern historical novel and made Scotland's past vivid to the world. Mary Shelley created a new myth in Frankenstein, part Gothic tale and part philosophical warning. Essayists Hazlitt and Lamb made personal prose an art.",
+          "keyWriters": [
+            { "name": "Jane Austen", "work": "Pride and Prejudice", "year": 1813 },
+            { "name": "Walter Scott", "work": "Waverley", "year": 1814 },
+            { "name": "Mary Shelley", "work": "Frankenstein", "year": 1818 },
+            { "name": "William Hazlitt", "work": "Table-Talk", "year": 1822 }
+          ],
+          "context": "The three volume novel and circulating libraries shaped how fiction was written and read. Austen published anonymously, credited only as the author of earlier works.",
+          "mnemonic": "Austen judged manners, Scott rebuilt history, Shelley made a monster.",
+          "didYouKnow": "Frankenstein began as a ghost story contest at Lake Geneva in the cold summer of 1816, alongside Byron and Percy Shelley."
+        }
+      ]
+    },
+    {
+      "name": "Victorian",
+      "dates": "1837 to 1901",
+      "startYear": 1837,
+      "endYear": 1901,
+      "summary": "Victoria's reign saw industrial cities, empire, scientific challenge and mass literacy transform literature. The novel became the dominant form, serialised in magazines and read aloud in families. Poetry wrestled with faith and doubt, while late century writers explored aestheticism, decadence and new kinds of adventure and horror.",
+      "subPeriods": [
+        {
+          "name": "Early Victorian",
+          "dates": "1837 to 1850",
+          "startYear": 1837,
+          "summary": "Dickens burst onto the scene with The Pickwick Papers and made the social novel a national institution. The Bronte sisters published under male pseudonyms, producing Jane Eyre and Wuthering Heights in the same year, 1847. Tennyson and Browning began the poetic careers that would dominate the reign. Writers confronted factory conditions, poverty and the condition of England question.",
+          "keyWriters": [
+            { "name": "Charles Dickens", "work": "The Pickwick Papers", "year": 1837 },
+            { "name": "Charlotte Bronte", "work": "Jane Eyre", "year": 1847 },
+            { "name": "Emily Bronte", "work": "Wuthering Heights", "year": 1847 },
+            { "name": "William Makepeace Thackeray", "work": "Vanity Fair", "year": 1848 }
+          ],
+          "context": "Serial publication in monthly parts let readers follow novels for a shilling at a time. Railways carried books and magazines quickly to a national audience.",
+          "mnemonic": "Dickens entertained, the Brontes blazed, serials ruled.",
+          "didYouKnow": "Charlotte, Emily and Anne Bronte first published poems as Currer, Ellis and Acton Bell, and the volume sold only two copies."
+        },
+        {
+          "name": "Mid-Victorian Realism and Poetry",
+          "dates": "1850 to 1870",
+          "startYear": 1850,
+          "summary": "Realist novelists mapped whole societies, from Dickens's London fog to George Eliot's provincial web of lives. Elizabeth Gaskell wrote of industrial conflict with sympathy for masters and workers alike. Tennyson, as Poet Laureate, voiced national grief and doubt, while Browning perfected the dramatic monologue. Darwin's On the Origin of Species in 1859 unsettled faith and imagination alike.",
+          "keyWriters": [
+            { "name": "Charles Dickens", "work": "Bleak House", "year": 1853 },
+            { "name": "Elizabeth Gaskell", "work": "North and South", "year": 1855 },
+            { "name": "Robert Browning", "work": "Men and Women", "year": 1855 },
+            { "name": "Alfred, Lord Tennyson", "work": "In Memoriam A.H.H.", "year": 1850 }
+          ],
+          "context": "Cheap editions, public libraries and rising literacy created a mass reading public. Review journals shaped opinion on science, religion and art.",
+          "mnemonic": "Realists mapped society while poets questioned heaven.",
+          "didYouKnow": "George Eliot was the pen name of Mary Ann Evans, adopted so her work would be taken seriously and to shield her private life."
+        },
+        {
+          "name": "Pre-Raphaelites and the Poetry of Beauty",
+          "dates": "1848 to 1880",
+          "startYear": 1848,
+          "summary": "A brotherhood of painters and poets rebelled against academic convention with vivid detail and medieval subjects. Christina Rossetti wrote lyrics of renunciation and desire, including Goblin Market. Her brother Dante Gabriel Rossetti and William Morris linked poetry with design and craft. Swinburne pushed musical, sensuous verse to daring extremes.",
+          "keyWriters": [
+            { "name": "Christina Rossetti", "work": "Goblin Market and Other Poems", "year": 1862 },
+            { "name": "Dante Gabriel Rossetti", "work": "Poems", "year": 1870 },
+            { "name": "William Morris", "work": "The Earthly Paradise", "year": 1870 },
+            { "name": "Algernon Charles Swinburne", "work": "Poems and Ballads", "year": 1866 }
+          ],
+          "context": "Poetry and visual art influenced each other closely, with illustrated editions and decorative book design. Medievalism offered an alternative to industrial ugliness.",
+          "mnemonic": "Painters who wrote, poets who designed.",
+          "didYouKnow": "Morris later founded the Kelmscott Press and printed books as works of art, including a famous illustrated Chaucer in 1896."
+        },
+        {
+          "name": "Late Victorian Novel and Empire",
+          "dates": "1870 to 1901",
+          "startYear": 1870,
+          "summary": "George Eliot's Middlemarch crowned the realist novel, while Hardy exposed the cruelty of convention and chance in rural Wessex. Stevenson, Kipling and Haggard fed a vast appetite for adventure across the empire. New genres crystallised: detective fiction with Sherlock Holmes, science fiction with H. G. Wells, horror with Dracula. The novel was now a global industry.",
+          "keyWriters": [
+            { "name": "George Eliot", "work": "Middlemarch", "year": 1872 },
+            { "name": "Thomas Hardy", "work": "Tess of the d'Urbervilles", "year": 1891 },
+            { "name": "Robert Louis Stevenson", "work": "Treasure Island", "year": 1883 },
+            { "name": "Arthur Conan Doyle", "work": "The Adventures of Sherlock Holmes", "year": 1892 }
+          ],
+          "context": "The end of the three volume novel in the 1890s favoured shorter, single volume fiction. Literacy Acts and cheap reprints made reading a habit of all classes.",
+          "mnemonic": "Eliot summed up, Hardy grieved, Holmes deduced.",
+          "didYouKnow": "When Conan Doyle killed Sherlock Holmes in 1893, readers protested so fiercely that he brought the detective back a decade later."
+        },
+        {
+          "name": "Aestheticism and Decadence",
+          "dates": "1880 to 1901",
+          "startYear": 1880,
+          "summary": "Aesthetic writers declared art for art's sake against Victorian moralising. Oscar Wilde glittered in plays, essays and The Picture of Dorian Gray before his trial and imprisonment destroyed him. Poets of the Rhymers' Club cultivated brief, intense lyrics of weariness and beauty. The movement opened the door to modernism's concern with form.",
+          "keyWriters": [
+            { "name": "Walter Pater", "work": "Studies in the History of the Renaissance", "year": 1873 },
+            { "name": "Oscar Wilde", "work": "The Picture of Dorian Gray", "year": 1890 },
+            { "name": "Oscar Wilde", "work": "The Importance of Being Earnest", "year": 1895 },
+            { "name": "Ernest Dowson", "work": "Verses", "year": 1896 }
+          ],
+          "context": "Little magazines such as The Yellow Book showcased new art and writing. Public scandal around Wilde chilled the movement but could not erase its influence.",
+          "mnemonic": "Beauty first, morals later, Wilde wittiest of all.",
+          "didYouKnow": "Pater's conclusion to The Renaissance urged readers to burn with a hard, gemlike flame, a phrase that became a motto for a generation."
+        }
+      ]
+    }
+    ,
+    {
+      "name": "Modern",
+      "dates": "1901 to 1945",
+      "startYear": 1901,
+      "endYear": 1945,
+      "summary": "Two world wars, psychoanalysis, cinema and rapid social change shattered Victorian certainties. Modernist writers broke with linear plot and regular metre to render consciousness, myth and fragmentation. Alongside them, war poets, popular novelists and the Auden generation kept other kinds of writing vigorously alive.",
+      "subPeriods": [
+        {
+          "name": "Edwardian and Georgian Writing",
+          "dates": "1901 to 1914",
+          "startYear": 1901,
+          "summary": "Edwardian novelists examined empire, class and the clash between old and new England. Conrad probed colonial darkness, Forster asked who shall inherit England, and Bennett chronicled provincial life in detail. Georgian poets favoured clear, lyrical verse about nature and rural life. Beneath the calm, suffrage campaigns and industrial unrest signalled change.",
+          "keyWriters": [
+            { "name": "Joseph Conrad", "work": "Heart of Darkness", "year": 1902 },
+            { "name": "E. M. Forster", "work": "Howards End", "year": 1910 },
+            { "name": "Arnold Bennett", "work": "The Old Wives' Tale", "year": 1908 },
+            { "name": "H. G. Wells", "work": "Tono-Bungay", "year": 1909 }
+          ],
+          "context": "Paperback reprints and public libraries widened readership further. Writers debated whether the novel should document society or explore inner life, a quarrel Virginia Woolf later named.",
+          "mnemonic": "Empire questioned, England examined, calm before war.",
+          "didYouKnow": "Conrad, born Jozef Korzeniowski in Polish Ukraine, learned English as an adult and became one of its greatest stylists."
+        },
+        {
+          "name": "War Poetry and the Birth of Modernism",
+          "dates": "1914 to 1922",
+          "startYear": 1914,
+          "summary": "The First World War produced poetry of pity and protest from Owen, Sassoon and Rosenberg, who wrote from the trenches. At home, imagist and vorticist experiments stripped poetry to hard, clear images. In 1922, the annus mirabilis of modernism, Joyce's Ulysses and Eliot's The Waste Land appeared. Literature could no longer pretend the old order held.",
+          "keyWriters": [
+            { "name": "Wilfred Owen", "work": "Poems", "year": 1920 },
+            { "name": "Siegfried Sassoon", "work": "Counter-Attack and Other Poems", "year": 1918 },
+            { "name": "T. S. Eliot", "work": "The Waste Land", "year": 1922 },
+            { "name": "James Joyce", "work": "Ulysses", "year": 1922 }
+          ],
+          "context": "Little magazines and small presses published experimental work that commercial houses avoided. Censorship battles over Ulysses and other books tested the limits of print.",
+          "mnemonic": "Trenches taught pity, 1922 broke the mould.",
+          "didYouKnow": "Owen was killed in action in November 1918, a week before the Armistice, and his mother received the news as church bells rang for peace."
+        },
+        {
+          "name": "High Modernism",
+          "dates": "1922 to 1930",
+          "startYear": 1922,
+          "summary": "Woolf refined stream of consciousness to follow a single day through many minds. Lawrence challenged industrial England and sexual taboos, while Yeats, in old age, wrote his greatest poems of history and symbol. Ford Madox Ford and Wyndham Lewis pushed narrative technique in new directions. Modernism became the prestige style of the decade.",
+          "keyWriters": [
+            { "name": "Virginia Woolf", "work": "Mrs Dalloway", "year": 1925 },
+            { "name": "D. H. Lawrence", "work": "Lady Chatterley's Lover", "year": 1928 },
+            { "name": "W. B. Yeats", "work": "The Tower", "year": 1928 },
+            { "name": "Ford Madox Ford", "work": "Parade's End", "year": 1928 }
+          ],
+          "context": "The Hogarth Press, run by Leonard and Virginia Woolf, published modernist writing from a hand press. Psychoanalytic ideas about the unconscious influenced narrative form.",
+          "mnemonic": "Woolf flowed inward, Yeats towered, Lawrence burned.",
+          "didYouKnow": "Woolf's essay A Room of One's Own in 1929 argued that a woman writer needs money and a room of her own, and remains a feminist landmark."
+        },
+        {
+          "name": "Thirties and the Auden Generation",
+          "dates": "1930 to 1945",
+          "startYear": 1930,
+          "summary": "Depression, fascism and approaching war made writers political. Auden, Spender, Day Lewis and MacNeice mixed modernist technique with social commitment. Orwell reported on poverty and fought in Spain, Waugh satirised bright young things, and Greene created the literary thriller. Dylan Thomas brought a bardic, musical intensity to lyric poetry.",
+          "keyWriters": [
+            { "name": "W. H. Auden", "work": "Poems", "year": 1930 },
+            { "name": "George Orwell", "work": "Homage to Catalonia", "year": 1938 },
+            { "name": "Evelyn Waugh", "work": "Vile Bodies", "year": 1930 },
+            { "name": "Graham Greene", "work": "Brighton Rock", "year": 1938 }
+          ],
+          "context": "Penguin paperbacks, launched in 1935, put serious books within everyone's reach for sixpence. Radio, film and documentary writing created new audiences and styles.",
+          "mnemonic": "Auden warned, Orwell witnessed, Waugh mocked.",
+          "didYouKnow": "The poets of this generation were nicknamed MacSpaunday, a blend of MacNeice, Spender, Auden and Day Lewis coined by a rival."
+        }
+      ]
+    },
+    {
+      "name": "Postwar",
+      "dates": "1945 to 1979",
+      "startYear": 1945,
+      "endYear": 1979,
+      "summary": "Postwar Britain faced austerity, decolonisation, the welfare state and the bomb. Writers reacted against modernist difficulty with realism, irony and anger, while theatre and poetry were reinvented. By the 1960s and 1970s, new voices from Ireland, the Caribbean and South Asia were reshaping what English literature meant.",
+      "subPeriods": [
+        {
+          "name": "Postwar Settlement",
+          "dates": "1945 to 1956",
+          "startYear": 1945,
+          "summary": "Orwell's Animal Farm and Nineteen Eighty-Four warned against totalitarianism with fable and dystopia. Dylan Thomas's Under Milk Wood celebrated Welsh village voices for radio. Beckett's Waiting for Godot stripped drama to two tramps, a tree and unanswered questions. Austerity Britain read hungrily, and the paperback boom continued.",
+          "keyWriters": [
+            { "name": "George Orwell", "work": "Animal Farm", "year": 1945 },
+            { "name": "George Orwell", "work": "Nineteen Eighty-Four", "year": 1949 },
+            { "name": "Dylan Thomas", "work": "Under Milk Wood", "year": 1954 },
+            { "name": "Samuel Beckett", "work": "Waiting for Godot", "year": 1955 }
+          ],
+          "context": "The Arts Council and the BBC Third Programme supported serious writing. Decolonisation began to bring writers from former colonies to London publishing.",
+          "mnemonic": "Orwell warned, Thomas sang, Godot never came.",
+          "didYouKnow": "Waiting for Godot was first performed in French in Paris in 1953, and Beckett translated his own play into English."
+        },
+        {
+          "name": "Movement Poets and Angry Young Men",
+          "dates": "1956 to 1965",
+          "startYear": 1956,
+          "summary": "John Osborne's Look Back in Anger put a working class antihero on the London stage and changed British theatre. Kingsley Amis and John Wain wrote comic novels of provincial ambition, while Movement poets such as Larkin favoured clarity, irony and ordinary experience. Alan Sillitoe gave factory life a fierce, unsentimental voice. The old deference was cracking.",
+          "keyWriters": [
+            { "name": "John Osborne", "work": "Look Back in Anger", "year": 1956 },
+            { "name": "Kingsley Amis", "work": "Lucky Jim", "year": 1954 },
+            { "name": "Philip Larkin", "work": "The Whitsun Weddings", "year": 1964 },
+            { "name": "Alan Sillitoe", "work": "Saturday Night and Sunday Morning", "year": 1958 }
+          ],
+          "context": "Grammar school and university expansion created new writers and readers. Kitchen sink realism brought working class homes to stage and screen.",
+          "mnemonic": "Osborne shouted, Larkin shrugged, Amis laughed.",
+          "didYouKnow": "Larkin worked as a university librarian in Hull for thirty years and refused the post of Poet Laureate in 1984."
+        },
+        {
+          "name": "Sixties Experiment and New Voices",
+          "dates": "1960 to 1970",
+          "startYear": 1960,
+          "summary": "Pinter made menace out of pauses, and playwrights tested censorship until it was abolished in 1968. Jean Rhys rewrote Jane Eyre from the attic in Wide Sargasso Sea, and V. S. Naipaul chronicled Trinidad and displacement. John Fowles offered alternative endings in The French Lieutenant's Woman, a postmodern game in Victorian dress. Doris Lessing explored politics, sex and breakdown in The Golden Notebook.",
+          "keyWriters": [
+            { "name": "Harold Pinter", "work": "The Caretaker", "year": 1960 },
+            { "name": "Doris Lessing", "work": "The Golden Notebook", "year": 1962 },
+            { "name": "Jean Rhys", "work": "Wide Sargasso Sea", "year": 1966 },
+            { "name": "John Fowles", "work": "The French Lieutenant's Woman", "year": 1969 }
+          ],
+          "context": "The Lady Chatterley trial of 1960 ended in acquittal and loosened publishing censorship. Commonwealth literature emerged as a field as new nations produced major writers.",
+          "mnemonic": "Pauses threatened, Rhys answered back, endings multiplied.",
+          "didYouKnow": "At the Lady Chatterley trial, the prosecution asked if jurors would want their wives or servants to read the book, a question that helped the defence."
+        },
+        {
+          "name": "Seventies",
+          "dates": "1970 to 1979",
+          "startYear": 1970,
+          "summary": "Seamus Heaney dug into Irish ground, history and the Troubles with poems of earth and bog bodies. Tom Stoppard made philosophy into dazzling comedy, and Angela Carter retold fairy tales with feminist, gothic energy. Ian McEwan's early stories announced a cool, unsettling talent. Ted Hughes and Sylvia Plath's shadow still lay across British poetry.",
+          "keyWriters": [
+            { "name": "Seamus Heaney", "work": "North", "year": 1975 },
+            { "name": "Tom Stoppard", "work": "Travesties", "year": 1974 },
+            { "name": "Angela Carter", "work": "The Bloody Chamber", "year": 1979 },
+            { "name": "Ian McEwan", "work": "First Love, Last Rites", "year": 1975 }
+          ],
+          "context": "Feminist presses and magazines, including Virago founded in 1973, recovered neglected women writers. Poetry readings and festivals built live audiences beyond the page.",
+          "mnemonic": "Heaney dug, Stoppard juggled ideas, Carter bit back.",
+          "didYouKnow": "Heaney's pen name and farm upbringing shaped his famous comparison of the pen to a spade, digging with words instead of earth."
+        }
+      ]
+    },
+    {
+      "name": "Contemporary and Postmodern",
+      "dates": "1980 to present",
+      "startYear": 1980,
+      "endYear": null,
+      "summary": "From 1980, English literature became unmistakably global, written from every continent and tradition. Postmodern play, magic realism, historical fiction and autofiction sit beside crime, fantasy and spoken word. Digital publishing, prizes and book clubs now shape careers as powerfully as reviews once did.",
+      "subPeriods": [
+        {
+          "name": "Postmodernism and Magic Realism",
+          "dates": "1980 to 1990",
+          "startYear": 1980,
+          "summary": "Salman Rushdie's Midnight's Children fused India's history with magic, myth and a narrator born at the moment of independence. Julian Barnes and Peter Ackroyd played with history, biography and London's layered past. Martin Amis brought American energy and verbal display to the London novel. The fatwa against Rushdie in 1989 made free expression a global literary issue.",
+          "keyWriters": [
+            { "name": "Salman Rushdie", "work": "Midnight's Children", "year": 1981 },
+            { "name": "Julian Barnes", "work": "Flaubert's Parrot", "year": 1984 },
+            { "name": "Peter Ackroyd", "work": "Hawksmoor", "year": 1985 },
+            { "name": "Kazuo Ishiguro", "work": "The Remains of the Day", "year": 1989 }
+          ],
+          "context": "The Booker Prize and newspaper book pages made literary fiction a public event. Postcolonial writing moved from the margins to the centre of the canon.",
+          "mnemonic": "Midnight's children rewrote the map of the novel.",
+          "didYouKnow": "Midnight's Children won the Booker Prize and was later voted the best Booker winner of the prize's first forty years in a public poll."
+        },
+        {
+          "name": "New Voices of the Nineties",
+          "dates": "1990 to 2000",
+          "startYear": 1990,
+          "summary": "Irvine Welsh wrote Edinburgh drug culture in Scots dialect, and Arundhati Roy won the Booker with a lyrical family tragedy set in Kerala. Zadie Smith's White Teeth, published as the decade ended, captured multicultural London with comic sweep. Carol Ann Duffy and other poets brought demotic speech and women's experience to the centre. Granta's lists of young novelists became a ritual of literary London.",
+          "keyWriters": [
+            { "name": "Irvine Welsh", "work": "Trainspotting", "year": 1993 },
+            { "name": "Arundhati Roy", "work": "The God of Small Things", "year": 1997 },
+            { "name": "Carol Ann Duffy", "work": "Mean Time", "year": 1993 },
+            { "name": "Zadie Smith", "work": "White Teeth", "year": 2000 }
+          ],
+          "context": "Dialect, code switching and multilingual texture became marks of authenticity rather than barriers. Bookshops, festivals and reading groups multiplied.",
+          "mnemonic": "Dialects spoke up and London changed its accent.",
+          "didYouKnow": "Duffy became the first woman Poet Laureate in 2009, in a post that had existed for over three centuries."
+        },
+        {
+          "name": "Twenty-First Century Openings",
+          "dates": "2000 to 2010",
+          "startYear": 2000,
+          "summary": "Ian McEwan's Atonement examined storytelling, guilt and war, and became a successful film. Andrea Levy told the Windrush story in Small Island, and David Mitchell nested genres across centuries in Cloud Atlas. Hilary Mantel reinvented the historical novel with Wolf Hall, bringing Thomas Cromwell to breathing life. Fantasy and young adult fiction, led by Harry Potter, reshaped the book trade.",
+          "keyWriters": [
+            { "name": "Ian McEwan", "work": "Atonement", "year": 2001 },
+            { "name": "Andrea Levy", "work": "Small Island", "year": 2004 },
+            { "name": "David Mitchell", "work": "Cloud Atlas", "year": 2004 },
+            { "name": "Hilary Mantel", "work": "Wolf Hall", "year": 2009 }
+          ],
+          "context": "Ebooks and online retail began to change how books were bought and read. Creative writing courses produced many new novelists and poets.",
+          "mnemonic": "Mantel resurrected Cromwell, Mitchell nested worlds.",
+          "didYouKnow": "Mantel won the Booker Prize twice, for Wolf Hall and Bring Up the Bodies, a feat achieved by very few writers."
+        },
+        {
+          "name": "Present Day",
+          "dates": "2010 to present",
+          "startYear": 2010,
+          "summary": "Contemporary writing ranges from Ali Smith's seasonal quartet, written and published almost in real time, to Bernardine Evaristo's verse novel of Black British women. Douglas Stuart's Shuggie Bain won the Booker with a Glasgow childhood of love and addiction. Poetry thrives on stage and social media as well as the page. Questions of identity, climate, migration and technology dominate new work.",
+          "keyWriters": [
+            { "name": "Hilary Mantel", "work": "Bring Up the Bodies", "year": 2012 },
+            { "name": "Ali Smith", "work": "Autumn", "year": 2016 },
+            { "name": "Bernardine Evaristo", "work": "Girl, Woman, Other", "year": 2019 },
+            { "name": "Douglas Stuart", "work": "Shuggie Bain", "year": 2020 }
+          ],
+          "context": "Audiobooks, podcasts and social media carry literature to listeners everywhere. Self publishing and small presses sit beside major houses, widening who can be heard.",
+          "mnemonic": "Many voices, many forms, one living literature.",
+          "didYouKnow": "Girl, Woman, Other shared the Booker Prize in 2019, making Evaristo the first Black woman to win it."
+        }
+      ]
+    }
+  ]
+}

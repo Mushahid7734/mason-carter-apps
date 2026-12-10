@@ -1,0 +1,481 @@
+{
+  "_meta": {
+    "name": "Critical Literary Theory",
+    "author": "Mason Carter",
+    "site": "https://www.authormasoncarter.com",
+    "credit": "Critical Literary Theory by Mason Carter | Author (authormasoncarter.com)",
+    "license": "Free to reuse with attribution to Mason Carter | Author (authormasoncarter.com). Please credit the source when quoting or adapting these summaries."
+  },
+  "families": ["Formalist", "Structural", "Political", "Identity", "Reader", "Environment", "New directions"],
+  "theories": [
+    {
+      "name": "Formalism",
+      "family": "Formalist",
+      "dates": "1910s to present",
+      "overview": "Formalism studies how a work is made: its form, structure, patterning and devices, rather than treating it chiefly as a record of the author's life or a mirror of society. It asks what arrangement of language, image, rhythm and genre produces the effect a reader feels. In its broad sense it underlies much practical criticism, prosody and stylistics. Strong formalist reading shows that meaning is not poured into a neutral container, because the container itself does much of the thinking.",
+      "coreQuestions": ["How is this text organised, and what does that organisation make noticeable?", "Which devices recur, and how do they shape tone and meaning?", "What would change if the same material were cast in a different form or genre?", "Where does the work resist or break its own pattern?"],
+      "keyThinkers": [
+        {"name": "Clive Bell", "work": "Art", "year": 1914, "idea": "Significant form: the arrangement of line, colour and shape can move us before any subject matter is considered."},
+        {"name": "Roger Fry", "work": "Vision and Design", "year": 1920, "idea": "Artistic value lies in formal relations and design, not only in representation or moral content."},
+        {"name": "Monroe Beardsley", "work": "Aesthetics: Problems in the Philosophy of Criticism", "year": 1958, "idea": "A systematic account of aesthetic objects, unity, complexity and intensity as grounds for judging works."}
+      ],
+      "keyTerms": ["Form", "Structure", "Device", "Genre", "Stylistics", "Unity"],
+      "strengths": ["Keeps attention on evidence actually present on the page", "Gives students a precise vocabulary for technique", "Travels well across periods, languages and genres"],
+      "limitations": ["Can underplay history, power and the conditions of production", "May treat form as neutral when forms carry social meanings", "Risks reducing a work to a catalogue of devices"],
+      "howToApply": ["Describe the work's form and genre expectations before interpreting it", "Mark recurring devices, patterns and structural divisions", "Ask what each pattern emphasises, delays or conceals", "Test your reading against moments that break the pattern", "State how form and meaning produce one another in this case"],
+      "workedExample": {"work": "Ode to a Nightingale", "author": "John Keats", "reading": "A formalist reading follows the ten line stanzas, each mixing a Shakespearean quatrain with a Petrarchan sestet rhyme scheme. That hybrid stanza keeps returning the speaker to a fixed musical frame while the imagined flight keeps straining beyond it. The tension between stanzaic return and verbal escape enacts the poem's central wish and its failure."},
+      "examTip": "Name the device, quote the exact lines where it works, and say what changes because of it. Device spotting without consequence earns little."
+    },
+    {
+      "name": "New Criticism",
+      "family": "Formalist",
+      "dates": "1920s to 1960s, influential thereafter",
+      "overview": "New Criticism, developed chiefly in Britain and the United States, treats the poem or story as a self contained verbal object to be read closely. It warns against judging a work by the author's stated intention or by the feelings it stirs, calling those moves the intentional and affective fallacies. Its favoured evidence is ambiguity, paradox, irony, tension and the way parts qualify one another. The method made close reading the core skill of the literature classroom.",
+      "coreQuestions": ["What tensions, paradoxes or ambiguities hold this text together?", "How do image, diction, rhythm and structure qualify one another?", "What meaning emerges from the whole that no single part states?", "Can the reading be defended from the words on the page alone?"],
+      "keyThinkers": [
+        {"name": "I. A. Richards", "work": "Practical Criticism", "year": 1929, "idea": "Close attention to how readers actually respond to poems, and to the stock responses that block understanding."},
+        {"name": "William Empson", "work": "Seven Types of Ambiguity", "year": 1930, "idea": "Ambiguity is a resource of poetic language, allowing several meanings to operate at once."},
+        {"name": "Cleanth Brooks", "work": "The Well Wrought Urn", "year": 1947, "idea": "Poems work through paradox and irony, and their meaning cannot be paraphrased without loss, the heresy of paraphrase."}
+      ],
+      "keyTerms": ["Close reading", "Ambiguity", "Paradox", "Irony", "Intentional fallacy", "Affective fallacy"],
+      "strengths": ["Builds transferable close reading skills", "Demands textual evidence for every claim", "Shows how apparent contradictions can be structural, not flaws"],
+      "limitations": ["Brackets out history, biography and social context", "Can imply one correct, unified reading of a work", "Historically centred on the short lyric poem in English"],
+      "howToApply": ["Read the passage slowly and note every pressure point or contradiction", "Track key words, images and tonal shifts across the whole", "Show how parts qualify, ironise or complete one another", "Build a reading of the unified tension rather than a paraphrase", "Check that each claim points to specific words or structures"],
+      "workedExample": {"work": "The Canonization", "author": "John Donne", "reading": "A New Critical reading dwells on the paradox that two lovers become saints precisely by withdrawing from the world. The conceits of phoenix, taper and urn turn erotic union into sacred relic, so profane and holy meanings qualify each other throughout. The poem's unity lies in that sustained tension, not in any single statement about love."},
+      "examTip": "Use the fallacies carefully: you may discuss intention or response, but show that your interpretation stands on the text itself."
+    },
+    {
+      "name": "Russian Formalism",
+      "family": "Formalist",
+      "dates": "1910s to 1930s, revived in later theory",
+      "overview": "Russian Formalism emerged in Moscow and Petrograd as an attempt to make literary study scientific by isolating literariness, what makes a verbal work literature. Its central device is defamiliarisation: art makes the familiar strange so that perception is renewed and prolonged. Formalists distinguished story from plot, studied devices and their functions, and traced how devices wear out and are renewed. Their work fed directly into structuralism and narratology.",
+      "coreQuestions": ["What makes this language literary rather than practical or everyday?", "Which devices defamiliarise the familiar, and to what end?", "How do devices function within the whole system of the work?", "How has this device been automatised or renewed over literary history?"],
+      "keyThinkers": [
+        {"name": "Viktor Shklovsky", "work": "Art as Technique", "year": 1917, "idea": "Defamiliarisation, or ostranenie: art estranges the familiar so we perceive it afresh instead of merely recognising it."},
+        {"name": "Boris Eikhenbaum", "work": "The Theory of the Formal Method", "year": 1927, "idea": "A retrospective account of formalism as a method for studying devices and their functions."},
+        {"name": "Vladimir Propp", "work": "Morphology of the Folktale", "year": 1928, "idea": "Russian wonder tales share a limited set of narrative functions in a fixed sequence, whatever their surface details."}
+      ],
+      "keyTerms": ["Defamiliarisation", "Literariness", "Device", "Fabula", "Syuzhet", "Automatisation"],
+      "strengths": ["Supplies precise concepts still used across theory", "Explains why technique matters to perception", "Connects single works to literary evolution"],
+      "limitations": ["Early versions sideline history, ideology and the reader", "The search for a single essence of literature is contestable", "Device analysis can become mechanical if function is ignored"],
+      "howToApply": ["Identify what is made strange in language, viewpoint or structure", "Name the device and the familiar perception it interrupts", "Ask what renewed perception the estrangement produces", "Relate the device to the system of the whole work", "Consider whether the device is fresh, parodied or automatised here"],
+      "workedExample": {"work": "Kholstomer", "author": "Leo Tolstoy", "reading": "Shklovsky's own example is Tolstoy's horse narrator, who cannot understand human property. Seeing ownership through an animal's bewildered eyes defamiliarises a social convention readers normally accept without thought. The device slows perception and makes an institution look absurd and cruel."},
+      "examTip": "Always pair defamiliarisation with its effect on perception. Naming the device alone is only half the point."
+    },
+    {
+      "name": "Structuralism",
+      "family": "Structural",
+      "dates": "1910s to 1960s, influential thereafter",
+      "overview": "Structuralism studies literature as a system of relations, modelled on linguistics. Following Saussure, it treats meaning as arising from differences within a system rather than from isolated essences. Structuralist critics look for underlying codes, binary oppositions, myths and narrative grammars beneath surface variety. The approach shifts attention from the individual author to the structures that make any utterance intelligible.",
+      "coreQuestions": ["What system of differences organises this text?", "Which binary oppositions structure its world, and which term is privileged?", "What underlying code or grammar generates these surface events?", "How does this work resemble others in its genre or culture?"],
+      "keyThinkers": [
+        {"name": "Ferdinand de Saussure", "work": "Course in General Linguistics", "year": 1916, "idea": "Language is a system of signs; each sign joins a signifier and a signified, and value comes from difference."},
+        {"name": "Claude Lévi-Strauss", "work": "Structural Anthropology", "year": 1958, "idea": "Myths and kinship systems can be read as structures of opposed terms and their mediations."},
+        {"name": "Roland Barthes", "work": "Mythologies", "year": 1957, "idea": "Everyday cultural objects carry second order meanings, myths, that naturalise ideology."}
+      ],
+      "keyTerms": ["Signifier", "Signified", "Binary opposition", "Code", "Langue", "Parole"],
+      "strengths": ["Reveals patterns invisible to plot summary", "Connects literature to wider cultural systems", "Offers models that can be compared across many texts"],
+      "limitations": ["Can flatten historical change into timeless structures", "Models sometimes fit the text too neatly", "The subject, author and reader can disappear from view"],
+      "howToApply": ["List the key opposed pairs in the text and their associations", "Map how characters, places and values align with each pole", "Look for mediating figures that cross or soften the opposition", "Ask what cultural code makes this arrangement seem natural", "Test the model against details that refuse to fit"],
+      "workedExample": {"work": "Oedipus Rex", "author": "Sophocles", "reading": "A structuralist reading maps oppositions of sight and blindness, knowledge and ignorance, city and wilderness. Oedipus begins as the seeing solver of riddles and ends blind, having truly seen. The reversal shows the structure at work: each term gains meaning only through its opposite."},
+      "examTip": "Draw the opposition table, then discuss the mediator or reversal. Examiners reward the complication, not just the pairs."
+    },
+    {
+      "name": "Poststructuralism and Deconstruction",
+      "family": "Structural",
+      "dates": "1960s to present",
+      "overview": "Poststructuralism questions the stable structures and fixed meanings that structuralism sought. Deconstruction, associated with Derrida, shows how texts depend on binary oppositions that their own language undermines, so meaning is deferred along chains of difference, a play Derrida calls differance. Related work by Foucault examines how discourse and power produce subjects and truths. The approach is sceptical of final interpretations and of centres that claim to stand outside the system.",
+      "coreQuestions": ["Which binary opposition governs this text, and how does the text unsettle it?", "Where does meaning slip, contradict itself or defer to another term?", "What centre or origin does the text invoke, and is it stable?", "How do discourse and power shape what can be said here?"],
+      "keyThinkers": [
+        {"name": "Jacques Derrida", "work": "Of Grammatology", "year": 1967, "idea": "Writing is not secondary to speech; meaning arises through differance, difference and deferral, with no final signified."},
+        {"name": "Roland Barthes", "work": "The Death of the Author", "year": 1967, "idea": "Meaning is produced in reading, not delivered by an authorial origin standing behind the text."},
+        {"name": "Michel Foucault", "work": "The Archaeology of Knowledge", "year": 1969, "idea": "Discourses are rule governed formations that determine what counts as a statement, an object or a truth."}
+      ],
+      "keyTerms": ["Deconstruction", "Differance", "Logocentrism", "Aporia", "Discourse", "Intertextuality"],
+      "strengths": ["Exposes hidden assumptions inside apparently natural oppositions", "Explains textual instability without calling it failure", "Connects reading to questions of power and institutions"],
+      "limitations": ["Can be caricatured, and sometimes practised, as anything goes", "Dense terminology may obscure rather than clarify", "May neglect material history and authorial craft"],
+      "howToApply": ["Identify the governing opposition and its privileged term", "Find passages where the lesser term turns out to be necessary", "Trace key words whose meanings shift across the text", "Show the point of undecidability, the aporia, in detail", "State what the unsettling reveals about the text's assumptions"],
+      "workedExample": {"work": "Heart of Darkness", "author": "Joseph Conrad", "reading": "A deconstructive reading follows the opposition of civilised Europe and savage Africa, light and darkness. Marlow's narration keeps reversing the poles: the imperial station is a scene of waste and cruelty, and darkness gathers over the Thames itself. The text both relies on the colonial binary and shows it collapsing."},
+      "examTip": "Deconstruction is not destruction and not mere contradiction hunting. Show the text undoing its own hierarchy with its own words."
+    },
+    {
+      "name": "Psychoanalytic Criticism",
+      "family": "Identity",
+      "dates": "1900s to present",
+      "overview": "Psychoanalytic criticism reads texts in relation to the unconscious: desire, repression, dreams, symptoms and the return of what has been pushed away. Freudian approaches trace Oedipal patterns and dream work such as condensation and displacement. Lacanian approaches focus on language, lack and the mirror stage, treating desire as structured like a language. Later work links psychic life to trauma, mourning and colonial or gendered power.",
+      "coreQuestions": ["What desire or fear is repressed here, and how does it return?", "How do dreams, slips, doubles or repetitions betray an unconscious logic?", "Whose fantasy organises the scene, and who is its object?", "What lack or loss drives the characters and the narration?"],
+      "keyThinkers": [
+        {"name": "Sigmund Freud", "work": "The Interpretation of Dreams", "year": 1899, "idea": "Dreams disguise wishes through condensation, displacement and symbolisation; interpretation reverses that work."},
+        {"name": "Ernest Jones", "work": "Hamlet and Oedipus", "year": 1949, "idea": "Hamlet's delay can be read through repressed Oedipal desire and identification with Claudius."},
+        {"name": "Jacques Lacan", "work": "Écrits", "year": 1966, "idea": "The unconscious is structured like a language; the subject is formed in the Imaginary, Symbolic and Real registers."}
+      ],
+      "keyTerms": ["Unconscious", "Repression", "Oedipus complex", "Mirror stage", "The uncanny", "Transference"],
+      "strengths": ["Explains repetition, obsession and irrational motivation", "Gives dreams and symbols a disciplined reading method", "Links private fantasy to family and social structures"],
+      "limitations": ["Can reduce every text to the same few patterns", "Classical claims about gender and sexuality are contested", "Risk of diagnosing authors or characters as if they were patients"],
+      "howToApply": ["Note repetitions, dreams, doubles and charged symbols", "Ask what wish or fear each might disguise or displace", "Map family positions and identifications among characters", "Consider how narration itself enacts desire or avoidance", "Keep the reading answerable to textual detail, not speculation"],
+      "workedExample": {"work": "The Turn of the Screw", "author": "Henry James", "reading": "A psychoanalytic reading asks whether the ghosts are real or projections of the governess's repressed desires and anxieties. Her intense vigilance, her fantasies about the master and her rivalry with the dead Miss Jessel form a pattern of displacement. The novella's power lies in keeping the supernatural and psychological explanations undecidable."},
+      "examTip": "Distinguish Freud from Lacan in one sentence each. Examiners notice when candidates blur them into generic psychology."
+    },
+    {
+      "name": "Marxist Criticism",
+      "family": "Political",
+      "dates": "1840s to present",
+      "overview": "Marxist criticism reads literature within material history: class, labour, property, ideology and the economic base that shapes cultural life. It asks whose interests a text serves, how it represents work and wealth, and whether its form reproduces or resists dominant ideology. Thinkers such as Gramsci, Lukacs, Althusser and Raymond Williams refined the model beyond crude reflection. The approach treats even apparently private stories as socially situated.",
+      "coreQuestions": ["How are class, labour and property represented or concealed?", "What ideology does the text naturalise, and where does it strain?", "Who owns, who works, who consumes and who is invisible?", "Does the form endorse or challenge the social order it depicts?"],
+      "keyThinkers": [
+        {"name": "Georg Lukacs", "work": "History and Class Consciousness", "year": 1923, "idea": "Reification turns social relations into things; class consciousness can grasp society as a totality."},
+        {"name": "Antonio Gramsci", "work": "Prison Notebooks", "year": 1929, "idea": "Hegemony: ruling groups lead through consent and culture as well as coercion, so culture is a site of struggle."},
+        {"name": "Raymond Williams", "work": "Marxism and Literature", "year": 1977, "idea": "Culture is material practice; dominant, residual and emergent forms coexist in any period."}
+      ],
+      "keyTerms": ["Ideology", "Hegemony", "Base and superstructure", "Alienation", "Reification", "Class consciousness"],
+      "strengths": ["Connects texts to labour, wealth and power", "Explains why certain values appear natural", "Reads form and genre as historically produced"],
+      "limitations": ["Crude versions reduce art to economic reflection", "Can underplay gender, race and other axes of power if used alone", "Judging works mainly by political tendency can narrow reading"],
+      "howToApply": ["Identify the material world of the text: work, money, property, hunger", "Ask whose viewpoint organises sympathy and judgement", "Trace how ideology is naturalised in plot, character or closure", "Look for residual or emergent values that contest the dominant order", "Relate the work's production and audience to its meanings"],
+      "workedExample": {"work": "Hard Times", "author": "Charles Dickens", "reading": "A Marxist reading follows Coketown's factories, the hands who tend them and the Gradgrind philosophy of fact that serves industrial discipline. Stephen Blackpool's fate exposes a system that treats workers as interchangeable units. The circus, by contrast, preserves an emergent ethic of fancy and mutual aid that the dominant order cannot absorb."},
+      "examTip": "Avoid saying a text simply reflects society. Show mediation: genre, audience, publishing and form between economy and page."
+    },
+    {
+      "name": "Feminist Criticism",
+      "family": "Identity",
+      "dates": "1790s to present, modern movement from 1960s",
+      "overview": "Feminist criticism examines how literature represents women, gender and patriarchy, and how reading itself has been gendered. Early work recovered women writers and exposed stereotypes; later work analysed the male gaze, the construction of femininity and the intersections of gender with race, class and sexuality. It asks who speaks, who is looked at, who is silenced and what plots are available to women characters. Its influence has reshaped the canon and the classroom.",
+      "coreQuestions": ["How are women represented, and through whose eyes?", "What roles, plots and endings are permitted to female characters?", "How does the text construct masculinity as well as femininity?", "Where do women resist, write back or exceed their assigned place?"],
+      "keyThinkers": [
+        {"name": "Virginia Woolf", "work": "A Room of One's Own", "year": 1929, "idea": "Women's writing needs material conditions, money and a room, and a tradition of its own."},
+        {"name": "Simone de Beauvoir", "work": "The Second Sex", "year": 1949, "idea": "Woman is constructed as the Other to man's subject; one is not born, but rather becomes, a woman."},
+        {"name": "Elaine Showalter", "work": "A Literature of Their Own", "year": 1977, "idea": "A history of British women novelists and a programme for gynocriticism, the study of women as writers."}
+      ],
+      "keyTerms": ["Patriarchy", "The Other", "Male gaze", "Gynocriticism", "Intersectionality", "Gender performativity"],
+      "strengths": ["Recovered a large body of neglected writing", "Reveals how supposedly universal readers were gendered", "Connects representation to material conditions of authorship"],
+      "limitations": ["Early work sometimes universalised white, middle class experience", "Can become a checklist of stereotypes if applied mechanically", "Disagreements over essentialism and difference remain productive but unsettled"],
+      "howToApply": ["Track who narrates, who focalises and who is described from outside", "List the plots and endings offered to women and to men", "Examine images of the body, domestic space, work and money", "Ask how gender intersects with class, race and age in the text", "Look for resistance, irony or a counter tradition within the work"],
+      "workedExample": {"work": "Jane Eyre", "author": "Charlotte Brontë", "reading": "A feminist reading follows Jane's demand for intellectual and economic independence against the plots offered to her: governess, mistress or missionary wife. Her plain narration claims subjecthood in a culture that made women objects of the gaze. Bertha Mason, confined in the attic, marks the colonial and gendered violence that Jane's happy ending partly depends on and partly exposes."},
+      "examTip": "Use intersectionality concretely: name the specific crossing of gender with class or race in your passage, not the slogan alone."
+    },
+    {
+      "name": "Postcolonial Criticism",
+      "family": "Political",
+      "dates": "1950s to present",
+      "overview": "Postcolonial criticism studies literature in the shadow of empire: conquest, slavery, migration, decolonisation and their afterlives. It examines how colonial discourse constructs the colonised as Other, and how writers answer back through mimicry, hybridity, appropriation of language and counter histories. It reads canonical texts for their imperial assumptions as well as centring writing from formerly colonised societies. Questions of who speaks, and in whose language, are central.",
+      "coreQuestions": ["How does the text represent coloniser and colonised, centre and margin?", "Whose language, history and geography are treated as normal?", "Where do mimicry, hybridity or resistance unsettle colonial authority?", "What material realities of empire does the text show or hide?"],
+      "keyThinkers": [
+        {"name": "Frantz Fanon", "work": "The Wretched of the Earth", "year": 1961, "idea": "Colonialism is a violent, Manichaean system; decolonisation transforms both colonised and coloniser."},
+        {"name": "Edward Said", "work": "Orientalism", "year": 1978, "idea": "Western scholarship and literature constructed the Orient as an inferior Other, a discourse serving imperial power."},
+        {"name": "Homi Bhabha", "work": "The Location of Culture", "year": 1994, "idea": "Colonial authority is unsettled by mimicry and hybridity in the third space of cultural translation."}
+      ],
+      "keyTerms": ["Orientalism", "Othering", "Hybridity", "Mimicry", "Subaltern", "Decolonisation"],
+      "strengths": ["Makes empire visible inside canonical texts", "Centres writers and languages once treated as marginal", "Links literary form to global history and migration"],
+      "limitations": ["The term postcolonial can flatten very different histories", "Heavy reliance on a few theorists can become formulaic", "Risk of treating all resistance as automatically liberating"],
+      "howToApply": ["Map the geography of centre and margin in the text", "Note how the colonised are described, named or silenced", "Examine language choice, translation and untranslated words", "Look for mimicry or hybrid forms that unsettle authority", "Connect representation to the material history of empire"],
+      "workedExample": {"work": "Things Fall Apart", "author": "Chinua Achebe", "reading": "A postcolonial reading sees Achebe answering colonial accounts of Africa by rendering Igbo society from within, with its proverbs, law and religion. English is bent to carry Igbo speech patterns, a deliberate act of linguistic appropriation. The District Commissioner's closing plan for a paragraph on pacification exposes how colonial writing shrinks a world."},
+      "examTip": "Name the specific colony, period and power relation. Postcolonial as a vague synonym for diverse will not convince."
+    },
+    {
+      "name": "New Historicism and Cultural Materialism",
+      "family": "Political",
+      "dates": "1980s to present",
+      "overview": "New Historicism reads literary texts alongside the non literary documents of their moment, treating both as part of one cultural circulation of power. It favours anecdotes, marginal documents and the claim that history is itself textual, known through representations. Cultural Materialism, its British counterpart, adds a more openly political commitment to exposing how culture sustains or contests authority. Both reject the idea of a timeless text floating above its period.",
+      "coreQuestions": ["What contemporary documents, rituals or discourses echo this text?", "How does power circulate through the text and its culture?", "What does the text subvert, and what does that subversion contain?", "How is our own reading position historically situated?"],
+      "keyThinkers": [
+        {"name": "Stephen Greenblatt", "work": "Renaissance Self-Fashioning", "year": 1980, "idea": "Renaissance identity was fashioned through cultural codes and power; literature is part of that circulation."},
+        {"name": "Jonathan Dollimore and Alan Sinfield", "work": "Political Shakespeare", "year": 1985, "idea": "Cultural materialist essays reading Shakespeare through ideology, dissidence and contemporary politics."},
+        {"name": "Raymond Williams", "work": "Culture and Society", "year": 1958, "idea": "Culture as a whole way of life; a foundation for cultural materialism and cultural studies."}
+      ],
+      "keyTerms": ["Historicism", "Discourse", "Subversion and containment", "Ideology", "Cultural materialism", "Self-fashioning"],
+      "strengths": ["Restores texts to rich, specific historical contexts", "Reads marginal documents with the same care as literature", "Shows power operating through culture, not only armies and laws"],
+      "limitations": ["Anecdotal method can make large claims from small evidence", "The subversion and containment model can seem unfalsifiable", "May underplay aesthetic form and long term reception"],
+      "howToApply": ["Choose a contemporary non literary document that shares the text's language", "Trace a key word, ritual or anxiety across both", "Ask how the text stages authority and its possible subversion", "Consider whether dissent is contained or genuinely disruptive", "Acknowledge how your own moment shapes the questions you ask"],
+      "workedExample": {"work": "The Tempest", "author": "William Shakespeare", "reading": "A new historicist reading sets Prospero's island rule beside early modern accounts of colonisation, mastery and service. Caliban's claim to the island and his curse in the language he was taught stage both subversion and its containment. The play becomes a negotiation of power, not only a romance of forgiveness."},
+      "examTip": "Bring one precise historical document or practice into the essay and make it do interpretive work, not decorative background."
+    },
+    {
+      "name": "Reader Response",
+      "family": "Reader",
+      "dates": "1930s to present",
+      "overview": "Reader response criticism locates meaning in the transaction between text and reader. It studies how readers fill gaps, form expectations, revise them and bring interpretive communities and horizons of expectation to the page. Variants range from Iser's implied reader, built into the text, to Fish's claim that interpretive communities produce the meanings they find. The approach legitimised studying actual audiences, reception history and classroom reading.",
+      "coreQuestions": ["What does the text leave unsaid for the reader to supply?", "How are expectations created, frustrated and revised as we read?", "Which interpretive community does this reading belong to?", "How have different periods and audiences received this work?"],
+      "keyThinkers": [
+        {"name": "Louise Rosenblatt", "work": "Literature as Exploration", "year": 1938, "idea": "Meaning arises in the transaction between reader and text; reading is an event, not an extraction."},
+        {"name": "Wolfgang Iser", "work": "The Act of Reading", "year": 1978, "idea": "Texts contain blanks and negations that the implied reader fills, producing the work in the act of reading."},
+        {"name": "Stanley Fish", "work": "Is There a Text in This Class?", "year": 1980, "idea": "Interpretive communities share strategies that determine what counts as the text and its meaning."}
+      ],
+      "keyTerms": ["Implied reader", "Horizon of expectation", "Interpretive community", "Reception", "Indeterminacy", "Transactional reading"],
+      "strengths": ["Explains why the same text yields different defensible readings", "Makes reception history and real audiences legitimate evidence", "Attends to the temporal experience of reading"],
+      "limitations": ["Can slide into relativism if any response counts equally", "The implied reader may smuggle in one ideal reader", "Historical readers are often hard to document"],
+      "howToApply": ["Mark gaps, withholdings and points of indeterminacy", "Track how your expectations form and are revised chapter by chapter", "Identify the knowledge and values the text assumes in its reader", "Compare a historical reception with a present day one", "Argue for your reading as one a defined community could share"],
+      "workedExample": {"work": "The Great Gatsby", "author": "F. Scott Fitzgerald", "reading": "A reader response account follows how Nick's narration invites trust while quietly withholding his own motives and judgements. Readers fill the blanks around Gatsby's past and Daisy's feelings, then revise those fillings at the revelation of the hit and run. Different interpretive communities, for example Jazz Age reviewers and modern students, complete the novel differently."},
+      "examTip": "Anchor response in textual cues. I felt sad is not analysis; show which gap or reversal produced the effect."
+    },
+    {
+      "name": "Ecocriticism",
+      "family": "Environment",
+      "dates": "1990s to present",
+      "overview": "Ecocriticism studies the relation between literature and the physical environment. Early work recovered nature writing and asked how landscapes are represented; later waves examine climate change, environmental justice, animals, energy and the very idea of nature as separate from culture. It questions anthropocentrism, the assumption that humans are the centre and measure of all value. In the age of climate crisis it has become one of the most urgent approaches.",
+      "coreQuestions": ["How is the nonhuman world represented, and does it have agency?", "Where does the text draw the line between nature and culture?", "Who bears environmental harm, and who enjoys environmental goods?", "What forms might register slow, large scale ecological change?"],
+      "keyThinkers": [
+        {"name": "Lawrence Buell", "work": "The Environmental Imagination", "year": 1995, "idea": "Criteria for environmentally oriented writing and a study of Thoreau and American nature literature."},
+        {"name": "Cheryll Glotfelty and Harold Fromm", "work": "The Ecocriticism Reader", "year": 1996, "idea": "The landmark anthology that defined ecocriticism as the study of literature and the physical environment."},
+        {"name": "Rob Nixon", "work": "Slow Violence and the Environmentalism of the Poor", "year": 2011, "idea": "Slow violence names gradual environmental harm that is hard to represent and falls hardest on the poor."}
+      ],
+      "keyTerms": ["Anthropocentrism", "Pastoral", "Ecopoetics", "Slow violence", "Environmental justice", "Anthropocene"],
+      "strengths": ["Connects literature to the climate crisis and lived environments", "Challenges human centred habits of reading", "Links representation to justice for marginalised communities"],
+      "limitations": ["Early work could romanticise wilderness and the pastoral", "Risk of judging texts only by their environmental message", "Scientific claims need care and accurate sourcing"],
+      "howToApply": ["Describe how landscape, weather, animals and plants are presented", "Ask whether nonhuman beings act or merely decorate human stories", "Trace who profits from and who pays for environmental change", "Examine form: scale, time span and point of view", "Relate the text to its period's ecological knowledge and crises"],
+      "workedExample": {"work": "The Grapes of Wrath", "author": "John Steinbeck", "reading": "An ecocritical reading begins with the dust, the failed rain and the tractor that displaces tenant farmers as one connected system. Land is treated as commodity by banks and owners, while the Joads' ethic of care extends to strangers and to the earth itself. Ecological and economic violence are shown as a single slow catastrophe."},
+      "examTip": "Move beyond nature imagery spotting. Ask about agency, justice and scale, and the essay immediately deepens."
+    }
+,
+    {
+      "name": "Queer Theory",
+      "family": "Identity",
+      "dates": "1980s to present",
+      "overview": "Queer theory examines how sexuality and gender are constructed, regulated and resisted, with particular attention to heteronormativity, the assumption that heterosexuality is natural and universal. It reads texts for desire that exceeds the plots offered to it, for closets and disclosures, and for performances of gender that reveal its constructedness. Queer here is both an identity term reclaimed and a method: a way of questioning norms wherever they appear. It overlaps with feminist and poststructuralist thought.",
+      "coreQuestions": ["What sexual and gender norms does this text assume or enforce?", "Where does desire exceed, evade or trouble those norms?", "How do closet, secrecy and disclosure structure the narrative?", "How is gender performed, and what happens when the performance fails?"],
+      "keyThinkers": [
+        {"name": "Eve Kosofsky Sedgwick", "work": "Epistemology of the Closet", "year": 1990, "idea": "The closet is a structuring feature of modern culture, organising knowledge and ignorance about sexuality."},
+        {"name": "Judith Butler", "work": "Gender Trouble", "year": 1990, "idea": "Gender is performative: produced by repeated acts within a regulatory frame, not expressive of an inner essence."},
+        {"name": "José Esteban Muñoz", "work": "Cruising Utopia", "year": 2009, "idea": "Queerness as horizon and potentiality, glimpsed in performance and art that imagine other futures."}
+      ],
+      "keyTerms": ["Heteronormativity", "The closet", "Performativity", "Homosocial desire", "Queer reading", "Camp"],
+      "strengths": ["Makes invisible norms visible and analysable", "Recovers desire and kinship outside the marriage plot", "Connects literary form to the regulation of bodies"],
+      "limitations": ["Can anachronistically label historical figures if used carelessly", "Terminology shifts quickly and needs historical care", "Risk of treating every transgression as liberating"],
+      "howToApply": ["Identify the norms of gender, desire and family the text presumes", "Track secrets, disclosures and who is allowed to know what", "Examine scenes of performance, disguise and failed performance", "Ask what futures the ending permits or forecloses", "Distinguish historical terms from present day identities"],
+      "workedExample": {"work": "The Picture of Dorian Gray", "author": "Oscar Wilde", "reading": "A queer reading follows the charged admiration between Basil, Lord Henry and Dorian, and the portrait that hides the truth of Dorian's life like a closet made visible. Desire is everywhere in the language and nowhere named directly, which is precisely the structure Sedgwick describes. The novel's aestheticism becomes a coded language for forbidden feeling."},
+      "examTip": "Do not simply out a character. Analyse the norm, the closet structure and the textual coding that produce the effect."
+    },
+    {
+      "name": "Disability Studies",
+      "family": "Identity",
+      "dates": "1990s to present",
+      "overview": "Disability studies distinguishes impairment from disability, the latter produced by social barriers, attitudes and norms of the normal body. Literary disability studies asks how disabled characters are used as metaphors, villains, inspirations or plot devices, a pattern Mitchell and Snyder call narrative prosthesis. It also recovers writing by disabled authors and studies forms, access and reading practices. The approach challenges the idea that the nondisabled body is the unmarked human standard.",
+      "coreQuestions": ["How is disability represented, and what work does it do in the plot?", "Is disability used as metaphor for moral or social states?", "What counts as a normal body or mind in this text, and who decides?", "How might disabled readers or writers read this work differently?"],
+      "keyThinkers": [
+        {"name": "Lennard Davis", "work": "Enforcing Normalcy", "year": 1995, "idea": "Normalcy is a historically produced ideology; the novel itself helped enforce norms of body and character."},
+        {"name": "Rosemarie Garland-Thomson", "work": "Extraordinary Bodies", "year": 1997, "idea": "How American culture represents physical disability, and the figure of the normate against which difference is measured."},
+        {"name": "David Mitchell and Sharon Snyder", "work": "Narrative Prosthesis", "year": 2000, "idea": "Narratives lean on disability as a device to launch plots and signify deviance, then discard it."}
+      ],
+      "keyTerms": ["Normalcy", "Narrative prosthesis", "Ableism", "Social model of disability", "Normate", "Crip theory"],
+      "strengths": ["Exposes a pervasive and rarely questioned representational habit", "Centres disabled writers, readers and access", "Links body norms to genre, plot and character systems"],
+      "limitations": ["Metaphor hunting can miss the material lives represented", "Categories of disability are diverse and historically shifting", "Needs care not to speak over disabled communities"],
+      "howToApply": ["List how disabled characters enter, function and exit the plot", "Ask whether disability signifies something else, such as evil or innocence", "Examine the unmarked normal bodies against which difference is set", "Consider barriers in the fictional world, not only impairments", "Seek writing and criticism by disabled authors on the text"],
+      "workedExample": {"work": "Richard III", "author": "William Shakespeare", "reading": "A disability studies reading notes how Richard's body is made to signify his villainy before he acts, a classic case of narrative prosthesis. The play invites the audience to read moral crookedness from physical difference. Asking how the drama would work without that equation exposes the norm of the able body that structures its judgement."},
+      "examTip": "Distinguish impairment from disability in your opening paragraph, and keep that distinction working throughout."
+    },
+    {
+      "name": "Critical Race Theory",
+      "family": "Identity",
+      "dates": "1970s to present",
+      "overview": "Critical Race Theory began in legal studies and now informs literary reading. Its tenets include that racism is ordinary rather than exceptional, that race is socially constructed, that storytelling and counter storytelling carry knowledge, and that reforms often serve interest convergence, the interests of dominant groups. Literary applications examine how race is made in narrative, how whiteness functions as an unmarked norm, and how texts imagine justice. Intersectionality, coined by Kimberle Crenshaw, is one of its key exports.",
+      "coreQuestions": ["How is race constructed and made to seem natural in this text?", "Where does whiteness operate as an invisible norm?", "Whose story counts as evidence, and whose is doubted?", "How do race, gender, class and law intersect for these characters?"],
+      "keyThinkers": [
+        {"name": "Derrick Bell", "work": "Race, Racism, and American Law", "year": 1973, "idea": "A founding text arguing that racism is a permanent feature of American society and law."},
+        {"name": "Kimberle Crenshaw", "work": "Demarginalizing the Intersection of Race and Sex", "year": 1989, "idea": "Intersectionality: race and gender discrimination interact and cannot be understood on a single axis."},
+        {"name": "Toni Morrison", "work": "Playing in the Dark", "year": 1992, "idea": "American literature's imagination of whiteness and freedom depends on an Africanist presence it constructs."}
+      ],
+      "keyTerms": ["Intersectionality", "Whiteness", "Counter storytelling", "Interest convergence", "Racialisation", "Africanism"],
+      "strengths": ["Names structural racism rather than only individual prejudice", "Values narrative and testimony as forms of knowledge", "Intersectionality has transformed many fields beyond law"],
+      "limitations": ["Developed in a United States legal context and needs adaptation elsewhere", "Public controversy often caricatures its actual claims", "Can be applied as slogan rather than method if tenets are not used"],
+      "howToApply": ["Identify how racial categories are produced in language and plot", "Mark where whiteness is unmarked and otherness is described", "Ask whose narration is believed and whose testimony is discounted", "Trace intersections of race with gender, class and legal status", "Consider what reform or resolution the ending imagines, and for whom"],
+      "workedExample": {"work": "Adventures of Huckleberry Finn", "author": "Mark Twain", "reading": "A critical race reading examines Jim's humanity and Huck's moral growth against a legal order that defines Jim as property. The novel exposes slavery's absurdity while still using comic dialect conventions of its period. Morrison's lens asks how white freedom in the book is imagined through Jim's presence and peril."},
+      "examTip": "Cite a specific tenet, such as interest convergence or counter storytelling, and show it operating in a scene."
+    },
+    {
+      "name": "Narratology",
+      "family": "Structural",
+      "dates": "1920s to present",
+      "overview": "Narratology is the systematic study of narrative: story and discourse, narrators, focalisation, time, order, duration and frequency. Classical narratology, from Propp to Genette, built models of how narratives are structured. Postclassical narratology extends those models to cognition, ideology, media and unnatural narratives that break ordinary storytelling rules. It gives students the most precise toolkit available for talking about how stories are told.",
+      "coreQuestions": ["Who narrates, who focalises, and how reliable is each?", "How are order, duration and frequency of events manipulated?", "What is the relation between story, the events, and discourse, their telling?", "Which narrative levels and embedded stories structure the work?"],
+      "keyThinkers": [
+        {"name": "Vladimir Propp", "work": "Morphology of the Folktale", "year": 1928, "idea": "Tales are built from a sequence of functions performed by character roles, whatever their surface content."},
+        {"name": "Gerard Genette", "work": "Narrative Discourse", "year": 1972, "idea": "A systematic account of order, duration, frequency, mood and voice in narrative, developed through Proust."},
+        {"name": "Mieke Bal", "work": "Narratology: Introduction to the Theory of Narrative", "year": 1985, "idea": "A widely used model distinguishing fabula, story and text, with focalisation at its centre."}
+      ],
+      "keyTerms": ["Focalisation", "Analepsis", "Prolepsis", "Diegesis", "Unreliable narrator", "Free indirect discourse"],
+      "strengths": ["The most precise vocabulary for narrative technique", "Makes comparisons across media and periods possible", "Separates what happens from how it is told"],
+      "limitations": ["Classical models can seem ahistorical and universalising", "Terminology can overwhelm interpretation if not applied", "Less concerned, in early forms, with politics and affect"],
+      "howToApply": ["Identify narrator, focaliser and narrative levels", "Map the order of telling against the order of events", "Note where time speeds up, slows down or repeats", "Ask what each choice makes the reader know, feel or suspect", "Connect technique to theme and ideology, not technique alone"],
+      "workedExample": {"work": "Mrs Dalloway", "author": "Virginia Woolf", "reading": "A narratological reading tracks how free indirect discourse moves between Clarissa, Septimus and minor figures within a single June day. Analepses to Bourton fold past into present, so duration expands a party preparation into a life. Focalisation, not plot, is where the novel's meaning about consciousness is made."},
+      "examTip": "Never confuse narrator with focaliser. Saying who speaks and who sees, separately, instantly lifts an answer."
+    },
+    {
+      "name": "Semiotics",
+      "family": "Structural",
+      "dates": "1910s to present",
+      "overview": "Semiotics is the study of signs and sign systems: how anything, a word, image, gesture, garment or building, comes to mean. From Saussure it takes the signifier and signified; from Peirce, the icon, index and symbol. Literary semiotics reads texts as codes to be decoded and studies connotation, myth and the cultural encyclopaedia readers bring. It underpins structuralism and much media and cultural analysis.",
+      "coreQuestions": ["What signs operate here, and what codes make them readable?", "What are the denotations and connotations of key images or objects?", "Which signs are iconic, indexical or symbolic?", "How do sign systems naturalise ideology as common sense?"],
+      "keyThinkers": [
+        {"name": "Ferdinand de Saussure", "work": "Course in General Linguistics", "year": 1916, "idea": "The sign joins signifier and signified arbitrarily; meaning depends on differences within the system."},
+        {"name": "Charles Sanders Peirce", "work": "Collected Papers", "year": 1931, "idea": "Signs relate to objects as icons by resemblance, indexes by connection and symbols by convention."},
+        {"name": "Umberto Eco", "work": "A Theory of Semiotics", "year": 1976, "idea": "A general theory of codes and sign production, with the open work inviting reader cooperation."}
+      ],
+      "keyTerms": ["Sign", "Signifier", "Signified", "Denotation", "Connotation", "Code"],
+      "strengths": ["Applies to images, objects and rituals as well as words", "Explains connotation and myth with precision", "Connects literature to media and everyday culture"],
+      "limitations": ["Can become a decoding exercise that stops at labelling", "Codes are historically variable, which models sometimes ignore", "Risk of ignoring the material and affective force of signs"],
+      "howToApply": ["Inventory the salient signs: objects, clothes, places, gestures, words", "Separate denotation from connotation for each", "Name the code a reader needs to read them as intended", "Ask whose code is treated as universal or natural", "Show how signs combine into a larger myth or message"],
+      "workedExample": {"work": "The Great Gatsby", "author": "F. Scott Fitzgerald", "reading": "A semiotic reading follows the green light, the billboard eyes of Doctor T. J. Eckleburg and Gatsby's shirts as signs. The green light denotes a dock lamp and connotes hope, wealth and the unattainable Daisy. Together the signs form a code of American desire in which objects promise meanings they cannot deliver."},
+      "examTip": "Use icon, index and symbol accurately, with one clear example of each from your text, rather than as decoration."
+    },
+    {
+      "name": "Hermeneutics and Phenomenology",
+      "family": "Reader",
+      "dates": "1800s to present",
+      "overview": "Hermeneutics is the theory of interpretation itself: how understanding moves between part and whole in the hermeneutic circle, and how a reader's horizon meets the horizon of the text. Phenomenology studies lived experience and consciousness, and literary phenomenology, as in Poulet or the Geneva School, seeks to inhabit the consciousness a work expresses. Together they remind critics that interpretation is historical, embodied and never finished. Gadamer's fusion of horizons remains their most cited idea.",
+      "coreQuestions": ["How do parts and whole interpret one another in this work?", "What horizon of assumptions do I bring, and how does the text revise it?", "What mode of consciousness or lived time does the work enact?", "What remains resistant to my understanding, and why?"],
+      "keyThinkers": [
+        {"name": "Hans-Georg Gadamer", "work": "Truth and Method", "year": 1960, "idea": "Understanding is a fusion of horizons; prejudice, in the sense of pre judgement, is a condition of interpretation."},
+        {"name": "Maurice Merleau-Ponty", "work": "Phenomenology of Perception", "year": 1945, "idea": "The body is our primary means of knowing the world; perception precedes abstract thought."},
+        {"name": "Paul Ricoeur", "work": "Interpretation Theory", "year": 1976, "idea": "Texts gain autonomy from author and original audience, opening a world that readers can appropriate."}
+      ],
+      "keyTerms": ["Hermeneutic circle", "Fusion of horizons", "Phenomenology", "Intentionality", "Lived experience", "Appropriation"],
+      "strengths": ["Makes the act of interpretation itself visible and accountable", "Honours the temporal, embodied experience of reading", "Explains why rereading across a lifetime changes a work"],
+      "limitations": ["Can seem abstract beside more political approaches", "Empathy with an author's consciousness is hard to verify", "May understate power, institutions and material conditions"],
+      "howToApply": ["State your initial horizon: period knowledge, expectations, questions", "Move between a key passage and the whole work, revising each", "Describe the lived time and bodily experience the text enacts", "Note where the text resists or corrects your assumptions", "Present the reading as a fusion of horizons, not a final verdict"],
+      "workedExample": {"work": "To the Lighthouse", "author": "Virginia Woolf", "reading": "A phenomenological reading dwells in the novel's lived time: a dinner party expands, ten years of war and death pass in a brief middle section. Consciousness is shown as embodied and relational, flowing between Mrs Ramsay, Lily and the house itself. Interpretation circles between these moments and the whole design Lily finally completes."},
+      "examTip": "Use the hermeneutic circle as a method you actually perform in the essay, moving from passage to whole and back."
+    },
+    {
+      "name": "Bakhtinian Dialogism",
+      "family": "Structural",
+      "dates": "1920s to present",
+      "overview": "Mikhail Bakhtin argued that language is inherently dialogic: every utterance answers previous utterances and anticipates a response. The novel, for Bakhtin, is heteroglossic, orchestrating many social voices and languages without reducing them to one authorial truth, a quality he called polyphony in Dostoevsky. His account of carnival, the grotesque body and chronotope, the time space of narrative, has influenced criticism across the humanities. Monologic, single voiced authority is his great antagonist.",
+      "coreQuestions": ["Which social voices and languages compete in this text?", "Is the work polyphonic, or does one voice dominate and finalise others?", "How do characters answer, parody or refract one another's words?", "What chronotope, what fusion of time and space, organises the work?"],
+      "keyThinkers": [
+        {"name": "Mikhail Bakhtin", "work": "Problems of Dostoevsky's Poetics", "year": 1929, "idea": "Dostoevsky's novels are polyphonic: characters are unfinalised consciousnesses in dialogue, not mouthpieces."},
+        {"name": "Mikhail Bakhtin", "work": "Rabelais and His World", "year": 1965, "idea": "Carnival and the grotesque body invert official hierarchy through laughter, feasting and degradation."},
+        {"name": "Michael Holquist", "work": "Dialogism: Bakhtin and His World", "year": 1990, "idea": "A systematic introduction presenting dialogism as a philosophy of language and selfhood."}
+      ],
+      "keyTerms": ["Dialogism", "Heteroglossia", "Polyphony", "Carnival", "Chronotope", "Grotesque body"],
+      "strengths": ["Explains the novel's many voiced social richness", "Links language to ideology without reducing characters to slogans", "Carnival and chronotope illuminate whole genres"],
+      "limitations": ["Bakhtin's historical claims are sometimes romanticised", "Polyphony can be claimed for almost any multi character text", "Key terms are often used loosely, so precision matters"],
+      "howToApply": ["Identify the distinct social languages in the text: class, profession, region, age", "Ask whether the narrator finalises characters or lets them answer back", "Trace how words are quoted, parodied or refracted between speakers", "Describe the chronotope and what actions it makes possible", "Judge the balance between monologic authority and dialogic openness"],
+      "workedExample": {"work": "Crime and Punishment", "author": "Fyodor Dostoevsky", "reading": "A Bakhtinian reading hears Raskolnikov's theory of the extraordinary man contested by Sonya's faith, Porfiry's psychology and Razumikhin's common sense, none reduced to a mere foil. Ideas exist in dialogue between consciousnesses rather than as the author's conclusions. The threshold chronotope of doorways, staircases and streets keeps every encounter at a crisis point."},
+      "examTip": "Heteroglossia is about social languages, not just many characters talking. Name the registers and the world views they carry."
+    },
+    {
+      "name": "Affect Theory",
+      "family": "New directions",
+      "dates": "1990s to present",
+      "overview": "Affect theory studies feelings, moods and bodily intensities, and how they circulate between people, texts and publics. It distinguishes affect, a pre personal intensity, from emotion, its named and narrated form, though scholars use the terms variously. Critics examine ugly feelings, cruel optimism, shame, disgust and the atmospheres of genres. The approach asks what texts do to bodies and collectives, not only what they mean.",
+      "coreQuestions": ["What feelings or moods does this text produce and circulate?", "How are emotions attached to objects, bodies and groups?", "Which feelings are ugly, minor or socially disallowed here?", "What attachments keep characters bound to harmful objects?"],
+      "keyThinkers": [
+        {"name": "Brian Massumi", "work": "Parables for the Virtual", "year": 2002, "idea": "Affect as intensity and potential, distinct from emotion as its qualified, narrated capture."},
+        {"name": "Sara Ahmed", "work": "The Cultural Politics of Emotion", "year": 2004, "idea": "Emotions circulate and stick to bodies and signs, producing the surfaces of individual and collective life."},
+        {"name": "Lauren Berlant", "work": "Cruel Optimism", "year": 2011, "idea": "Cruel optimism names attachments to fantasies of the good life that themselves impede flourishing."}
+      ],
+      "keyTerms": ["Affect", "Emotion", "Cruel optimism", "Ugly feelings", "Atmosphere", "Attachment"],
+      "strengths": ["Captures mood, atmosphere and bodily response that plot summary misses", "Links private feeling to public and political life", "Explains genre pleasures and readerly attachment"],
+      "limitations": ["Key terms are defined inconsistently across the field", "Can become impressionistic without textual anchors", "Risk of universalising feelings that are culturally specific"],
+      "howToApply": ["Name the dominant moods and where they shift in the text", "Trace how feelings stick to objects, places and bodies", "Ask which emotions are permitted, shamed or displaced", "Examine attachments that persist despite harm", "Connect the affective pattern to the text's social world"],
+      "workedExample": {"work": "Madame Bovary", "author": "Gustave Flaubert", "reading": "An affect reading follows Emma's boredom and longing as they attach to Paris, to lovers and to luxury goods, each promising the good life. Berlant's cruel optimism fits exactly: the fantasies that sustain Emma are the ones destroying her. Flaubert's free indirect style lets readers feel the attachment from inside while judging it from outside."},
+      "examTip": "Define affect and emotion as your chosen theorist does, in one line, before applying them. Precision separates strong answers."
+    },
+    {
+      "name": "Postcritique",
+      "family": "New directions",
+      "dates": "2000s to present",
+      "overview": "Postcritique questions the dominance of suspicious, symptomatic reading, in which the critic exposes hidden ideology or repression beneath a text's surface. Drawing on Sedgwick's account of paranoid reading, scholars such as Rita Felski ask what critique cannot see: attachment, pleasure, use, and the ways texts help readers live. Surface reading, reparative reading and description are among its proposed alternatives. It is not against critique, but against critique as the only respectable posture.",
+      "coreQuestions": ["What does suspicious reading reveal here, and what does it miss?", "What attachments, pleasures or uses does this text afford?", "What is evident on the surface, if we describe before we decode?", "How might a reparative reading assemble rather than expose?"],
+      "keyThinkers": [
+        {"name": "Eve Kosofsky Sedgwick", "work": "Touching Feeling", "year": 2003, "idea": "Paranoid reading anticipates exposure; reparative reading seeks sustenance and possibility in texts."},
+        {"name": "Stephen Best and Sharon Marcus", "work": "Surface Reading: An Introduction", "year": 2009, "idea": "A call to attend to what is evident, perceptible and apprehensible in texts, not only to hidden depths."},
+        {"name": "Rita Felski", "work": "The Limits of Critique", "year": 2015, "idea": "Critique has moods and methods of its own; interpretation should also account for attachment and use."}
+      ],
+      "keyTerms": ["Paranoid reading", "Reparative reading", "Surface reading", "Symptomatic reading", "Attachment", "Description"],
+      "strengths": ["Recovers pleasure, attachment and ordinary reading", "Makes critical method itself an object of reflection", "Encourages description before denunciation"],
+      "limitations": ["Can be mistaken for abandoning political analysis", "Surface and depth are not always separable", "Its positive programme is still being worked out"],
+      "howToApply": ["First describe the text's surface: form, tone, pattern, address", "Note your attachments and resistances as a reader, honestly", "Ask what the text affords its readers: consolation, recognition, delight", "Then test a symptomatic reading against that description", "Argue for the combination that best fits this particular work"],
+      "workedExample": {"work": "Pride and Prejudice", "author": "Jane Austen", "reading": "A postcritical reading begins with the pleasure of Austen's irony and the recognition readers feel in Elizabeth's embarrassments and revisions of judgement. It asks how the novel trains attention and sociability, not only how it encodes class ideology. The ideological reading remains available, but it no longer monopolises the account of why the book matters."},
+      "examTip": "Postcritique is not no critique. Show what each posture sees and misses, and examiners will follow you."
+    },
+    {
+      "name": "Digital Humanities",
+      "family": "New directions",
+      "dates": "2000s to present",
+      "overview": "Digital humanities applies computation to literary study: distant reading of large corpora, text mining, network analysis, mapping and digital editions. Franco Moretti's distant reading asks what patterns emerge at the scale of thousands of novels that no single close reading could show. The field also reflects critically on its own tools, data and biases. It complements rather than simply replaces close reading, and its best work moves between scales.",
+      "coreQuestions": ["What patterns appear at corpus scale that single texts hide?", "What data, editions and tools underlie this claim, and what are their biases?", "How do networks, maps or graphs change our picture of literary history?", "Where must distant reading return to close reading for meaning?"],
+      "keyThinkers": [
+        {"name": "Franco Moretti", "work": "Graphs, Maps, Trees", "year": 2005, "idea": "Distant reading: quantitative models of genre, geography and evolution across large literary corpora."},
+        {"name": "Matthew Jockers", "work": "Macroanalysis", "year": 2013, "idea": "Computational analysis of thousands of novels to trace themes, style and literary history at scale."},
+        {"name": "Ted Underwood", "work": "Distant Horizons", "year": 2019, "idea": "Machine learning across two centuries of fiction shows long, gradual changes in genre and characterisation."}
+      ],
+      "keyTerms": ["Distant reading", "Corpus", "Text mining", "Network analysis", "Digital edition", "Topic modelling"],
+      "strengths": ["Tests claims about periods and genres against large evidence", "Recovers patterns in forgotten, non canonical texts", "Makes methods and data open to inspection"],
+      "limitations": ["Corpora are biased by survival, digitisation and copyright", "Counts and models do not interpret themselves", "Tools can encode present day categories anachronistically"],
+      "howToApply": ["Define the corpus and justify its boundaries and biases", "Choose a method fitted to the question, not the reverse", "Inspect results against individual texts read closely", "Report uncertainty, error and alternative explanations", "State what the scale of analysis reveals and conceals"],
+      "workedExample": {"work": "The rise of the novel", "author": "Many authors", "reading": "A digital humanities study might assemble thousands of eighteenth and nineteenth century novels and track the changing frequency of words for interiority, or the shifting balance of male and female characters. Underwood's work shows such changes are gradual and long term, complicating stories of sudden revolutions. Close reading then explains how individual novels negotiate the trend."},
+      "examTip": "Always discuss corpus bias. Naming what is missing from the data is the mark of a serious digital answer."
+    },
+    {
+      "name": "Book History and Bibliography",
+      "family": "New directions",
+      "dates": "1970s to present, with older roots",
+      "overview": "Book history studies books as material and social objects: printing, publishing, formats, prices, illustrations, libraries, reading practices and the sociology of texts. Bibliography, once focused on establishing authoritative texts, now asks how each edition and format shapes meaning. D. F. McKenzie's claim that form affects meaning is its motto in practice. The approach reminds readers that texts reach us through labour, commerce and technology.",
+      "coreQuestions": ["In what material form did this text first reach readers, and at what price?", "How do format, illustration, layout or binding shape interpretation?", "Who printed, sold, lent, censored or preserved this book?", "How do editions and variants change the work we think we know?"],
+      "keyThinkers": [
+        {"name": "Robert Darnton", "work": "The Business of Enlightenment", "year": 1979, "idea": "A publishing history of the Encyclopédie showing how books moved through trade, piracy and censorship."},
+        {"name": "D. F. McKenzie", "work": "Bibliography and the Sociology of Texts", "year": 1986, "idea": "Bibliography should study texts as social and material forms, because form affects meaning."},
+        {"name": "Leah Price", "work": "How to Do Things with Books in Victorian Britain", "year": 2012, "idea": "Victorians handled, displayed, gifted and even ate books; reading is one use among many."}
+      ],
+      "keyTerms": ["Bibliography", "Paratext", "Format", "Edition", "Sociology of texts", "Print culture"],
+      "strengths": ["Grounds interpretation in the real objects readers held", "Recovers printers, booksellers, librarians and readers", "Explains variants, censorship and survival of texts"],
+      "limitations": ["Archives favour the literate, wealthy and preserved", "Material detail can crowd out interpretation if not connected", "Access to rare editions is uneven across institutions"],
+      "howToApply": ["Establish the first publication format, price and audience", "Examine paratexts: title page, preface, illustrations, advertisements", "Trace reprints, abridgements, censorship and translation", "Ask how each form invites a different kind of reading", "Connect material history to a specific interpretive claim"],
+      "workedExample": {"work": "Great Expectations", "author": "Charles Dickens", "reading": "A book history reading notes that the novel first appeared in weekly parts in Dickens's journal All the Year Round, shaping its cliffhangers and pacing. Dickens revised the ending after advice from Edward Bulwer-Lytton, so two endings circulate. Which ending a reader meets, in which edition, changes the novel's judgement on Pip and Estella."},
+      "examTip": "One precise material fact, such as serial format or price, tied to interpretation, beats a paragraph of general publishing history."
+    },
+    {
+      "name": "Cognitive Poetics",
+      "family": "Reader",
+      "dates": "1990s to present",
+      "overview": "Cognitive poetics studies literary reading through the science of mind: metaphor, schemas, figure and ground, deixis, blending and theory of mind. It asks how readers build mental worlds from texts, track characters' beliefs and process defamiliarising language. Peter Stockwell's work made the approach accessible to students, while Lisa Zunshine linked fiction to our evolved capacity for mind reading. The approach grounds claims about readerly experience in testable models.",
+      "coreQuestions": ["What mental world does the reader build, and from which cues?", "Which conceptual metaphors structure the text's thinking?", "How does the text manage attention, figure and ground?", "How many levels of belief and intention must the reader track?"],
+      "keyThinkers": [
+        {"name": "Mark Turner", "work": "The Literary Mind", "year": 1996, "idea": "Story, projection and parable are basic instruments of thought, not ornaments added to it."},
+        {"name": "Peter Stockwell", "work": "Cognitive Poetics: An Introduction", "year": 2002, "idea": "A student friendly account of schemas, deixis, figure and ground and text worlds in literary reading."},
+        {"name": "Lisa Zunshine", "work": "Why We Read Fiction", "year": 2006, "idea": "Fiction exercises theory of mind, our capacity to attribute beliefs and desires to others."}
+      ],
+      "keyTerms": ["Conceptual metaphor", "Schema", "Figure and ground", "Deixis", "Theory of mind", "Text world"],
+      "strengths": ["Grounds reader response in models of cognition", "Explains metaphor and viewpoint with precision", "Connects literature to psychology and linguistics"],
+      "limitations": ["Laboratory findings do not always transfer to literary reading", "Can underplay history, culture and ideology", "Some claims about evolved capacities remain speculative"],
+      "howToApply": ["Map the text world: time, place, participants and their knowledge", "Identify governing conceptual metaphors and their entailments", "Track shifts of attention between figure and ground", "Count the levels of embedded belief in key scenes", "Relate cognitive effects to theme and emotional design"],
+      "workedExample": {"work": "Emma", "author": "Jane Austen", "reading": "A cognitive reading follows the theory of mind the novel demands: Emma misreads Mr Elton, Harriet and Frank Churchill, and readers must track what each believes the others believe. Austen's free indirect style lets us inhabit Emma's schema of matchmaking while seeing its errors. The comedy and the moral education are both cognitive events."},
+      "examTip": "Apply one concept thoroughly, such as figure and ground in a single passage, rather than listing the whole toolkit."
+    },
+    {
+      "name": "Animal Studies",
+      "family": "Environment",
+      "dates": "1970s to present",
+      "overview": "Animal studies, sometimes called human animal studies, examines how animals are represented, used and thought with in literature and culture. It challenges human exceptionalism, studies companion species and multispecies relations, and asks whether animals can be subjects rather than symbols. Literary work ranges from fables and hunting narratives to contemporary writing that grants animals interiority. It overlaps with ecocriticism, posthumanism and ethics.",
+      "coreQuestions": ["Are animals subjects with agency here, or symbols for human concerns?", "What relations of care, labour, eating or experiment bind humans and animals?", "Where does the text draw the line between human and animal, and how firmly?", "What forms might register nonhuman perception or time?"],
+      "keyThinkers": [
+        {"name": "Peter Singer", "work": "Animal Liberation", "year": 1975, "idea": "Speciesism is a prejudice like racism or sexism; animal suffering must count in moral calculation."},
+        {"name": "Donna Haraway", "work": "When Species Meet", "year": 2008, "idea": "Companion species: humans and animals become with one another in relations of care and cohabitation."},
+        {"name": "Anat Pick", "work": "Creaturely Poetics", "year": 2011, "idea": "A creaturely reading attends to the shared vulnerability of human and animal bodies in literature and film."}
+      ],
+      "keyTerms": ["Speciesism", "Companion species", "Anthropocentrism", "Posthumanism", "Creaturely", "Multispecies"],
+      "strengths": ["Makes the animal presence in literature impossible to ignore", "Challenges human exceptionalism at the level of form", "Links representation to eating, labour and experimentation"],
+      "limitations": ["Speaking for animals risks ventriloquism", "Fable and symbol traditions complicate claims about agency", "Ethical argument can overshadow literary analysis if unchecked"],
+      "howToApply": ["Inventory animals and their narrative functions", "Ask whether each animal is symbol, worker, companion, food or subject", "Examine the language of species, breed, gender and naming", "Look for moments of nonhuman perception or resistance", "Connect representation to the period's practices of animal use"],
+      "workedExample": {"work": "Black Beauty", "author": "Anna Sewell", "reading": "An animal studies reading takes seriously the horse narrator, whose autobiography claims subjecthood for a working animal. The novel exposes the bearing rein, overwork and casual cruelty as systems, not individual failings. Its sentimentality is also its method: feeling with the horse becomes an argument about how horses should be treated."},
+      "examTip": "Distinguish animal as symbol from animal as subject in your text, and show the exact passages where the balance shifts."
+    },
+    {
+      "name": "Blue Humanities",
+      "family": "Environment",
+      "dates": "2000s to present",
+      "overview": "The blue humanities turn scholarly attention to oceans, seas, rivers and coasts, asking how water shapes literature, history and imagination. Where land based criticism assumes territory, roots and nations, oceanic studies follows currents, ships, ports, shipwrecks, slavery's Middle Passage and marine ecologies. It connects maritime literature to climate, empire and global circulation. Steve Mentz and Hester Blum are among its best known advocates.",
+      "coreQuestions": ["How does the sea or river organise this text's space, time and plot?", "What histories of trade, empire, migration or slavery cross these waters?", "How are marine creatures and ecologies represented?", "What does a watery perspective reveal that a land based one hides?"],
+      "keyThinkers": [
+        {"name": "Steve Mentz", "work": "At the Bottom of Shakespeare's Ocean", "year": 2009, "idea": "Shakespeare's seas stage a shift from enchanted, symbolic waters to a modern, material ocean."},
+        {"name": "Margaret Cohen", "work": "The Novel and the Sea", "year": 2010, "idea": "Sea fiction developed a poetics of craft and work that shaped the modern novel itself."},
+        {"name": "Hester Blum", "work": "The Prospect of Oceanic Studies", "year": 2010, "idea": "A programmatic essay arguing that the ocean should reorient American and literary studies."}
+      ],
+      "keyTerms": ["Oceanic studies", "Maritime literature", "Middle Passage", "Littoral", "Blue ecocriticism", "Shipwreck"],
+      "strengths": ["Reorients literary geography from nation to ocean", "Connects literature to empire, trade and climate", "Recovers maritime labour and marine life as subjects"],
+      "limitations": ["A young field whose key terms are still settling", "Risk of romanticising the sea as freedom", "Must keep slavery and colonial violence central, not decorative"],
+      "howToApply": ["Map the waters in the text: routes, ports, currents, depths", "Identify the maritime labour and technologies represented", "Ask what histories of empire or migration the water carries", "Examine marine creatures and weather as agents, not backdrop", "Contrast the watery perspective with the text's land based assumptions"],
+      "workedExample": {"work": "Moby-Dick", "author": "Herman Melville", "reading": "A blue humanities reading follows the Pequod as a floating workplace and a cross section of global labour, crewed from many nations. The whale is at once commodity, creature and metaphysical challenge, and the ocean refuses to be mere setting. Ishmael's cetology chapters try, and fail, to master marine knowledge in book form."},
+      "examTip": "Keep the material sea in view: labour, routes, species and weather, not only the sea as a symbol of the unconscious."
+    }
+  ]
+}

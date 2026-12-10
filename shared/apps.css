@@ -1,0 +1,142 @@
+/* Mason Carter study apps: shared design system.
+   Warm paper, slate ink, amber-brown accent, serif headings.
+   Scoped under .mcapp-scope so it never leaks into the Blogger theme.
+   Apps by Mason Carter | Author (authormasoncarter.com). */
+
+.mcapp-scope{
+  --mc-paper:#fffdf6; --mc-paper2:#f8f3e6; --mc-ink:#263238; --mc-body:#33404d;
+  --mc-muted:#5d6b78; --mc-accent:#9a5b13; --mc-accent2:#7a3b2e;
+  --mc-line:#dcd0b8; --mc-chip:#f3ead6; --mc-sel:#f7e8c8;
+  font-family:Georgia,"Times New Roman",serif; color:var(--mc-body);
+  box-sizing:border-box;
+}
+.mcapp-scope *,.mcapp-scope *::before,.mcapp-scope *::after{box-sizing:border-box}
+
+/* Overlay: full viewport inside the browser window, never true fullscreen. */
+.mcapp-overlay{position:fixed; inset:0; z-index:99990; display:none;
+  background:linear-gradient(180deg,var(--mc-paper),var(--mc-paper2));
+  overflow:hidden}
+.mcapp-overlay.mcapp-open{display:flex; flex-direction:column}
+body.mcapp-locked{overflow:hidden}
+
+.mcapp-head{display:flex; align-items:center; gap:12px; padding:14px 18px 10px;
+  border-bottom:1px solid var(--mc-line); flex:0 0 auto}
+.mcapp-head h2{margin:0; font-size:24px; line-height:1.15; color:var(--mc-ink)}
+.mcapp-head .mcapp-sub{margin:2px 0 0; font-size:13.5px; color:var(--mc-muted);
+  font-family:Verdana,Geneva,sans-serif}
+.mcapp-close{margin-left:auto; flex:0 0 auto; cursor:pointer; border:1px solid var(--mc-accent);
+  background:var(--mc-paper); color:var(--mc-accent2); border-radius:999px;
+  font-family:Verdana,Geneva,sans-serif; font-size:14px; font-weight:700; padding:9px 16px}
+.mcapp-close:hover{background:var(--mc-sel)}
+
+.mcapp-tools{padding:12px 18px 8px; flex:0 0 auto; display:flex; flex-direction:column; gap:9px}
+.mcapp-search{width:100%; max-width:640px; font-size:16px; padding:11px 14px;
+  border:1px solid var(--mc-line); border-radius:999px; background:#fff; color:var(--mc-ink);
+  font-family:Verdana,Geneva,sans-serif}
+.mcapp-search:focus{outline:2px solid var(--mc-accent); outline-offset:1px}
+.mcapp-chips{display:flex; flex-wrap:wrap; gap:7px}
+.mcapp-chip{cursor:pointer; border:1px solid var(--mc-line); background:var(--mc-chip);
+  color:var(--mc-body); border-radius:999px; padding:6px 12px; font-size:13px;
+  font-family:Verdana,Geneva,sans-serif}
+.mcapp-chip:hover{border-color:var(--mc-accent)}
+.mcapp-chip.mcapp-on{background:var(--mc-accent); color:var(--mc-paper); border-color:var(--mc-accent)}
+.mcapp-status{font-size:13px; color:var(--mc-muted); font-family:Verdana,Geneva,sans-serif}
+.mcapp-kbd-hint{font-size:12px; color:var(--mc-muted); font-family:Verdana,Geneva,sans-serif}
+
+/* Timeline strip (movements, history) */
+.mcapp-timeline{display:flex; gap:0; overflow-x:auto; padding:8px 18px 4px; flex:0 0 auto;
+  scrollbar-width:thin}
+.mcapp-tl-item{flex:0 0 auto; cursor:pointer; background:none; border:none; text-align:left;
+  padding:0 14px 8px 0; position:relative; font-family:Verdana,Geneva,sans-serif;
+  color:var(--mc-muted); font-size:12px; max-width:170px}
+.mcapp-tl-item::before{content:""; display:block; width:11px; height:11px; border-radius:50%;
+  background:var(--mc-paper); border:2px solid var(--mc-accent); margin-bottom:5px}
+.mcapp-tl-item::after{content:""; position:absolute; top:5px; left:13px; right:0; height:2px;
+  background:var(--mc-line)}
+.mcapp-tl-item:last-child::after{display:none}
+.mcapp-tl-item strong{display:block; color:var(--mc-ink); font-size:12.5px; line-height:1.3}
+.mcapp-tl-item.mcapp-on{color:var(--mc-accent2)}
+.mcapp-tl-item.mcapp-on::before{background:var(--mc-accent)}
+
+/* Two panes on desktop */
+.mcapp-panes{flex:1 1 auto; display:grid; grid-template-columns:minmax(240px,340px) minmax(0,1fr);
+  gap:0; min-height:0}
+.mcapp-list{overflow-y:auto; padding:10px 12px 20px 18px; border-right:1px solid var(--mc-line)}
+.mcapp-detail{overflow-y:auto; padding:14px 22px 30px; min-width:0}
+.mcapp-count{font-size:13px; color:var(--mc-muted); font-family:Verdana,Geneva,sans-serif;
+  margin:2px 0 10px}
+.mcapp-item{display:block; width:100%; text-align:left; cursor:pointer; background:none;
+  border:1px solid transparent; border-left:4px solid var(--mc-line); border-radius:10px;
+  padding:10px 12px; margin:0 0 6px; font-family:inherit; color:var(--mc-body)}
+.mcapp-item:hover{background:var(--mc-paper2)}
+.mcapp-item.mcapp-sel{background:var(--mc-sel); border-color:var(--mc-accent);
+  border-left-color:var(--mc-accent)}
+.mcapp-item strong{display:block; font-size:16.5px; color:var(--mc-ink); line-height:1.3}
+.mcapp-item .mcapp-item-meta{display:block; font-size:12.5px; color:var(--mc-muted);
+  font-family:Verdana,Geneva,sans-serif; margin-top:2px}
+.mcapp-empty{padding:18px 6px; color:var(--mc-muted); line-height:1.55}
+
+/* Detail card */
+.mcapp-card{max-width:78ch}
+.mcapp-card .mcapp-kicker{letter-spacing:.13em; text-transform:uppercase; font-size:11.5px;
+  color:var(--mc-accent); font-family:Verdana,Geneva,sans-serif; font-weight:700}
+.mcapp-card h3{margin:4px 0 4px; font-size:30px; line-height:1.15; color:var(--mc-ink)}
+.mcapp-card .mcapp-dates{margin:0 0 12px; font-style:italic; color:var(--mc-accent2); font-size:16px}
+.mcapp-card h4{margin:20px 0 6px; font-size:17px; color:var(--mc-accent2)}
+.mcapp-card p{line-height:1.65; margin:0 0 10px}
+.mcapp-card ul,.mcapp-card ol{line-height:1.65; margin:0 0 10px; padding-left:22px}
+.mcapp-card li{margin:0 0 4px}
+.mcapp-hook{background:var(--mc-chip); border:1px solid var(--mc-line); border-radius:12px;
+  padding:12px 16px; margin:14px 0; line-height:1.6}
+.mcapp-hook strong{color:var(--mc-accent2)}
+.mcapp-tags{display:flex; flex-wrap:wrap; gap:7px; margin:8px 0 4px}
+.mcapp-tag{border:1px solid var(--mc-line); background:#fff; border-radius:999px;
+  padding:5px 11px; font-size:13px; font-family:Verdana,Geneva,sans-serif; color:var(--mc-body)}
+a.mcapp-tag{color:var(--mc-accent2); text-decoration:none}
+a.mcapp-tag:hover{border-color:var(--mc-accent)}
+.mcapp-actions{display:flex; flex-wrap:wrap; gap:9px; margin:16px 0 6px}
+.mcapp-btn{cursor:pointer; border:1px solid var(--mc-accent); background:var(--mc-paper);
+  color:var(--mc-accent2); border-radius:999px; padding:9px 16px; font-size:14px;
+  font-family:Verdana,Geneva,sans-serif; font-weight:700}
+.mcapp-btn:hover{background:var(--mc-sel)}
+.mcapp-btn.mcapp-on{background:var(--mc-accent); color:var(--mc-paper)}
+.mcapp-credit{font-size:12.5px; color:var(--mc-muted); text-align:center; padding:10px 18px 14px;
+  flex:0 0 auto}
+.mcapp-credit a{color:var(--mc-accent2)}
+.mcapp-back{display:none; cursor:pointer; border:1px solid var(--mc-accent);
+  background:var(--mc-paper); color:var(--mc-accent2); border-radius:999px;
+  font-family:Verdana,Geneva,sans-serif; font-size:14px; font-weight:700;
+  padding:9px 16px; margin:0 0 12px}
+
+/* Expand/collapse groups (history ages) */
+.mcapp-group{margin:0 0 8px}
+.mcapp-group-head{display:flex; align-items:baseline; gap:8px; width:100%; text-align:left;
+  cursor:pointer; background:var(--mc-chip); border:1px solid var(--mc-line);
+  border-radius:10px; padding:10px 12px; font-family:inherit; color:var(--mc-ink)}
+.mcapp-group-head strong{font-size:16px}
+.mcapp-group-head .mcapp-item-meta{font-size:12.5px; color:var(--mc-muted);
+  font-family:Verdana,Geneva,sans-serif}
+.mcapp-group-body{padding:6px 0 2px 10px}
+
+/* Mobile: stacked, one view at a time */
+@media (max-width:760px){
+  .mcapp-head{padding:12px 14px 8px}
+  .mcapp-head h2{font-size:20px}
+  .mcapp-tools{padding:10px 14px 6px}
+  .mcapp-search{max-width:none}
+  .mcapp-kbd-hint{display:none}
+  .mcapp-timeline{padding:8px 14px 4px}
+  .mcapp-panes{grid-template-columns:minmax(0,1fr)}
+  .mcapp-list{border-right:none; padding:8px 14px 20px}
+  .mcapp-detail{padding:12px 16px 28px}
+  .mcapp-card h3{font-size:25px}
+  .mcapp-back{display:inline-block}
+  .mcapp-panes.mcapp-show-detail .mcapp-list{display:none}
+  .mcapp-panes:not(.mcapp-show-detail) .mcapp-detail{display:none}
+}
+
+@media print{
+  .mcapp-head,.mcapp-tools,.mcapp-timeline,.mcapp-list,.mcapp-back,.mcapp-actions{display:none}
+  .mcapp-overlay{position:static; overflow:visible}
+  .mcapp-detail{overflow:visible}
+}
