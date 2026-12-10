@@ -49,9 +49,13 @@
     var writers = (p.keyWriters || []).map(function (w) {
       return w.name + " " + w.work + " " + w.year;
     }).join(" ");
+    var reading = (p.links || []).map(function (l) { return l.title; })
+      .concat((entry.age.plannedArticles || []).map(function (a) {
+        return a.title + " " + a.note;
+      })).join(" ");
     return normalise([
       entry.ageName, entry.age.dates, p.name, p.dates,
-      p.summary, p.context, p.mnemonic, p.didYouKnow, writers
+      p.summary, p.context, p.mnemonic, p.didYouKnow, writers, reading
     ].join(" "));
   }
 
@@ -259,6 +263,27 @@
       return '<a class="mcapp-tag" href="' + esc(r.url) +
         '" target="_blank" rel="noopener">' + esc(r.label) + "</a>";
     }).join("");
+    /* Articles already on this site about these writers and works.
+       Same tab, so readers stay on the site. */
+    var readHere = "";
+    if (p.links && p.links.length) {
+      readHere = "<h4>Read on this site</h4>" +
+        '<ul class="mcapp-readings">' + p.links.map(function (l) {
+          return '<li><a href="' + esc(l.url) + '">' + esc(l.title) + "</a></li>";
+        }).join("") + "</ul>";
+    }
+    /* Planned separate articles for this age. Named now, linked here
+       once each one is published. */
+    var coming = "";
+    if (age.plannedArticles && age.plannedArticles.length) {
+      coming = "<h4>Coming to this site</h4>" +
+        '<p class="mcapp-deep-note">Planned articles for this age. ' +
+        "We will link each one here when it is published.</p>" +
+        '<ul class="mcapp-deep-dives">' + age.plannedArticles.map(function (a) {
+          return "<li><strong>" + esc(a.title) + "</strong>" +
+            (a.note ? ": " + esc(a.note) : "") + "</li>";
+        }).join("") + "</ul>";
+    }
     els.detail.innerHTML =
       '<button type="button" class="mcapp-back" id="history-back">Back to periods</button>' +
       '<article class="mcapp-card">' +
@@ -270,6 +295,7 @@
         "<h4>Language and context</h4><p>" + esc(p.context) + "</p>" +
         '<div class="mcapp-hook"><strong>Remember it:</strong> ' + esc(p.mnemonic) + "</div>" +
         "<h4>Did you know?</h4><p>" + esc(p.didYouKnow) + "</p>" +
+        readHere + coming +
         "<h4>The wider age: " + esc(age.name) + "</h4><p>" + esc(age.summary) + "</p>" +
         "<h4>Keep exploring</h4>" +
         '<div class="mcapp-tags">' + related + "</div>" +
@@ -354,9 +380,14 @@
     var writers = (p.keyWriters || []).map(function (w) {
       return w.name + ", " + w.work + " (" + w.year + ")";
     }).join("; ");
+    var readHere = (p.links || []).map(function (l) {
+      return l.title + ": " + l.url;
+    }).join("\n");
     var text = p.name + " (" + p.dates + "), " + entry.ageName + "\n\n" +
       p.summary + "\n\nKey writers: " + writers + "\n\n" +
-      "Remember it: " + p.mnemonic + "\n\n" + creditText();
+      "Remember it: " + p.mnemonic + "\n\n" +
+      (readHere ? "Read on this site:\n" + readHere + "\n\n" : "") +
+      creditText();
     function done() { els.status.textContent = "Summary copied, credit included."; }
     function fallback() {
       var ta = document.createElement("textarea");

@@ -34,17 +34,29 @@ for (const t of theory.theories || []) {
   theoryNames.add(String(t.name || "").toLowerCase());
   if (!(nonEmpty(t.name) && nonEmpty(t.family) && nonEmpty(t.dates) &&
         nonEmpty(t.overview) && arr(t.coreQuestions, 3) &&
-        arr(t.keyThinkers, 3) && arr(t.keyTerms, 3) &&
+        arr(t.thinkers, 3) &&
         arr(t.strengths, 2) && arr(t.limitations, 2) &&
         arr(t.howToApply, 4) && t.workedExample &&
         nonEmpty(t.workedExample.work) && nonEmpty(t.workedExample.reading) &&
         nonEmpty(t.examTip))) theoryFields = false;
-  for (const k of t.keyThinkers || []) {
-    if (!(nonEmpty(k.name) && nonEmpty(k.work) && k.year)) theoryFields = false;
+  const allT = [];
+  for (const th of t.thinkers || []) {
+    if (!(nonEmpty(th.name) && nonEmpty(th.works) && nonEmpty(th.contribution) &&
+          nonEmpty(th.application) && arr(th.terms, 3))) theoryFields = false;
+    for (const k of th.terms || []) allT.push(k);
   }
-  if (!arr(t.keyTerms, 5) || !arr(t.keyConcepts, 4) || !arr(t.suggestedReadings, 3)) theoryFields = false;
-  for (const k of t.keyTerms || []) {
+  for (const k of t.sharedTerms || []) allT.push(k);
+  if (allT.length < 10 || !arr(t.keyConcepts, 4) || !arr(t.suggestedReadings, 3) || !arr(t.deepDives, 2)) theoryFields = false;
+  const termNames = new Set();
+  for (const k of allT) {
     if (!(nonEmpty(k.term) && nonEmpty(k.definition))) theoryFields = false;
+    const tn = String(k.term || "").toLowerCase();
+    if (termNames.has(tn)) theoryFields = false;
+    termNames.add(tn);
+  }
+  for (const d of t.deepDives || []) {
+    if (!(nonEmpty(d.title) && nonEmpty(d.note))) theoryFields = false;
+    if (d.url) theoryFields = false;
   }
   for (const c of t.keyConcepts || []) {
     if (!(nonEmpty(c.concept) && nonEmpty(c.explanation))) theoryFields = false;
@@ -56,6 +68,32 @@ for (const t of theory.theories || []) {
 }
 check("theory required fields", theoryFields);
 check("theory no duplicates", !theoryDupes);
+const psycho = (theory.theories || []).find(t => t.name === "Psychoanalytic Criticism");
+const psychoTerms = psycho ? [...(psycho.thinkers||[]).flatMap(th=>th.terms||[]), ...(psycho.sharedTerms||[])] : [];
+const defence12 = ["repression","denial","projection","displacement","rationalisation","regression","sublimation","reaction formation","intellectualisation","identification","introjection","undoing"];
+check("psychoanalytic has all 12 defence mechanisms", !!psycho && defence12.every(name =>
+  psychoTerms.some(k => String(k.term).toLowerCase() === name &&
+    /defence mechanisms/i.test(k.group || ""))));
+check("psychoanalytic dream terms", !!psycho && ["manifest content","latent content","dream-work","condensation","symbolisation","secondary revision","wish fulfilment","day residue"].every(name =>
+  psychoTerms.some(k => String(k.term).toLowerCase() === name)));
+check("psychoanalytic deep dives planned", !!psycho && (psycho.deepDives || []).some(d => /12 Defence Mechanisms/.test(d.title)) &&
+  (psycho.deepDives || []).some(d => /Dream Interpretation/.test(d.title)));
+const totalTerms = (theory.theories || []).reduce((n,t) => n + (t.thinkers||[]).reduce((m,th)=>m+(th.terms||[]).length,0) + (t.sharedTerms||[]).length, 0);
+const totalDives = (theory.theories || []).reduce((n,t) => n + (t.deepDives || []).length, 0);
+check("theory key terms total >= 600", totalTerms >= 600);
+check("theory deep dives total >= 80", totalDives >= 80);
+const majors = ["Freud","Lacan","Derrida","Foucault","Gramsci","Bookchin","Butler","Said","Kristeva","Bakhtin","Genette","Eagleton","Spivak","Fanon","Haraway","Sedgwick","Berlant","Morton","Bennett"];
+let majorsOk = true;
+for (const t of theory.theories || []) for (const th of t.thinkers || []) {
+  if (majors.some(m => th.name.indexOf(m) !== -1) && (th.terms || []).length < 8) majorsOk = false;
+}
+check("major thinkers have 8+ terms", majorsOk);
+const lacan = psycho && (psycho.thinkers || []).find(th => /Lacan/.test(th.name));
+check("lacan comprehensive", !!lacan && lacan.terms.length >= 20 &&
+  ["mirror stage","objet petit a","jouissance","sexuation","borromean knot","sinthome","anamorphosis"].every(n =>
+    lacan.terms.some(k => k.term.toLowerCase().indexOf(n) !== -1)));
+check("lacan deep dives", !!psycho && psycho.deepDives.some(d => d.title === "Lacan's Mirror Stage Explained") &&
+  psycho.deepDives.some(d => d.title === "Objet Petit a and the Desire of the Mother"));
 
 try {
   const sitemap = fs.readFileSync("/home/hatch/workspace/vocab-grammar/SITEMAP_INDEX.md", "utf8");
@@ -133,6 +171,49 @@ for (const age of history.ages || []) {
 check("history sub-periods >= 36", subTotal >= 36);
 check("history required fields", histFields);
 check("history no duplicate sub-periods", !histDupes);
+
+/* History links to articles already on the site, plus planned
+   articles named per age for later publication. Every link slug
+   must exist in the sitemap index; planned items carry no URL. */
+let histLinkTotal = 0, histPlannedTotal = 0, histLinksOk = true, histPlannedOk = true;
+const histLinkUrls = new Set();
+for (const age of history.ages || []) {
+  if (!arr(age.plannedArticles, 1) || age.plannedArticles.length > 3) histPlannedOk = false;
+  for (const a of age.plannedArticles || []) {
+    histPlannedTotal++;
+    if (!(nonEmpty(a.title) && nonEmpty(a.note)) || a.url) histPlannedOk = false;
+  }
+  for (const sp of age.subPeriods || []) {
+    if (!Array.isArray(sp.links)) { histLinksOk = false; continue; }
+    for (const l of sp.links) {
+      histLinkTotal++;
+      if (!(nonEmpty(l.title) &&
+            /^https:\/\/www\.authormasoncarter\.com\/\d{4}\/\d{2}\/[a-z0-9_\-]+\.html$/.test(l.url || ""))) histLinksOk = false;
+      if (histLinkUrls.has(l.url)) histLinksOk = false;
+      histLinkUrls.add(l.url);
+    }
+  }
+}
+check("history links well-formed, no duplicates", histLinksOk);
+check("history link total >= 70", histLinkTotal >= 70);
+check("history planned articles per age", histPlannedOk);
+check("history planned total >= 18", histPlannedTotal >= 18);
+try {
+  const sitemapHist = fs.readFileSync("/home/hatch/workspace/vocab-grammar/SITEMAP_INDEX.md", "utf8");
+  let histSlugsOk = true;
+  for (const age of history.ages || []) {
+    for (const sp of age.subPeriods || []) {
+      for (const l of sp.links || []) {
+        const slug = l.url.replace("https://www.authormasoncarter.com/", "").replace(/\.html$/, "");
+        if (sitemapHist.indexOf("- " + slug) === -1) histSlugsOk = false;
+      }
+    }
+  }
+  check("history link slugs in sitemap index", histSlugsOk);
+} catch (e) { check("history sitemap read (" + e.message + ")", false); }
+check("history app renders read-on-site and coming sections",
+  /Read on this site/.test(fs.readFileSync(path.join(ROOT, "history/app.js"), "utf8")) &&
+  /Coming to this site/.test(fs.readFileSync(path.join(ROOT, "history/app.js"), "utf8")));
 
 /* ---------- Dash scan across all app files ---------- */
 const files = [

@@ -145,3 +145,10 @@ a.mcapp-tag:hover{border-color:var(--mc-accent)}
 .mcapp-scope .mcapp-def summary{cursor:pointer;font-weight:700;color:#263238}
 .mcapp-scope .mcapp-def p{margin:8px 0 2px;line-height:1.55}
 .mcapp-scope .mcapp-readings{line-height:1.7;margin:0 0 14px;padding-left:20px}
+.mcapp-scope .mcapp-term-group{margin:14px 0 8px;font-size:15px;color:#7a3b2e;letter-spacing:.02em}
+.mcapp-scope .mcapp-deep-note{margin:0 0 8px;color:#5d6b78;line-height:1.55}
+.mcapp-scope .mcapp-deep-dives{line-height:1.65;margin:0 0 14px;padding-left:20px}
+.mcapp-scope .mcapp-deep-dives li{margin:0 0 6px}
+.mcapp-scope .mcapp-thinker{margin:0 0 10px}
+.mcapp-scope .mcapp-thinker>summary{font-size:16px}
+.mcapp-scope .mcapp-application{background:#f8f3e6;border-left:3px solid #9a5b13;padding:10px 12px;border-radius:0 8px 8px 0;line-height:1.55}

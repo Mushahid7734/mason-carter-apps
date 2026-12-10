@@ -41,6 +41,16 @@
     return prev[n];
   }
 
+  function allTerms(entry) {
+    var out = [];
+    (entry.thinkers || []).forEach(function (thinker) {
+      (thinker.terms || []).forEach(function (term) { out.push(term); });
+    });
+    (entry.sharedTerms || []).forEach(function (term) { out.push(term); });
+    (entry.keyTerms || []).forEach(function (term) { out.push(term); });
+    return out;
+  }
+
   /* Score a theory against a query. Higher is better; 0 means no match.
      Name matches outrank thinker and key term matches, which outrank
      overview, family and worked example matches. A small fuzzy allowance
@@ -57,15 +67,25 @@
       if (words[i].indexOf(q) === 0) return 80;
     }
     if (name.indexOf(q) !== -1) return 70;
-    var thinkers = entry.keyThinkers || [];
+    var thinkers = entry.thinkers || entry.keyThinkers || [];
     for (i = 0; i < thinkers.length; i++) {
       if (normalise(thinkers[i].name).indexOf(q) !== -1) return 65;
-      if (normalise(thinkers[i].work).indexOf(q) !== -1) return 60;
+      if (normalise(thinkers[i].works || thinkers[i].work).indexOf(q) !== -1) return 60;
+      if (thinkers[i].contribution && normalise(thinkers[i].contribution).indexOf(q) !== -1) return 47;
+      if (thinkers[i].application && normalise(thinkers[i].application).indexOf(q) !== -1) return 43;
     }
-    var terms = entry.keyTerms || [];
+    var terms = allTerms(entry);
     for (i = 0; i < terms.length; i++) {
       if (normalise(terms[i].term).indexOf(q) !== -1) return 58;
       if (normalise(terms[i].definition).indexOf(q) !== -1) return 50;
+    }
+    for (i = 0; i < terms.length; i++) {
+      if (terms[i].group && normalise(terms[i].group).indexOf(q) !== -1) return 52;
+    }
+    var dives = entry.deepDives || [];
+    for (i = 0; i < dives.length; i++) {
+      if (normalise(dives[i].title).indexOf(q) !== -1) return 49;
+      if (dives[i].note && normalise(dives[i].note).indexOf(q) !== -1) return 44;
     }
     var concepts = entry.keyConcepts || [];
     for (i = 0; i < concepts.length; i++) {
@@ -118,7 +138,7 @@
 
   if (typeof module !== "undefined" && module.exports) {
     module.exports = { normalise: normalise, scoreTheory: scoreTheory,
-      searchTheories: searchTheories, pickSelection: pickSelection };
+      searchTheories: searchTheories, pickSelection: pickSelection, allTerms: allTerms };
   }
   if (typeof document === "undefined") return;
 
@@ -319,27 +339,72 @@
     section(card, "Core questions");
     bulletList(card, theory.coreQuestions);
 
-    section(card, "Key thinkers");
-    var thinkerList = el("ul");
-    (theory.keyThinkers || []).forEach(function (thinker) {
-      var li = el("li");
-      var name = el("strong", null, thinker.name);
-      li.appendChild(name);
-      li.appendChild(document.createTextNode(
-        ", " + thinker.work + " (" + thinker.year + "): " + thinker.idea));
-      thinkerList.appendChild(li);
+    section(card, "Key thinkers and their terms");
+    (theory.thinkers || []).forEach(function (thinker) {
+      var thinkerBox = el("details", "mcapp-def mcapp-thinker");
+      thinkerBox.appendChild(el("summary", null,
+        thinker.name + " (" + (thinker.terms || []).length + " terms)"));
+      if (thinker.works) {
+        var works = el("p");
+        works.appendChild(el("strong", null, "Key works: "));
+        works.appendChild(document.createTextNode(thinker.works));
+        thinkerBox.appendChild(works);
+      }
+      if (thinker.contribution) thinkerBox.appendChild(el("p", null, thinker.contribution));
+      var groups = [];
+      var groupIndex = {};
+      (thinker.terms || []).forEach(function (term) {
+        var g = term.group || "Key terms";
+        if (!groupIndex[g]) { groupIndex[g] = []; groups.push(g); }
+        groupIndex[g].push(term);
+      });
+      groups.forEach(function (g) {
+        if (groups.length > 1) {
+          thinkerBox.appendChild(el("h5", "mcapp-term-group",
+            g + " (" + groupIndex[g].length + ")"));
+        }
+        var list = el("div", "mcapp-defs");
+        groupIndex[g].forEach(function (term) {
+          var row = el("details", "mcapp-def");
+          row.appendChild(el("summary", null, term.term));
+          row.appendChild(el("p", null, term.definition));
+          list.appendChild(row);
+        });
+        thinkerBox.appendChild(list);
+      });
+      if (thinker.application) {
+        var appP = el("p", "mcapp-application");
+        appP.appendChild(el("strong", null, "Applying " + thinker.name + ": "));
+        appP.appendChild(document.createTextNode(thinker.application));
+        thinkerBox.appendChild(appP);
+      }
+      card.appendChild(thinkerBox);
     });
-    card.appendChild(thinkerList);
 
-    section(card, "Key terms");
-    var termList = el("div", "mcapp-defs");
-    (theory.keyTerms || []).forEach(function (term) {
-      var row = el("details", "mcapp-def");
-      row.appendChild(el("summary", null, term.term));
-      row.appendChild(el("p", null, term.definition));
-      termList.appendChild(row);
-    });
-    card.appendChild(termList);
+    if (theory.sharedTerms && theory.sharedTerms.length) {
+      section(card, "Shared key terms (" + theory.sharedTerms.length + ")");
+      var sharedGroups = [];
+      var sharedIndex = {};
+      theory.sharedTerms.forEach(function (term) {
+        var g = term.group || "Shared terms";
+        if (!sharedIndex[g]) { sharedIndex[g] = []; sharedGroups.push(g); }
+        sharedIndex[g].push(term);
+      });
+      sharedGroups.forEach(function (g) {
+        if (sharedGroups.length > 1) {
+          card.appendChild(el("h5", "mcapp-term-group",
+            g + " (" + sharedIndex[g].length + ")"));
+        }
+        var list = el("div", "mcapp-defs");
+        sharedIndex[g].forEach(function (term) {
+          var row = el("details", "mcapp-def");
+          row.appendChild(el("summary", null, term.term));
+          row.appendChild(el("p", null, term.definition));
+          list.appendChild(row);
+        });
+        card.appendChild(list);
+      });
+    }
 
     section(card, "Key concepts");
     var conceptList = el("div", "mcapp-defs");
@@ -385,6 +450,22 @@
         readList.appendChild(li);
       });
       card.appendChild(readList);
+    }
+
+    if (theory.deepDives && theory.deepDives.length) {
+      section(card, "Deep dives coming to this site");
+      card.appendChild(el("p", "mcapp-deep-note",
+        "Planned full articles expanding this entry. They will be linked here as each one is published."));
+      var diveList = el("ul", "mcapp-deep-dives");
+      theory.deepDives.forEach(function (dive) {
+        var li = el("li");
+        li.appendChild(el("strong", null, dive.title));
+        if (dive.note) {
+          li.appendChild(document.createTextNode(": " + dive.note));
+        }
+        diveList.appendChild(li);
+      });
+      card.appendChild(diveList);
     }
 
     var actions = el("div", "mcapp-actions");

@@ -13,6 +13,20 @@
       "startYear": 450,
       "endYear": 1066,
       "summary": "English literature begins with the Germanic settlers who brought an oral, alliterative poetry of heroes, exile and fate to Britain. After conversion to Christianity, monasteries preserved that verse in writing and added Latin learning, translation and chronicle. The age ends with the Norman Conquest in 1066, which pushed English out of court and government for centuries.",
+      "plannedArticles": [
+        {
+          "title": "Old English Literature: Key Writers and Works",
+          "note": "A simple guide to Caedmon, Bede, Beowulf, Alfred and Aelfric."
+        },
+        {
+          "title": "Beowulf: Story, Themes and Key Scenes",
+          "note": "A full study guide to sit beside the Beowulf quiz."
+        },
+        {
+          "title": "The Battle of Maldon and Anglo-Saxon Heroic Values",
+          "note": "What the poem shows about loyalty, courage and fame."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Settlement and Oral Heroic Poetry",
@@ -26,7 +40,8 @@
           ],
           "context": "Old English was a Germanic language with strong stress, alliteration and compound words called kennings. Writing, when it came, used runes first and then the Latin alphabet brought by missionaries.",
           "mnemonic": "Settlers sang of heroes before they wrote a line.",
-          "didYouKnow": "Widsith lists peoples and rulers across Europe, as if one travelling poet had visited them all, which no single lifetime could allow."
+          "didYouKnow": "Widsith lists peoples and rulers across Europe, as if one travelling poet had visited them all, which no single lifetime could allow.",
+          "links": []
         },
         {
           "name": "Northumbrian Golden Age",
@@ -41,7 +56,13 @@
           ],
           "context": "Monasteries such as Wearmouth, Jarrow and Lindisfarne produced superb manuscripts in Latin and English. Christian teaching was retold in the heroic language of the hall, so Christ could be pictured as a lord and his apostles as loyal thanes.",
           "mnemonic": "Caedmon sang, Bede recorded, Beowulf fought.",
-          "didYouKnow": "Cynewulf signed four poems by weaving runes spelling his name into the verse, an early authorial signature."
+          "didYouKnow": "Cynewulf signed four poems by weaving runes spelling his name into the verse, an early authorial signature.",
+          "links": [
+            {
+              "title": "Beowulf Quiz: 20 MCQs on the Old English Epic",
+              "url": "https://www.authormasoncarter.com/2026/12/beowulf-quiz-20-mcqs-on-old-english-epic.html"
+            }
+          ]
         },
         {
           "name": "Alfredian Revival",
@@ -55,7 +76,8 @@
           ],
           "context": "Alfred chose the West Saxon dialect for his translations, giving written English a standard form. His programme assumed that learning should be available in the language people spoke, not Latin alone.",
           "mnemonic": "Alfred fought the Vikings, then translated the books.",
-          "didYouKnow": "Alfred wrote that learning had decayed so far that few south of the Thames could translate a letter from Latin into English."
+          "didYouKnow": "Alfred wrote that learning had decayed so far that few south of the Thames could translate a letter from Latin into English.",
+          "links": []
         },
         {
           "name": "Late Old English and the Benedictine Reform",
@@ -70,7 +92,8 @@
           ],
           "context": "Late West Saxon became a remarkably consistent written standard, understood across England. After 1066 French took over the court, law and much administration, and that standard collapsed.",
           "mnemonic": "Aelfric taught clearly, Wulfstan warned loudly, Maldon fell bravely.",
-          "didYouKnow": "The single manuscript of Beowulf was copied around the year 1000, roughly when Aelfric was writing, and barely survived a fire in 1731."
+          "didYouKnow": "The single manuscript of Beowulf was copied around the year 1000, roughly when Aelfric was writing, and barely survived a fire in 1731.",
+          "links": []
         }
       ]
     },
@@ -80,6 +103,20 @@
       "startYear": 1066,
       "endYear": 1485,
       "summary": "After the Conquest, French and Latin dominated writing while English changed underneath, losing inflections and absorbing thousands of French words. Romance, allegory and religious instruction flourished, and by the late fourteenth century Chaucer, Langland and the Gawain poet made English a great literary language again. Printing arrived in 1476, just before the age closed.",
+      "plannedArticles": [
+        {
+          "title": "Sir Gawain and the Green Knight: Summary and Themes",
+          "note": "The story, the green girdle and the test of honesty."
+        },
+        {
+          "title": "Chaucer's Canterbury Tales: Pilgrims and Tales Guide",
+          "note": "Who the pilgrims are and what each tale does."
+        },
+        {
+          "title": "Le Morte d'Arthur and Margery Kempe",
+          "note": "Two very different fifteenth century voices, explained simply."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Anglo-Norman Transition",
@@ -93,7 +130,8 @@
           ],
           "context": "Three languages shared the island: Latin for learning, French for power and polite literature, English for most people's daily speech. Middle English emerged as Old English grammar simplified under this contact.",
           "mnemonic": "French ruled the court while Arthur ruled the imagination.",
-          "didYouKnow": "Geoffrey of Monmouth also popularised the prophet Merlin and gave King Lear and Cymbeline stories that Shakespeare later reworked."
+          "didYouKnow": "Geoffrey of Monmouth also popularised the prophet Merlin and gave King Lear and Cymbeline stories that Shakespeare later reworked.",
+          "links": []
         },
         {
           "name": "Early Middle English and Romance",
@@ -107,7 +145,8 @@
           ],
           "context": "With no single written standard, spelling followed local pronunciation. French loanwords for law, food, fashion and government poured into English during these centuries.",
           "mnemonic": "Romance and sermon brought English back to the page.",
-          "didYouKnow": "The loss of Normandy in 1204 helped English elites identify as English rather than Norman, speeding the language's return."
+          "didYouKnow": "The loss of Normandy in 1204 helped English elites identify as English rather than Norman, speeding the language's return.",
+          "links": []
         },
         {
           "name": "Alliterative Revival",
@@ -121,7 +160,8 @@
           ],
           "context": "Alliterative verse linked back to Old English practice, though its language was now Middle English. It flourished away from the court, in great households and religious communities.",
           "mnemonic": "Alliteration thundered again in the west and north.",
-          "didYouKnow": "Sir Gawain and the Green Knight survives in a single manuscript, alongside Pearl, Patience and Cleanness, probably by the same poet."
+          "didYouKnow": "Sir Gawain and the Green Knight survives in a single manuscript, alongside Pearl, Patience and Cleanness, probably by the same poet.",
+          "links": []
         },
         {
           "name": "Age of Chaucer",
@@ -135,7 +175,17 @@
           ],
           "context": "London English, shaped by court, trade and migration, began its long rise towards a standard. Chaucer's wide reading in French and Italian connected English writing to European literature.",
           "mnemonic": "Chaucer put all England on the road to Canterbury.",
-          "didYouKnow": "Chaucer was a customs official and diplomat as well as a poet, and he was buried in Westminster Abbey, starting Poets' Corner."
+          "didYouKnow": "Chaucer was a customs official and diplomat as well as a poet, and he was buried in Westminster Abbey, starting Poets' Corner.",
+          "links": [
+            {
+              "title": "Geoffrey Chaucer and The Canterbury Tales",
+              "url": "https://www.authormasoncarter.com/2026/11/geoffrey-chaucer-and-canterbury-tales.html"
+            },
+            {
+              "title": "Chaucer Age Quiz: 20 MCQs",
+              "url": "https://www.authormasoncarter.com/2026/11/chaucer-age-quiz-20-mcqs-on-father-of.html"
+            }
+          ]
         },
         {
           "name": "Fifteenth Century and the Coming of Print",
@@ -150,7 +200,8 @@
           ],
           "context": "Chancery clerks helped standardise spelling, and print would soon fix choices that scribes had left fluid. English was now used for law, letters, devotion and entertainment alike.",
           "mnemonic": "Plays in the streets, Malory in prose, Caxton in print.",
-          "didYouKnow": "Margery Kempe's book was lost for centuries and rediscovered in 1934 in a private library, identified partly by a reference to a printed extract."
+          "didYouKnow": "Margery Kempe's book was lost for centuries and rediscovered in 1934 in a private library, identified partly by a reference to a printed extract.",
+          "links": []
         }
       ]
     },
@@ -160,6 +211,20 @@
       "startYear": 1485,
       "endYear": 1660,
       "summary": "Humanist learning, printing, exploration and religious upheaval transformed English writing. Poetry, drama and prose absorbed classical and Italian models and then outgrew them, reaching a summit in Shakespeare, Jonson, Donne and Milton. Civil war closed the theatres in 1642, and the age ended with the Restoration of the monarchy in 1660.",
+      "plannedArticles": [
+        {
+          "title": "Thomas More's Utopia: Summary and Ideas",
+          "note": "The ideal island and what More was criticising at home."
+        },
+        {
+          "title": "Philip Sidney and the Defence of Poesy",
+          "note": "Why Sidney said poetry teaches better than history."
+        },
+        {
+          "title": "Ben Jonson and John Webster: Jacobean Drama",
+          "note": "Volpone and The Duchess of Malfi beside Shakespeare."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Early Tudor Humanism",
@@ -174,7 +239,13 @@
           ],
           "context": "Print spread texts far beyond manuscript circles, and the break with Rome made English scripture and prayer a national project. The language gained thousands of Latin and Greek based words.",
           "mnemonic": "More dreamed, Tyndale translated, Wyatt tuned the sonnet.",
-          "didYouKnow": "Tottel's Miscellany of 1557 was the first printed anthology of English poetry and a bestseller that shaped taste for decades."
+          "didYouKnow": "Tottel's Miscellany of 1557 was the first printed anthology of English poetry and a bestseller that shaped taste for decades.",
+          "links": [
+            {
+              "title": "They Flee from Me by Sir Thomas Wyatt",
+              "url": "https://www.authormasoncarter.com/2026/07/they-flee-from-me-sir-thomas-wyatt.html"
+            }
+          ]
         },
         {
           "name": "Elizabethan Poetry and Prose",
@@ -189,7 +260,21 @@
           ],
           "context": "Writers experimented with spelling, metre and classical forms to prove English could match Latin and Italian. The King James Bible project, begun in 1604, drew on this confidence.",
           "mnemonic": "Spenser allegorised, Sidney longed, Marlowe soared.",
-          "didYouKnow": "Sidney wrote his Defence of Poesy to argue that poetry teaches better than history or philosophy, a landmark of English criticism."
+          "didYouKnow": "Sidney wrote his Defence of Poesy to argue that poetry teaches better than history or philosophy, a landmark of English criticism.",
+          "links": [
+            {
+              "title": "Christopher Marlowe's Doctor Faustus",
+              "url": "https://www.authormasoncarter.com/2026/12/christopher-marlowes-doctor-faustus.html"
+            },
+            {
+              "title": "Edmund Spenser's Faerie Queene Quiz",
+              "url": "https://www.authormasoncarter.com/2026/12/edmund-spensers-faerie-queene-quiz-20.html"
+            },
+            {
+              "title": "Edmund Spenser Quiz: 20 MCQs",
+              "url": "https://www.authormasoncarter.com/2026/11/edmund-spenser-quiz-20-mcqs-on-poets.html"
+            }
+          ]
         },
         {
           "name": "Shakespeare and Jacobean Drama",
@@ -204,7 +289,25 @@
           ],
           "context": "Early Modern English still used thou and thee, flexible verb endings and a rapidly growing vocabulary. Shakespeare alone is credited with coining or first recording well over a thousand words and phrases.",
           "mnemonic": "Shakespeare deepened, Jonson sharpened, Webster darkened.",
-          "didYouKnow": "Without the First Folio, compiled by Shakespeare's fellow actors in 1623, about half his plays, including Macbeth and The Tempest, would likely be lost."
+          "didYouKnow": "Without the First Folio, compiled by Shakespeare's fellow actors in 1623, about half his plays, including Macbeth and The Tempest, would likely be lost.",
+          "links": [
+            {
+              "title": "Hamlet by William Shakespeare: Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/09/hamlet-by-william-shakespeare-study.html"
+            },
+            {
+              "title": "Macbeth by William Shakespeare: Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/macbeth-by-william-shakespeare-study.html"
+            },
+            {
+              "title": "William Shakespeare's The Tempest Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/william-shakespeares-tempest-quiz-20.html"
+            },
+            {
+              "title": "Sonnet 129 by Shakespeare: Analysis and Themes",
+              "url": "https://www.authormasoncarter.com/2026/11/sonnet-129-shakespeare-analysis-themes.html"
+            }
+          ]
         },
         {
           "name": "Metaphysical and Caroline Poetry",
@@ -219,7 +322,17 @@
           ],
           "context": "Sermons, devotional manuals and lyric poems shared a language of intense inward examination. Manuscript circulation among friends remained important alongside print.",
           "mnemonic": "Donne argued with love, Herbert built a temple of verse.",
-          "didYouKnow": "Donne's poems were mostly published after his death in 1633, when he was better known as a famous preacher at St Paul's."
+          "didYouKnow": "Donne's poems were mostly published after his death in 1633, when he was better known as a famous preacher at St Paul's.",
+          "links": [
+            {
+              "title": "The Sun Rising by John Donne: Summary",
+              "url": "https://www.authormasoncarter.com/2026/08/the-sun-rising-by-john-donne-summary.html"
+            },
+            {
+              "title": "Holy Sonnet by John Donne",
+              "url": "https://www.authormasoncarter.com/2026/11/holy-sonnet-xv-wilt-thou-love-god-as-he.html"
+            }
+          ]
         },
         {
           "name": "Civil War, Commonwealth and Milton",
@@ -234,7 +347,17 @@
           ],
           "context": "The collapse of censorship in the early 1640s unleashed an explosion of cheap print. Prose became a weapon, and plain, forceful argument gained prestige.",
           "mnemonic": "Pamphlets argued while the theatres stood dark.",
-          "didYouKnow": "Milton went blind in 1652 and composed Paradise Lost afterwards by dictation, published in 1667 after the Restoration."
+          "didYouKnow": "Milton went blind in 1652 and composed Paradise Lost afterwards by dictation, published in 1667 after the Restoration.",
+          "links": [
+            {
+              "title": "John Milton Quiz: 20 MCQs on Paradise Lost",
+              "url": "https://www.authormasoncarter.com/2026/11/john-milton-quiz-20-mcqs-on-paradise.html"
+            },
+            {
+              "title": "To His Coy Mistress by Andrew Marvell",
+              "url": "https://www.authormasoncarter.com/2026/11/marvells-urgent-plea-to-his-coy-mistress.html"
+            }
+          ]
         }
       ]
     }
@@ -245,6 +368,20 @@
       "startYear": 1660,
       "endYear": 1785,
       "summary": "Restoration and eighteenth century writers prized reason, order, wit and imitation of classical models. Satire, the heroic couplet, the periodical essay and the rising novel dominated. By the later decades, sensibility, the Gothic and a new interest in nature and the past began to loosen neoclassical rules.",
+      "plannedArticles": [
+        {
+          "title": "John Bunyan and Aphra Behn",
+          "note": "The Pilgrim's Progress and the first professional woman writer."
+        },
+        {
+          "title": "Pamela and Tristram Shandy: Two Ways to Write a Novel",
+          "note": "Richardson's letters beside Sterne's playful experiments."
+        },
+        {
+          "title": "The Castle of Otranto and Evelina",
+          "note": "Walpole invents the Gothic novel, Burney watches society."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Restoration",
@@ -259,7 +396,21 @@
           ],
           "context": "The Royal Society promoted a plain prose style for science, reacting against ornate writing. Standard spelling and grammar were increasingly fixed by printers and grammarians.",
           "mnemonic": "The king returned, the theatres lit up, Dryden ruled.",
-          "didYouKnow": "Milton sold the rights to Paradise Lost for ten pounds in total, a reminder of how little even great authors could earn."
+          "didYouKnow": "Milton sold the rights to Paradise Lost for ten pounds in total, a reminder of how little even great authors could earn.",
+          "links": [
+            {
+              "title": "Critical Analysis of Paradise Lost",
+              "url": "https://www.authormasoncarter.com/2026/12/critical-analysis-of-paradise-lost.html"
+            },
+            {
+              "title": "An Essay of Dramatic Poesy by John Dryden",
+              "url": "https://www.authormasoncarter.com/2026/08/an-essay-of-dramatic-poesy-by-dryden.html"
+            },
+            {
+              "title": "John Dryden Quiz: 20 MCQs",
+              "url": "https://www.authormasoncarter.com/2026/11/john-dryden-quiz-20-mcqs-on-father-of.html"
+            }
+          ]
         },
         {
           "name": "Augustan Age",
@@ -274,7 +425,25 @@
           ],
           "context": "A growing middle class read newspapers, magazines and novels in large numbers. Copyright law in 1710 began to treat authors as owners of their work.",
           "mnemonic": "Pope polished couplets while Swift sharpened irony.",
-          "didYouKnow": "The Spectator sold thousands of copies daily and claimed a readership many times larger through coffee house sharing."
+          "didYouKnow": "The Spectator sold thousands of copies daily and claimed a readership many times larger through coffee house sharing.",
+          "links": [
+            {
+              "title": "Robinson Crusoe by Daniel Defoe: Complete Guide",
+              "url": "https://www.authormasoncarter.com/2026/11/robinson-crusoe-daniel-defoe-complete.html"
+            },
+            {
+              "title": "Gulliver's Travels by Jonathan Swift",
+              "url": "https://www.authormasoncarter.com/2026/12/gullivers-travels-by-jonathan-swift.html"
+            },
+            {
+              "title": "Alexander Pope's The Rape of the Lock Quiz",
+              "url": "https://www.authormasoncarter.com/2026/12/alexander-popes-rape-of-lock-quiz-20.html"
+            },
+            {
+              "title": "Jonathan Swift: Biography and Books",
+              "url": "https://www.authormasoncarter.com/2026/12/jonathan-swift-biography-books-and.html"
+            }
+          ]
         },
         {
           "name": "Rise of the Novel and Mid-Century",
@@ -289,7 +458,21 @@
           ],
           "context": "Johnson's Dictionary, with over forty thousand entries illustrated by quotations, anchored spelling and meaning. Novelists claimed to show real life rather than romance marvels.",
           "mnemonic": "Richardson wrote letters, Fielding told stories, Johnson defined words.",
-          "didYouKnow": "Johnson wrote his Dictionary largely single handed in about eight years, while the French Academy took decades with a full committee."
+          "didYouKnow": "Johnson wrote his Dictionary largely single handed in about eight years, while the French Academy took decades with a full committee.",
+          "links": [
+            {
+              "title": "Joseph Andrews by Henry Fielding: Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/11/joseph-andrews-by-henry-fielding-study.html"
+            },
+            {
+              "title": "Rise of the Novel: Fielding to Hardy",
+              "url": "https://www.authormasoncarter.com/2026/11/rise-of-novel-course-review-fielding-to.html"
+            },
+            {
+              "title": "The English Novel Quiz: 20 MCQs on the Rise of the Novel",
+              "url": "https://www.authormasoncarter.com/2026/11/the-english-novel-quiz-20-mcqs-on-rise.html"
+            }
+          ]
         },
         {
           "name": "Age of Sensibility and Pre-Romanticism",
@@ -304,7 +487,17 @@
           ],
           "context": "Interest in ballads, folklore and medieval remains challenged classical taste. The language of feeling, tears and sympathy became a mark of moral worth.",
           "mnemonic": "Hearts softened, castles darkened, Romanticism knocked.",
-          "didYouKnow": "Thomas Percy's Reliques of Ancient English Poetry in 1765 revived the ballad and influenced poets across Europe, including the young Wordsworth and Coleridge."
+          "didYouKnow": "Thomas Percy's Reliques of Ancient English Poetry in 1765 revived the ballad and influenced poets across Europe, including the young Wordsworth and Coleridge.",
+          "links": [
+            {
+              "title": "The Man in Black by Oliver Goldsmith: Summary",
+              "url": "https://www.authormasoncarter.com/2026/07/the-man-in-black-by-goldsmith-summary.html"
+            },
+            {
+              "title": "Gothic Literature: Key Characteristics",
+              "url": "https://www.authormasoncarter.com/2026/10/gothic-literature-characteristics.html"
+            }
+          ]
         }
       ]
     },
@@ -314,6 +507,20 @@
       "startYear": 1785,
       "endYear": 1837,
       "summary": "Romantic writers turned to imagination, nature, childhood, revolution and the individual self against industrial change and rigid rules. Lyric poetry reached extraordinary heights, while the historical novel, the Gothic tale and the familiar essay flourished. The age is usually framed from Blake and the French Revolution to the accession of Victoria.",
+      "plannedArticles": [
+        {
+          "title": "Mary Wollstonecraft: A Vindication of the Rights of Woman",
+          "note": "Her argument for women's education, in simple terms."
+        },
+        {
+          "title": "Walter Scott and the Historical Novel",
+          "note": "How Waverley changed fiction across Europe."
+        },
+        {
+          "title": "William Hazlitt and the Familiar Essay",
+          "note": "The personal essay as an art form."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Blake and the Revolutionary Decade",
@@ -328,7 +535,25 @@
           ],
           "context": "Cheap print, debating societies and political unions carried new ideas to artisans and women readers. Gothic fiction turned anxiety about power and the past into popular entertainment.",
           "mnemonic": "Revolution abroad, Blake at his press, rights on the table.",
-          "didYouKnow": "Blake printed and hand coloured his books himself using a relief etching method he called illuminated printing."
+          "didYouKnow": "Blake printed and hand coloured his books himself using a relief etching method he called illuminated printing.",
+          "links": [
+            {
+              "title": "William Blake: Biography, Poems and Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/william-blake-biography-poems-and-study.html"
+            },
+            {
+              "title": "The Lamb and The Tyger by Blake: Summary and Analysis",
+              "url": "https://www.authormasoncarter.com/2026/12/the-lamb-tyger-blake-summary-analysis.html"
+            },
+            {
+              "title": "London by William Blake: Analysis",
+              "url": "https://www.authormasoncarter.com/2026/10/london-by-william-blake-analysis-quotes.html"
+            },
+            {
+              "title": "A Poison Tree by William Blake: Summary",
+              "url": "https://www.authormasoncarter.com/2026/08/a-poison-tree-by-william-blake-summary.html"
+            }
+          ]
         },
         {
           "name": "Wordsworth, Coleridge and the Lake Poets",
@@ -343,7 +568,25 @@
           ],
           "context": "Wordsworth argued that poetry should use language really used by people, challenging poetic diction. Periodicals and reviews became powerful makers and breakers of reputation.",
           "mnemonic": "Two friends walked the Lakes and changed poetry.",
-          "didYouKnow": "The first edition of Lyrical Ballads sold slowly and was published anonymously, yet it became the manifesto of English Romanticism."
+          "didYouKnow": "The first edition of Lyrical Ballads sold slowly and was published anonymously, yet it became the manifesto of English Romanticism.",
+          "links": [
+            {
+              "title": "William Wordsworth: Biography and Poems",
+              "url": "https://www.authormasoncarter.com/2026/12/william-wordsworth-biography-poems-and.html"
+            },
+            {
+              "title": "Kubla Khan by Samuel Taylor Coleridge",
+              "url": "https://www.authormasoncarter.com/2026/12/kubla-khan-samuel-taylor-coleridge.html"
+            },
+            {
+              "title": "The Rime of the Ancient Mariner by Coleridge",
+              "url": "https://www.authormasoncarter.com/2026/12/samuel-taylor-coleridges-rime-of.html"
+            },
+            {
+              "title": "I Wandered Lonely as a Cloud by Wordsworth",
+              "url": "https://www.authormasoncarter.com/2026/11/i-wandered-lonely-as-cloud-wordsworth.html"
+            }
+          ]
         },
         {
           "name": "Byron, Shelley and Keats",
@@ -358,7 +601,29 @@
           ],
           "context": "Exile in Italy and Switzerland freed these poets from some English constraints while scandal followed them. Their work spread Romanticism across Europe and America.",
           "mnemonic": "Byron blazed, Shelley soared, Keats ripened fast.",
-          "didYouKnow": "Keats trained as a surgeon before giving up medicine for poetry, and his medical knowledge colours his imagery of the body."
+          "didYouKnow": "Keats trained as a surgeon before giving up medicine for poetry, and his medical knowledge colours his imagery of the body.",
+          "links": [
+            {
+              "title": "Lord Byron: Biography, Poems and Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/lord-byron-biography-poems-and-study.html"
+            },
+            {
+              "title": "Percy Bysshe Shelley: Biography and Poems",
+              "url": "https://www.authormasoncarter.com/2026/12/percy-bysshe-shelley-biography-poems.html"
+            },
+            {
+              "title": "John Keats: Biography, Poems and Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/john-keats-biography-poems-and-study.html"
+            },
+            {
+              "title": "Ode to the West Wind by Percy Bysshe Shelley",
+              "url": "https://www.authormasoncarter.com/2026/12/ode-to-west-wind-percy-bysshe-shelley.html"
+            },
+            {
+              "title": "Ode on a Grecian Urn by John Keats: Summary",
+              "url": "https://www.authormasoncarter.com/2026/12/ode-on-grecian-urn-john-keats-summary.html"
+            }
+          ]
         },
         {
           "name": "Romantic Prose and the Novel",
@@ -373,7 +638,25 @@
           ],
           "context": "The three volume novel and circulating libraries shaped how fiction was written and read. Austen published anonymously, credited only as the author of earlier works.",
           "mnemonic": "Austen judged manners, Scott rebuilt history, Shelley made a monster.",
-          "didYouKnow": "Frankenstein began as a ghost story contest at Lake Geneva in the cold summer of 1816, alongside Byron and Percy Shelley."
+          "didYouKnow": "Frankenstein began as a ghost story contest at Lake Geneva in the cold summer of 1816, alongside Byron and Percy Shelley.",
+          "links": [
+            {
+              "title": "Pride and Prejudice by Jane Austen",
+              "url": "https://www.authormasoncarter.com/2026/12/pride-and-prejudice-by-jane-austen.html"
+            },
+            {
+              "title": "Frankenstein by Mary Shelley: Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/frankenstein-by-mary-shelley-study-guide.html"
+            },
+            {
+              "title": "Jane Austen: Biography, Novels and Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/jane-austen-biography-novels-and-study.html"
+            },
+            {
+              "title": "Mary Shelley: Biography and Frankenstein",
+              "url": "https://www.authormasoncarter.com/2026/12/mary-shelley-biography-frankenstein-and.html"
+            }
+          ]
         }
       ]
     },
@@ -383,6 +666,20 @@
       "startYear": 1837,
       "endYear": 1901,
       "summary": "Victoria's reign saw industrial cities, empire, scientific challenge and mass literacy transform literature. The novel became the dominant form, serialised in magazines and read aloud in families. Poetry wrestled with faith and doubt, while late century writers explored aestheticism, decadence and new kinds of adventure and horror.",
+      "plannedArticles": [
+        {
+          "title": "Vanity Fair and North and South",
+          "note": "Thackeray's satire beside Gaskell's industrial novel."
+        },
+        {
+          "title": "Goblin Market by Christina Rossetti",
+          "note": "Summary, symbols and the sisters at its heart."
+        },
+        {
+          "title": "Middlemarch by George Eliot: A Simple Guide",
+          "note": "The web of lives in a provincial town, made clear."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Early Victorian",
@@ -397,7 +694,21 @@
           ],
           "context": "Serial publication in monthly parts let readers follow novels for a shilling at a time. Railways carried books and magazines quickly to a national audience.",
           "mnemonic": "Dickens entertained, the Brontes blazed, serials ruled.",
-          "didYouKnow": "Charlotte, Emily and Anne Bronte first published poems as Currer, Ellis and Acton Bell, and the volume sold only two copies."
+          "didYouKnow": "Charlotte, Emily and Anne Bronte first published poems as Currer, Ellis and Acton Bell, and the volume sold only two copies.",
+          "links": [
+            {
+              "title": "Jane Eyre by Charlotte Bronte: Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/jane-eyre-by-charlotte-bronte-study.html"
+            },
+            {
+              "title": "Wuthering Heights by Emily Bronte: Complete Guide",
+              "url": "https://www.authormasoncarter.com/2026/11/wuthering-heights-emily-bronte-complete.html"
+            },
+            {
+              "title": "Charles Dickens: Biography and Novels",
+              "url": "https://www.authormasoncarter.com/2026/12/charles-dickens-biography-novels-and.html"
+            }
+          ]
         },
         {
           "name": "Mid-Victorian Realism and Poetry",
@@ -412,7 +723,25 @@
           ],
           "context": "Cheap editions, public libraries and rising literacy created a mass reading public. Review journals shaped opinion on science, religion and art.",
           "mnemonic": "Realists mapped society while poets questioned heaven.",
-          "didYouKnow": "George Eliot was the pen name of Mary Ann Evans, adopted so her work would be taken seriously and to shield her private life."
+          "didYouKnow": "George Eliot was the pen name of Mary Ann Evans, adopted so her work would be taken seriously and to shield her private life.",
+          "links": [
+            {
+              "title": "Hard Times by Charles Dickens: Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/hard-times-by-charles-dickens-study.html"
+            },
+            {
+              "title": "Ulysses by Alfred Lord Tennyson: Summary",
+              "url": "https://www.authormasoncarter.com/2026/12/ulysses-alfred-lord-tennyson-summary.html"
+            },
+            {
+              "title": "Porphyria's Lover by Robert Browning: Summary",
+              "url": "https://www.authormasoncarter.com/2026/12/porphyrias-lover-browning-summary.html"
+            },
+            {
+              "title": "The Mill on the Floss by George Eliot: Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/11/the-mill-on-floss-by-george-eliot-study.html"
+            }
+          ]
         },
         {
           "name": "Pre-Raphaelites and the Poetry of Beauty",
@@ -427,7 +756,13 @@
           ],
           "context": "Poetry and visual art influenced each other closely, with illustrated editions and decorative book design. Medievalism offered an alternative to industrial ugliness.",
           "mnemonic": "Painters who wrote, poets who designed.",
-          "didYouKnow": "Morris later founded the Kelmscott Press and printed books as works of art, including a famous illustrated Chaucer in 1896."
+          "didYouKnow": "Morris later founded the Kelmscott Press and printed books as works of art, including a famous illustrated Chaucer in 1896.",
+          "links": [
+            {
+              "title": "In the Bleak Midwinter by Christina Rossetti",
+              "url": "https://www.authormasoncarter.com/2026/07/in-bleak-midwinter-christina-rossetti.html"
+            }
+          ]
         },
         {
           "name": "Late Victorian Novel and Empire",
@@ -442,7 +777,25 @@
           ],
           "context": "The end of the three volume novel in the 1890s favoured shorter, single volume fiction. Literacy Acts and cheap reprints made reading a habit of all classes.",
           "mnemonic": "Eliot summed up, Hardy grieved, Holmes deduced.",
-          "didYouKnow": "When Conan Doyle killed Sherlock Holmes in 1893, readers protested so fiercely that he brought the detective back a decade later."
+          "didYouKnow": "When Conan Doyle killed Sherlock Holmes in 1893, readers protested so fiercely that he brought the detective back a decade later.",
+          "links": [
+            {
+              "title": "Critical Analysis of Tess of the d'Urbervilles",
+              "url": "https://www.authormasoncarter.com/2026/12/critical-analysis-of-tess-of.html"
+            },
+            {
+              "title": "Treasure Island by R. L. Stevenson: Complete Guide",
+              "url": "https://www.authormasoncarter.com/2026/11/treasure-island-r-l-stevenson-complete.html"
+            },
+            {
+              "title": "Silas Marner by George Eliot: Complete Guide",
+              "url": "https://www.authormasoncarter.com/2026/11/silas-marner-george-eliot-complete.html"
+            },
+            {
+              "title": "The Hound of the Baskervilles by Conan Doyle",
+              "url": "https://www.authormasoncarter.com/2026/12/hound-of-baskervilles-conan-doyle.html"
+            }
+          ]
         },
         {
           "name": "Aestheticism and Decadence",
@@ -457,7 +810,21 @@
           ],
           "context": "Little magazines such as The Yellow Book showcased new art and writing. Public scandal around Wilde chilled the movement but could not erase its influence.",
           "mnemonic": "Beauty first, morals later, Wilde wittiest of all.",
-          "didYouKnow": "Pater's conclusion to The Renaissance urged readers to burn with a hard, gemlike flame, a phrase that became a motto for a generation."
+          "didYouKnow": "Pater's conclusion to The Renaissance urged readers to burn with a hard, gemlike flame, a phrase that became a motto for a generation.",
+          "links": [
+            {
+              "title": "The Picture of Dorian Gray by Oscar Wilde",
+              "url": "https://www.authormasoncarter.com/2026/11/the-picture-of-dorian-gray-oscar-wilde.html"
+            },
+            {
+              "title": "The Importance of Being Earnest by Oscar Wilde",
+              "url": "https://www.authormasoncarter.com/2026/12/oscar-wildes-importance-of-being.html"
+            },
+            {
+              "title": "Oscar Wilde: Biography, Plays and Study Guide",
+              "url": "https://www.authormasoncarter.com/2026/12/oscar-wilde-biography-plays-and-study.html"
+            }
+          ]
         }
       ]
     }
@@ -468,6 +835,20 @@
       "startYear": 1901,
       "endYear": 1945,
       "summary": "Two world wars, psychoanalysis, cinema and rapid social change shattered Victorian certainties. Modernist writers broke with linear plot and regular metre to render consciousness, myth and fragmentation. Alongside them, war poets, popular novelists and the Auden generation kept other kinds of writing vigorously alive.",
+      "plannedArticles": [
+        {
+          "title": "Howards End by E. M. Forster",
+          "note": "Who shall inherit England, and what only connect means."
+        },
+        {
+          "title": "Siegfried Sassoon and War Poetry",
+          "note": "Sassoon beside Owen, anger beside pity."
+        },
+        {
+          "title": "W. H. Auden and the Thirties Poets",
+          "note": "Poetry, politics and the approach of war."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Edwardian and Georgian Writing",
@@ -482,7 +863,21 @@
           ],
           "context": "Paperback reprints and public libraries widened readership further. Writers debated whether the novel should document society or explore inner life, a quarrel Virginia Woolf later named.",
           "mnemonic": "Empire questioned, England examined, calm before war.",
-          "didYouKnow": "Conrad, born Jozef Korzeniowski in Polish Ukraine, learned English as an adult and became one of its greatest stylists."
+          "didYouKnow": "Conrad, born Jozef Korzeniowski in Polish Ukraine, learned English as an adult and became one of its greatest stylists.",
+          "links": [
+            {
+              "title": "Heart of Darkness by Joseph Conrad",
+              "url": "https://www.authormasoncarter.com/2026/11/heart-of-darkness-joseph-conrad.html"
+            },
+            {
+              "title": "E. M. Forster's A Passage to India Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/em-forsters-passage-to-india-quiz-20.html"
+            },
+            {
+              "title": "The Time Machine by H. G. Wells: Complete Guide",
+              "url": "https://www.authormasoncarter.com/2026/11/the-time-machine-h-g-wells-complete.html"
+            }
+          ]
         },
         {
           "name": "War Poetry and the Birth of Modernism",
@@ -497,7 +892,29 @@
           ],
           "context": "Little magazines and small presses published experimental work that commercial houses avoided. Censorship battles over Ulysses and other books tested the limits of print.",
           "mnemonic": "Trenches taught pity, 1922 broke the mould.",
-          "didYouKnow": "Owen was killed in action in November 1918, a week before the Armistice, and his mother received the news as church bells rang for peace."
+          "didYouKnow": "Owen was killed in action in November 1918, a week before the Armistice, and his mother received the news as church bells rang for peace.",
+          "links": [
+            {
+              "title": "Exposure by Wilfred Owen: Summary and Analysis",
+              "url": "https://www.authormasoncarter.com/2026/12/exposure-wilfred-owen-summary-analysis.html"
+            },
+            {
+              "title": "Dulce et Decorum Est by Wilfred Owen",
+              "url": "https://www.authormasoncarter.com/2026/10/dulce-et-decorum-est-by-wilfred-owen.html"
+            },
+            {
+              "title": "T. S. Eliot's The Waste Land Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/ts-eliots-waste-land-quiz-20-mcqs-on.html"
+            },
+            {
+              "title": "James Joyce's A Portrait of the Artist Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/james-joyces-portrait-of-artist-as.html"
+            },
+            {
+              "title": "Introduction to Modern Poetry",
+              "url": "https://www.authormasoncarter.com/2026/08/introduction-to-modern-poetry.html"
+            }
+          ]
         },
         {
           "name": "High Modernism",
@@ -512,7 +929,25 @@
           ],
           "context": "The Hogarth Press, run by Leonard and Virginia Woolf, published modernist writing from a hand press. Psychoanalytic ideas about the unconscious influenced narrative form.",
           "mnemonic": "Woolf flowed inward, Yeats towered, Lawrence burned.",
-          "didYouKnow": "Woolf's essay A Room of One's Own in 1929 argued that a woman writer needs money and a room of her own, and remains a feminist landmark."
+          "didYouKnow": "Woolf's essay A Room of One's Own in 1929 argued that a woman writer needs money and a room of her own, and remains a feminist landmark.",
+          "links": [
+            {
+              "title": "Virginia Woolf's Mrs Dalloway Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/virginia-woolfs-mrs-dalloway-quiz-20.html"
+            },
+            {
+              "title": "Virginia Woolf's To the Lighthouse Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/virginia-woolfs-to-lighthouse-quiz-20.html"
+            },
+            {
+              "title": "The Second Coming by W. B. Yeats: Summary",
+              "url": "https://www.authormasoncarter.com/2026/12/the-second-coming-wb-yeats-summary.html"
+            },
+            {
+              "title": "The Wild Swans at Coole by W. B. Yeats",
+              "url": "https://www.authormasoncarter.com/2026/12/the-wild-swans-at-coole-wb-yeats.html"
+            }
+          ]
         },
         {
           "name": "Thirties and the Auden Generation",
@@ -527,7 +962,8 @@
           ],
           "context": "Penguin paperbacks, launched in 1935, put serious books within everyone's reach for sixpence. Radio, film and documentary writing created new audiences and styles.",
           "mnemonic": "Auden warned, Orwell witnessed, Waugh mocked.",
-          "didYouKnow": "The poets of this generation were nicknamed MacSpaunday, a blend of MacNeice, Spender, Auden and Day Lewis coined by a rival."
+          "didYouKnow": "The poets of this generation were nicknamed MacSpaunday, a blend of MacNeice, Spender, Auden and Day Lewis coined by a rival.",
+          "links": []
         }
       ]
     },
@@ -537,6 +973,20 @@
       "startYear": 1945,
       "endYear": 1979,
       "summary": "Postwar Britain faced austerity, decolonisation, the welfare state and the bomb. Writers reacted against modernist difficulty with realism, irony and anger, while theatre and poetry were reinvented. By the 1960s and 1970s, new voices from Ireland, the Caribbean and South Asia were reshaping what English literature meant.",
+      "plannedArticles": [
+        {
+          "title": "Philip Larkin and the Movement Poets",
+          "note": "Clarity, irony and ordinary English life."
+        },
+        {
+          "title": "Harold Pinter and Doris Lessing",
+          "note": "Menace in pauses, and The Golden Notebook explained."
+        },
+        {
+          "title": "Seamus Heaney and Angela Carter",
+          "note": "Digging into Irish ground, retelling fairy tales."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Postwar Settlement",
@@ -551,7 +1001,25 @@
           ],
           "context": "The Arts Council and the BBC Third Programme supported serious writing. Decolonisation began to bring writers from former colonies to London publishing.",
           "mnemonic": "Orwell warned, Thomas sang, Godot never came.",
-          "didYouKnow": "Waiting for Godot was first performed in French in Paris in 1953, and Beckett translated his own play into English."
+          "didYouKnow": "Waiting for Godot was first performed in French in Paris in 1953, and Beckett translated his own play into English.",
+          "links": [
+            {
+              "title": "George Orwell's Animal Farm Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/george-orwells-animal-farm-quiz-20-mcqs.html"
+            },
+            {
+              "title": "George Orwell's 1984 Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/george-orwells-1984-quiz-20-mcqs-on.html"
+            },
+            {
+              "title": "Samuel Beckett's Waiting for Godot Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/samuel-becketts-waiting-for-godot-quiz.html"
+            },
+            {
+              "title": "Do Not Go Gentle into That Good Night by Dylan Thomas",
+              "url": "https://www.authormasoncarter.com/2026/08/do-not-go-gentle-into-that-good-night.html"
+            }
+          ]
         },
         {
           "name": "Movement Poets and Angry Young Men",
@@ -566,7 +1034,8 @@
           ],
           "context": "Grammar school and university expansion created new writers and readers. Kitchen sink realism brought working class homes to stage and screen.",
           "mnemonic": "Osborne shouted, Larkin shrugged, Amis laughed.",
-          "didYouKnow": "Larkin worked as a university librarian in Hull for thirty years and refused the post of Poet Laureate in 1984."
+          "didYouKnow": "Larkin worked as a university librarian in Hull for thirty years and refused the post of Poet Laureate in 1984.",
+          "links": []
         },
         {
           "name": "Sixties Experiment and New Voices",
@@ -581,7 +1050,13 @@
           ],
           "context": "The Lady Chatterley trial of 1960 ended in acquittal and loosened publishing censorship. Commonwealth literature emerged as a field as new nations produced major writers.",
           "mnemonic": "Pauses threatened, Rhys answered back, endings multiplied.",
-          "didYouKnow": "At the Lady Chatterley trial, the prosecution asked if jurors would want their wives or servants to read the book, a question that helped the defence."
+          "didYouKnow": "At the Lady Chatterley trial, the prosecution asked if jurors would want their wives or servants to read the book, a question that helped the defence.",
+          "links": [
+            {
+              "title": "Jean Rhys's Wide Sargasso Sea Quiz",
+              "url": "https://www.authormasoncarter.com/2026/11/jean-rhyss-wide-sargasso-sea-quiz-20.html"
+            }
+          ]
         },
         {
           "name": "Seventies",
@@ -596,7 +1071,8 @@
           ],
           "context": "Feminist presses and magazines, including Virago founded in 1973, recovered neglected women writers. Poetry readings and festivals built live audiences beyond the page.",
           "mnemonic": "Heaney dug, Stoppard juggled ideas, Carter bit back.",
-          "didYouKnow": "Heaney's pen name and farm upbringing shaped his famous comparison of the pen to a spade, digging with words instead of earth."
+          "didYouKnow": "Heaney's pen name and farm upbringing shaped his famous comparison of the pen to a spade, digging with words instead of earth.",
+          "links": []
         }
       ]
     },
@@ -606,6 +1082,20 @@
       "startYear": 1980,
       "endYear": null,
       "summary": "From 1980, English literature became unmistakably global, written from every continent and tradition. Postmodern play, magic realism, historical fiction and autofiction sit beside crime, fantasy and spoken word. Digital publishing, prizes and book clubs now shape careers as powerfully as reviews once did.",
+      "plannedArticles": [
+        {
+          "title": "Midnight's Children and The Remains of the Day",
+          "note": "Rushdie and Ishiguro, two ways to tell a nation's story."
+        },
+        {
+          "title": "Carol Ann Duffy and Zadie Smith",
+          "note": "Mean Time and White Teeth for new readers."
+        },
+        {
+          "title": "Hilary Mantel and Bernardine Evaristo",
+          "note": "Wolf Hall and Girl, Woman, Other, explained simply."
+        }
+      ],
       "subPeriods": [
         {
           "name": "Postmodernism and Magic Realism",
@@ -620,7 +1110,8 @@
           ],
           "context": "The Booker Prize and newspaper book pages made literary fiction a public event. Postcolonial writing moved from the margins to the centre of the canon.",
           "mnemonic": "Midnight's children rewrote the map of the novel.",
-          "didYouKnow": "Midnight's Children won the Booker Prize and was later voted the best Booker winner of the prize's first forty years in a public poll."
+          "didYouKnow": "Midnight's Children won the Booker Prize and was later voted the best Booker winner of the prize's first forty years in a public poll.",
+          "links": []
         },
         {
           "name": "New Voices of the Nineties",
@@ -635,7 +1126,8 @@
           ],
           "context": "Dialect, code switching and multilingual texture became marks of authenticity rather than barriers. Bookshops, festivals and reading groups multiplied.",
           "mnemonic": "Dialects spoke up and London changed its accent.",
-          "didYouKnow": "Duffy became the first woman Poet Laureate in 2009, in a post that had existed for over three centuries."
+          "didYouKnow": "Duffy became the first woman Poet Laureate in 2009, in a post that had existed for over three centuries.",
+          "links": []
         },
         {
           "name": "Twenty-First Century Openings",
@@ -650,7 +1142,8 @@
           ],
           "context": "Ebooks and online retail began to change how books were bought and read. Creative writing courses produced many new novelists and poets.",
           "mnemonic": "Mantel resurrected Cromwell, Mitchell nested worlds.",
-          "didYouKnow": "Mantel won the Booker Prize twice, for Wolf Hall and Bring Up the Bodies, a feat achieved by very few writers."
+          "didYouKnow": "Mantel won the Booker Prize twice, for Wolf Hall and Bring Up the Bodies, a feat achieved by very few writers.",
+          "links": []
         },
         {
           "name": "Present Day",
@@ -665,7 +1158,13 @@
           ],
           "context": "Audiobooks, podcasts and social media carry literature to listeners everywhere. Self publishing and small presses sit beside major houses, widening who can be heard.",
           "mnemonic": "Many voices, many forms, one living literature.",
-          "didYouKnow": "Girl, Woman, Other shared the Booker Prize in 2019, making Evaristo the first Black woman to win it."
+          "didYouKnow": "Girl, Woman, Other shared the Booker Prize in 2019, making Evaristo the first Black woman to win it.",
+          "links": [
+            {
+              "title": "Women as Protagonists in Contemporary Novels",
+              "url": "https://www.authormasoncarter.com/2026/09/women-as-protagonists-in-contemporary.html"
+            }
+          ]
         }
       ]
     }
