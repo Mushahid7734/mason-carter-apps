@@ -15,10 +15,6 @@
       "summary": "English literature begins with the Germanic settlers who brought an oral, alliterative poetry of heroes, exile and fate to Britain. After conversion to Christianity, monasteries preserved that verse in writing and added Latin learning, translation and chronicle. The age ends with the Norman Conquest in 1066, which pushed English out of court and government for centuries.",
       "plannedArticles": [
         {
-          "title": "Old English Literature: Key Writers and Works",
-          "note": "A simple guide to Caedmon, Bede, Beowulf, Alfred and Aelfric."
-        },
-        {
           "title": "Beowulf: Story, Themes and Key Scenes",
           "note": "A full study guide to sit beside the Beowulf quiz."
         },
@@ -41,7 +37,12 @@
           "context": "Old English was a Germanic language with strong stress, alliteration and compound words called kennings. Writing, when it came, used runes first and then the Latin alphabet brought by missionaries.",
           "mnemonic": "Settlers sang of heroes before they wrote a line.",
           "didYouKnow": "Widsith lists peoples and rulers across Europe, as if one travelling poet had visited them all, which no single lifetime could allow.",
-          "links": []
+          "links": [
+            {
+              "title": "Old English Literature: Key Writers and Works",
+              "url": "https://www.authormasoncarter.com/2026/12/old-english-literature-key-writers-and.html"
+            }
+          ]
         },
         {
           "name": "Northumbrian Golden Age",

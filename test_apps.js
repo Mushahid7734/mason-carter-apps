@@ -76,8 +76,12 @@ check("psychoanalytic has all 12 defence mechanisms", !!psycho && defence12.ever
     /defence mechanisms/i.test(k.group || ""))));
 check("psychoanalytic dream terms", !!psycho && ["manifest content","latent content","dream-work","condensation","symbolisation","secondary revision","wish fulfilment","day residue"].every(name =>
   psychoTerms.some(k => String(k.term).toLowerCase() === name)));
-check("psychoanalytic planned articles", !!psycho && (psycho.deepDives || []).some(d => /12 Defence Mechanisms/.test(d.title)) &&
-  (psycho.deepDives || []).some(d => /Dream Interpretation/.test(d.title)));
+check("psychoanalytic published articles linked", !!psycho &&
+  (psycho.suggestedReadings || []).some(r => r.title === "The 12 Defence Mechanisms Explained" &&
+    r.url === "https://www.authormasoncarter.com/2026/12/the-12-defence-mechanisms-explained.html") &&
+  (psycho.suggestedReadings || []).some(r => r.title === "Freud's Dream Interpretation: Key Terms Explained" &&
+    r.url === "https://www.authormasoncarter.com/2026/12/freuds-dream-interpretation-key-terms.html") &&
+  !(psycho.deepDives || []).some(d => /12 Defence Mechanisms|Dream Interpretation/.test(d.title)));
 const totalTerms = (theory.theories || []).reduce((n,t) => n + (t.thinkers||[]).reduce((m,th)=>m+(th.terms||[]).length,0) + (t.sharedTerms||[]).length, 0);
 const totalDives = (theory.theories || []).reduce((n,t) => n + (t.deepDives || []).length, 0);
 check("theory key terms total >= 600", totalTerms >= 600);
@@ -92,7 +96,10 @@ const lacan = psycho && (psycho.thinkers || []).find(th => /Lacan/.test(th.name)
 check("lacan comprehensive", !!lacan && lacan.terms.length >= 20 &&
   ["mirror stage","objet petit a","jouissance","sexuation","borromean knot","sinthome","anamorphosis"].every(n =>
     lacan.terms.some(k => k.term.toLowerCase().indexOf(n) !== -1)));
-check("lacan planned articles", !!psycho && psycho.deepDives.some(d => d.title === "Lacan's Mirror Stage Explained") &&
+check("lacan published and planned articles", !!psycho &&
+  psycho.suggestedReadings.some(r => r.title === "Lacan's Mirror Stage Explained" &&
+    r.url === "https://www.authormasoncarter.com/2026/12/lacans-mirror-stage-explained.html") &&
+  !psycho.deepDives.some(d => d.title === "Lacan's Mirror Stage Explained") &&
   psycho.deepDives.some(d => d.title === "Objet Petit a and the Desire of the Mother"));
 
 try {
@@ -153,7 +160,7 @@ check("movements chronological", chronological);
 let moveReadingTotal = 0, moveDiveTotal = 0;
 let moveReadingsOk = true, moveDivesOk = true;
 for (const m of movements.movements || []) {
-  if (!arr(m.suggestedReadings, 3) || m.suggestedReadings.length > 5) moveReadingsOk = false;
+  if (!arr(m.suggestedReadings, 3) || m.suggestedReadings.length > 6) moveReadingsOk = false;
   const urls = new Set();
   for (const r of m.suggestedReadings || []) {
     moveReadingTotal++;
@@ -168,7 +175,7 @@ for (const m of movements.movements || []) {
     if (!(nonEmpty(d.title) && nonEmpty(d.note)) || d.url) moveDivesOk = false;
   }
 }
-check("movements suggested readings 3 to 5, well-formed, no duplicates per movement", moveReadingsOk);
+check("movements suggested readings 3 to 6, well-formed, no duplicates per movement", moveReadingsOk);
 check("movements reading total >= 117", moveReadingTotal >= 117);
 check("movements planned articles 2 to 4 per movement, no URLs", moveDivesOk);
 check("movements planned articles total >= 78", moveDiveTotal >= 78);
@@ -438,7 +445,7 @@ for (const rel of ["theory/app.js", "movements/app.js", "history/app.js"]) {
     check(name + " escape only in reader, returns to grid",
       /Escape" && state\.view === "reader"/.test(src));
   }
-  /* Widget shells: brief intro, embedded grid with loading line, FAQ,
+  /* Widget shells: embedded grid first, then introduction, FAQ,
      credit, lazy loader with version placeholder, no launch card. */
   for (const [slug, version] of [["theory", "THEORY_VERSION"],
       ["movements", "MOVEMENTS_VERSION"], ["history", "HISTORY_VERSION"]]) {
@@ -449,9 +456,10 @@ for (const rel of ["theory/app.js", "movements/app.js", "history/app.js"]) {
       /Loading/.test(w));
     check(slug + " widget has no launch card or button",
       !/launch/i.test(w));
-    check(slug + " widget intro above grid, FAQ and credit below",
-      w.indexOf('id="' + slug + '-intro"') < w.indexOf('id="' + slug + '-app"') &&
-      w.indexOf('id="' + slug + '-app"') < w.indexOf('<details class="ac">') &&
+    check(slug + " widget grid first, intro heading FAQ and credit below",
+      w.indexOf('id="' + slug + '-app"') < w.indexOf('id="' + slug + '-intro"') &&
+      w.indexOf('id="' + slug + '-app"') < w.indexOf("<h2>") &&
+      w.indexOf('id="' + slug + '-intro"') < w.indexOf('<details class="ac">') &&
       w.indexOf('<details class="ac">') < w.indexOf('id="' + slug + '-credit"'));
     check(slug + " widget lazy loader with version placeholder",
       new RegExp("var " + version + ' = "main"').test(w) &&
