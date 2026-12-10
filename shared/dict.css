@@ -121,7 +121,7 @@
   .mdict-launch-btn.mdict-launch-loading::after{animation:none}
   .mdict-app button{transition:none}
 }
-.mdict-app.mdict-app-closed{display:none}
+.mdict-app.mdict-app-closed{display:none!important}
 .mdict-app.mdict-overlay{
   position:fixed;inset:0;z-index:2147483000;max-width:none;border-radius:0;border:0;
   overflow:hidden;background:var(--paper);padding:10px 22px 12px;
