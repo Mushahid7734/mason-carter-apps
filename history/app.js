@@ -435,6 +435,8 @@
   /* ---------- view changes ---------- */
 
   function openReader(entry, list) {
+    liftOverlay();
+    app.classList.add("mcapp-open");
     if (!entry) return;
     if (state.view === "home") state.homeScroll = els.main.scrollTop;
     state.selected = entry;
@@ -648,6 +650,9 @@
      stacking context below the site top bar. Restored on close. */
   var appPlaceholder = null;
   function liftOverlay() {
+    app.style.position = "fixed";
+    app.style.inset = "0";
+    app.style.zIndex = "2147483000";
     if (app.parentNode !== document.body) {
       if (!appPlaceholder) {
         appPlaceholder = document.createComment("mcapp-overlay-home");

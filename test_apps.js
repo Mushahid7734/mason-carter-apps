@@ -395,6 +395,21 @@ for (const rel of ["theory/app.js", "movements/app.js", "history/app.js"]) {
     !/els\.readerClose\.addEventListener\("click", close\)/.test(movementsSrc));
   check("history reader X returns home",
     /els\.readerClose\.addEventListener\("click", goBack\)/.test(historySrc));
+  check("history reader X never closes app",
+    !/els\.readerClose\.addEventListener\("click", close\)/.test(historySrc) &&
+    !/els\.readerClose\.addEventListener\("click", function \(\) \{ close/.test(historySrc));
+  check("history grid X closes app",
+    /els\.close\.addEventListener\("click", function \(\) \{ close\(\); \}\)/.test(historySrc));
+  check("history overlay lifted with inline fixed top layer",
+    /function liftOverlay\(\) \{[\s\S]{0,300}app\.style\.position = "fixed"/.test(historySrc) &&
+    /app\.style\.zIndex = "2147483000"/.test(historySrc) &&
+    /document\.body\.appendChild\(app\)/.test(historySrc));
+  check("history launch and reader both lift overlay",
+    /function launch\(\) \{[\s\S]{0,200}liftOverlay\(\);/.test(historySrc) &&
+    /function openReader\(entry, list\) \{\s*liftOverlay\(\);/.test(historySrc));
+  check("history overlay classes match theory",
+    /app\.classList\.add\("mcapp-scope", "mcapp-overlay"\)/.test(historySrc) &&
+    /app\.classList\.add\("mcapp-scope", "mcapp-overlay"\)/.test(theorySrc));
   for (const [name, src] of [["theory", theorySrc], ["movements", movementsSrc], ["history", historySrc]]) {
     check(name + " escape reader to grid, grid closes app",
       /Escape"[\s\S]{0,220}state\.view === "reader"[\s\S]{0,120}close\(\)/.test(src));

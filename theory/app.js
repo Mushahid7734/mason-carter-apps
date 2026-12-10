@@ -657,6 +657,8 @@
   /* ---------- navigation ---------- */
 
   function openReader(theory) {
+    liftOverlay();
+    app.classList.add("mcapp-open");
     if (!theory) return;
     if (state.view === "home") state.savedHomeScroll = main.scrollTop;
     state.originName = theory.name;
@@ -785,6 +787,9 @@
      stacking context below the site top bar. Restored on close. */
   var appPlaceholder = null;
   function liftOverlay() {
+    app.style.position = "fixed";
+    app.style.inset = "0";
+    app.style.zIndex = "2147483000";
     if (app.parentNode !== document.body) {
       if (!appPlaceholder) {
         appPlaceholder = document.createComment("mcapp-overlay-home");

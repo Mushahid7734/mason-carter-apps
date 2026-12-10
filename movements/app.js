@@ -595,6 +595,8 @@
   }
 
   function openReader(movement, list, savedScroll) {
+    liftOverlay();
+    app.classList.add("mcapp-open");
     if (!movement) return;
     if (savedScroll != null) state.homeScroll = savedScroll;
     else if (state.view === "home") state.homeScroll = els.main.scrollTop;
@@ -699,6 +701,9 @@
      stacking context below the site top bar. Restored on close. */
   var appPlaceholder = null;
   function liftOverlay() {
+    app.style.position = "fixed";
+    app.style.inset = "0";
+    app.style.zIndex = "2147483000";
     if (app.parentNode !== document.body) {
       if (!appPlaceholder) {
         appPlaceholder = document.createComment("mcapp-overlay-home");
