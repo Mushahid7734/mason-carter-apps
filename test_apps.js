@@ -318,6 +318,25 @@ try {
   check("history search by writer", hits.length > 0);
 } catch (e) { check("history helpers load (" + e.message + ")", false); }
 
+/* ---------- Calm reading layout (CSS assertions) ---------- */
+try {
+  const css = fs.readFileSync(path.join(ROOT, "shared/apps.css"), "utf8");
+  const mobile = css.slice(css.indexOf("@media (max-width:760px)"));
+  check("css no gradients", !/linear-gradient|radial-gradient/.test(css));
+  check("css base font at least 17px", /\.mcapp-scope\{[^}]*font-size:17px/.test(css));
+  check("css desktop reading measure 800px", /\.mcapp-card\{max-width:800px/.test(css));
+  check("css mobile detail full width padding 18px",
+    /\.mcapp-detail\{padding:6px 18px 36px\}/.test(mobile));
+  check("css mobile card 17.5px and 1.7 line height",
+    /\.mcapp-card\{max-width:none; font-size:17\.5px; line-height:1\.7\}/.test(mobile));
+  check("css mobile reading hides chips and timeline",
+    /mcapp-show-detail\) \.mcapp-chips/.test(mobile) &&
+    /mcapp-show-detail\) \.mcapp-timeline/.test(mobile));
+  check("css chips single scrolling row", /\.mcapp-chips\{display:flex; flex-wrap:nowrap/.test(css));
+  check("css term rows are dividers not cards",
+    /\.mcapp-def\{border:none; border-top:1px solid/.test(css));
+} catch (e) { check("css assertions load (" + e.message + ")", false); }
+
 console.log(passed + " passed, " + failed + " failed");
 console.log("Counts: theory " + (theory.theories || []).length +
   ", movements " + (movements.movements || []).length +
