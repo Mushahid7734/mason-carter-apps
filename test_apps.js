@@ -25,7 +25,7 @@ function arr(v, min) {
 const theory = loadJson("theory/data.json");
 check("theory _meta credit", theory._meta && /Mason Carter \| Author \(authormasoncarter\.com\)/.test(theory._meta.credit || ""));
 check("theory _meta licence", theory._meta && nonEmpty(theory._meta.license));
-check("theory count >= 24", arr(theory.theories, 24));
+check("theory count >= 36", arr(theory.theories, 36));
 check("theory families listed", arr(theory.families, 5));
 const theoryNames = new Set();
 let theoryFields = true, theoryDupes = false;
@@ -42,10 +42,41 @@ for (const t of theory.theories || []) {
   for (const k of t.keyThinkers || []) {
     if (!(nonEmpty(k.name) && nonEmpty(k.work) && k.year)) theoryFields = false;
   }
+  if (!arr(t.keyTerms, 5) || !arr(t.keyConcepts, 4) || !arr(t.suggestedReadings, 3)) theoryFields = false;
+  for (const k of t.keyTerms || []) {
+    if (!(nonEmpty(k.term) && nonEmpty(k.definition))) theoryFields = false;
+  }
+  for (const c of t.keyConcepts || []) {
+    if (!(nonEmpty(c.concept) && nonEmpty(c.explanation))) theoryFields = false;
+  }
+  for (const r of t.suggestedReadings || []) {
+    if (!(nonEmpty(r.title) && /^https:\/\/www\.authormasoncarter\.com\//.test(r.url || ""))) theoryFields = false;
+  }
   if ((theory.families || []).indexOf(t.family) === -1) theoryFields = false;
 }
 check("theory required fields", theoryFields);
 check("theory no duplicates", !theoryDupes);
+
+try {
+  const sitemap = fs.readFileSync("/home/hatch/workspace/vocab-grammar/SITEMAP_INDEX.md", "utf8");
+  const allowedPages = [
+    "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html",
+    "https://www.authormasoncarter.com/p/literary-movements.html",
+    "https://www.authormasoncarter.com/p/history-of-english-literature.html",
+    "https://www.authormasoncarter.com/p/class-with-mason-school-of-literary.html"
+  ];
+  let slugsOk = true;
+  for (const t of theory.theories || []) {
+    for (const r of t.suggestedReadings || []) {
+      if (allowedPages.indexOf(r.url) !== -1) continue;
+      const slug = r.url.replace("https://www.authormasoncarter.com/", "").replace(/\.html$/, "");
+      if (sitemap.indexOf("- " + slug) === -1) slugsOk = false;
+    }
+  }
+  check("theory suggested readings in sitemap index", slugsOk);
+} catch (e) { check("theory suggested readings sitemap read (" + e.message + ")", false); }
+check("theory app has no dictionary term links",
+  fs.readFileSync(path.join(ROOT, "theory/app.js"), "utf8").indexOf("essential-dictionary") === -1);
 
 /* ---------- Movements ---------- */
 const movements = loadJson("movements/data.json");

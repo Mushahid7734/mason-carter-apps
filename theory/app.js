@@ -10,7 +10,6 @@
   var VERSION = (typeof window !== "undefined" && window.THEORY_VERSION) || "main";
   var BASE = "https://cdn.jsdelivr.net/gh/Mushahid7734/mason-carter-apps@" + VERSION + "/";
   var FAV_KEY = "theory-favourites";
-  var DICTIONARY_URL = "https://www.authormasoncarter.com/2026/08/the-essential-dictionary-of-literary_01306304483.html";
   var FALLBACK_CREDIT = "Critical Literary Theory by Mason Carter | Author (authormasoncarter.com)";
 
   /* ---------- pure helpers (also used by the Node tests) ---------- */
@@ -65,7 +64,13 @@
     }
     var terms = entry.keyTerms || [];
     for (i = 0; i < terms.length; i++) {
-      if (normalise(terms[i]).indexOf(q) !== -1) return 58;
+      if (normalise(terms[i].term).indexOf(q) !== -1) return 58;
+      if (normalise(terms[i].definition).indexOf(q) !== -1) return 50;
+    }
+    var concepts = entry.keyConcepts || [];
+    for (i = 0; i < concepts.length; i++) {
+      if (normalise(concepts[i].concept).indexOf(q) !== -1) return 57;
+      if (normalise(concepts[i].explanation).indexOf(q) !== -1) return 48;
     }
     if (q.length >= 4) {
       for (i = 0; i < words.length; i++) {
@@ -327,18 +332,24 @@
     card.appendChild(thinkerList);
 
     section(card, "Key terms");
-    var tags = el("div", "mcapp-tags");
+    var termList = el("div", "mcapp-defs");
     (theory.keyTerms || []).forEach(function (term) {
-      var tag = el("a", "mcapp-tag", term);
-      tag.href = DICTIONARY_URL;
-      tag.target = "_blank";
-      tag.rel = "noopener";
-      tag.title = "Look up " + term + " in The Literary Dictionary";
-      tags.appendChild(tag);
+      var row = el("details", "mcapp-def");
+      row.appendChild(el("summary", null, term.term));
+      row.appendChild(el("p", null, term.definition));
+      termList.appendChild(row);
     });
-    card.appendChild(tags);
-    card.appendChild(el("p", null,
-      "Key terms open The Literary Dictionary, where each is defined with an example."));
+    card.appendChild(termList);
+
+    section(card, "Key concepts");
+    var conceptList = el("div", "mcapp-defs");
+    (theory.keyConcepts || []).forEach(function (concept) {
+      var row = el("details", "mcapp-def");
+      row.appendChild(el("summary", null, concept.concept));
+      row.appendChild(el("p", null, concept.explanation));
+      conceptList.appendChild(row);
+    });
+    card.appendChild(conceptList);
 
     section(card, "Strengths");
     bulletList(card, theory.strengths);
@@ -361,6 +372,19 @@
       ex.appendChild(exTitle);
       ex.appendChild(document.createTextNode(theory.workedExample.reading));
       card.appendChild(ex);
+    }
+
+    if (theory.suggestedReadings && theory.suggestedReadings.length) {
+      section(card, "Suggested readings on this site");
+      var readList = el("ul", "mcapp-readings");
+      theory.suggestedReadings.forEach(function (reading) {
+        var li = el("li");
+        var link = el("a", null, reading.title);
+        link.href = reading.url;
+        li.appendChild(link);
+        readList.appendChild(li);
+      });
+      card.appendChild(readList);
     }
 
     var actions = el("div", "mcapp-actions");

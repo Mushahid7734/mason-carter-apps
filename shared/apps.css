@@ -140,3 +140,8 @@ a.mcapp-tag:hover{border-color:var(--mc-accent)}
   .mcapp-overlay{position:static; overflow:visible}
   .mcapp-detail{overflow:visible}
 }
+.mcapp-scope .mcapp-defs{display:grid;gap:8px;margin:0 0 14px}
+.mcapp-scope .mcapp-def{border:1px solid #dcd0b8;border-radius:10px;background:#fffdf6;padding:10px 14px}
+.mcapp-scope .mcapp-def summary{cursor:pointer;font-weight:700;color:#263238}
+.mcapp-scope .mcapp-def p{margin:8px 0 2px;line-height:1.55}
+.mcapp-scope .mcapp-readings{line-height:1.7;margin:0 0 14px;padding-left:20px}

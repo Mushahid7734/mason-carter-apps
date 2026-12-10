@@ -15,11 +15,12 @@ carries the backlink with it.
 
 ## The apps
 
-- **Critical Literary Theory** (`theory/`) - 24 or more critical approaches,
-  from Formalism and New Criticism to Ecocriticism, Affect Theory and
-  Postcritique. Each entry gives core questions, key thinkers with works and
-  years, key terms, strengths, limitations, a step by step method, a worked
-  example on a named literary work, and an exam tip.
+- **Critical Literary Theory** (`theory/`) - 40 critical approaches,
+  from Formalism and New Criticism to Deconstruction, Anarchism, Social
+  Ecology, Libertarian Municipalism, Ecocriticism and Postcritique. Each
+  entry gives core questions, key thinkers with works and years, key terms
+  defined in the app, key concepts, strengths, limitations, a step by step
+  method, a worked example, an exam tip and suggested readings on this site.
   Live at https://www.authormasoncarter.com/p/critical-literary-theory.html
 - **Literary Movements** (`movements/`) - 36 or more movements on a
   chronological timeline, from Classical Antiquity and Medieval Allegory to
