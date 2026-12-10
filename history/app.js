@@ -168,7 +168,7 @@
         '<input type="search" class="mcapp-search" id="history-search" ' +
           'placeholder="Search writers, works, periods or ages" aria-label="Search the history">' +
         '<button type="button" class="mcapp-round-btn mcapp-close" id="history-close" ' +
-          'aria-label="Close" title="Close">×</button>' +
+          'aria-label="Close the app" title="Close the app">×</button>' +
       "</div>" +
     "</div>" +
     '<div class="mcapp-main" id="history-main">' +
@@ -188,13 +188,13 @@
           '<span class="mcapp-reader-brand">History of English Literature</span>' +
           '<div class="mcapp-reader-actions">' +
             '<button type="button" class="mcapp-round-btn" id="history-back" ' +
-              'aria-label="Back to periods" title="Back to periods">←</button>' +
+              'aria-label="Back to cards" title="Back to cards">←</button>' +
             '<button type="button" class="mcapp-round-btn" id="history-fav" ' +
               'aria-label="Add to favourites" title="Add to favourites" aria-pressed="false">☆</button>' +
             '<button type="button" class="mcapp-round-btn" id="history-copy" ' +
               'aria-label="Copy summary" title="Copy summary">⧉</button>' +
             '<button type="button" class="mcapp-round-btn mcapp-close" id="history-reader-close" ' +
-              'aria-label="Close" title="Close">×</button>' +
+              'aria-label="Back to cards" title="Back to cards">×</button>' +
           "</div>" +
         "</div>" +
         '<article class="mcapp-card mcapp-reader-body" id="history-reader-article"></article>' +
@@ -556,7 +556,8 @@
   /* ---------- events ---------- */
 
   els.close.addEventListener("click", function () { close(); });
-  els.readerClose.addEventListener("click", function () { close(); });
+  /* Reader X returns to the card grid; only the grid X closes the app. */
+  els.readerClose.addEventListener("click", goBack);
   els.back.addEventListener("click", goBack);
   els.fav.addEventListener("click", toggleFavourite);
   els.copy.addEventListener("click", copySummary);
@@ -641,8 +642,30 @@
 
   /* ---------- launch / close (session is preserved) ---------- */
 
+
+  /* Lift the overlay to <body> while open so no Blogger theme
+     ancestor (header, icon rail, post wrapper) can trap it in a
+     stacking context below the site top bar. Restored on close. */
+  var appPlaceholder = null;
+  function liftOverlay() {
+    if (app.parentNode !== document.body) {
+      if (!appPlaceholder) {
+        appPlaceholder = document.createComment("mcapp-overlay-home");
+      }
+      if (app.parentNode) app.parentNode.insertBefore(appPlaceholder, app);
+      document.body.appendChild(app);
+    }
+  }
+  function restoreOverlay() {
+    if (appPlaceholder && appPlaceholder.parentNode) {
+      appPlaceholder.parentNode.insertBefore(app, appPlaceholder);
+      appPlaceholder.parentNode.removeChild(appPlaceholder);
+    }
+  }
+
   function launch() {
     state.launched = true;
+    liftOverlay();
     app.classList.add("mcapp-open");
     document.body.classList.add("mcapp-locked");
     if (window.__historySetLaunchLoading) window.__historySetLaunchLoading(false);
@@ -652,6 +675,7 @@
     state.launched = false;
     app.classList.remove("mcapp-open");
     document.body.classList.remove("mcapp-locked");
+    restoreOverlay();
   }
 
   window.HistoryApp = {

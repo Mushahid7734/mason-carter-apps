@@ -344,6 +344,8 @@ try {
   check("css mobile reader full width 20px padding",
     /\.mcapp-card\{max-width:none; padding:26px 20px 14px/.test(mobile));
   check("css reader head sticky", /\.mcapp-reader-head\{position:sticky/.test(css));
+  check("css overlay above site top bar",
+    /\.mcapp-overlay\{position:fixed; inset:0; z-index:2147483000/.test(css));
   check("css callout dashed border",
     /\.mcapp-hook,\.mcapp-callout\{border:1\.5px dashed/.test(css));
   check("css pager pills and counter",
@@ -372,6 +374,31 @@ for (const rel of ["theory/app.js", "movements/app.js", "history/app.js"]) {
   check(rel + " no old panes layout", !/mcapp-panes|mcapp-list|mcapp-detail/.test(src));
   check(rel + " escape and arrow keys",
     /Escape/.test(src) && /ArrowLeft/.test(src) && /ArrowRight/.test(src));
+  check(rel + " grid X closes app, reader X back to cards",
+    /Close the app/.test(src) && /Back to cards/.test(src) &&
+    !/aria-label="Close"/.test(src) && !/aria-label", "Close"/.test(src));
+  check(rel + " overlay lifted to body above theme chrome",
+    /function liftOverlay/.test(src) &&
+    /document\.body\.appendChild\(app\)/.test(src) &&
+    /function restoreOverlay/.test(src));
+}
+/* Reader X handlers return to the grid in each app, never close it;
+   Escape in the reader returns to the grid, on the grid closes. */
+{
+  const theorySrc = fs.readFileSync(path.join(ROOT, "theory/app.js"), "utf8");
+  const movementsSrc = fs.readFileSync(path.join(ROOT, "movements/app.js"), "utf8");
+  const historySrc = fs.readFileSync(path.join(ROOT, "history/app.js"), "utf8");
+  check("theory reader X returns home",
+    /readerCloseBtn\.addEventListener\("click", function \(\) \{ returnHome\(true\); \}\)/.test(theorySrc));
+  check("movements reader X returns home",
+    /els\.readerClose\.addEventListener\("click", function \(\) \{ showHome\(true\); \}\)/.test(movementsSrc) &&
+    !/els\.readerClose\.addEventListener\("click", close\)/.test(movementsSrc));
+  check("history reader X returns home",
+    /els\.readerClose\.addEventListener\("click", goBack\)/.test(historySrc));
+  for (const [name, src] of [["theory", theorySrc], ["movements", movementsSrc], ["history", historySrc]]) {
+    check(name + " escape reader to grid, grid closes app",
+      /Escape"[\s\S]{0,220}state\.view === "reader"[\s\S]{0,120}close\(\)/.test(src));
+  }
 }
 
 console.log(passed + " passed, " + failed + " failed");

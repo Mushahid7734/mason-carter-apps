@@ -224,8 +224,8 @@
   search.setAttribute("aria-label", "Search theories, thinkers and key terms");
   var closeBtn = el("button", "mcapp-round-btn mcapp-close", "×");
   closeBtn.type = "button";
-  closeBtn.setAttribute("aria-label", "Close");
-  closeBtn.title = "Close";
+  closeBtn.setAttribute("aria-label", "Close the app");
+  closeBtn.title = "Close the app";
   headActions.appendChild(search);
   headActions.appendChild(closeBtn);
   head.appendChild(brand);
@@ -271,8 +271,8 @@
   copyBtn.title = "Copy summary";
   var readerCloseBtn = el("button", "mcapp-round-btn mcapp-close", "×");
   readerCloseBtn.type = "button";
-  readerCloseBtn.setAttribute("aria-label", "Close");
-  readerCloseBtn.title = "Close";
+  readerCloseBtn.setAttribute("aria-label", "Back to cards");
+  readerCloseBtn.title = "Back to cards";
   readerActions.appendChild(backBtn);
   readerActions.appendChild(favBtn);
   readerActions.appendChild(copyBtn);
@@ -780,6 +780,26 @@
 
   /* ---------- open and close ---------- */
 
+  /* Lift the overlay to <body> while open so no Blogger theme
+     ancestor (header, icon rail, post wrapper) can trap it in a
+     stacking context below the site top bar. Restored on close. */
+  var appPlaceholder = null;
+  function liftOverlay() {
+    if (app.parentNode !== document.body) {
+      if (!appPlaceholder) {
+        appPlaceholder = document.createComment("mcapp-overlay-home");
+      }
+      if (app.parentNode) app.parentNode.insertBefore(appPlaceholder, app);
+      document.body.appendChild(app);
+    }
+  }
+  function restoreOverlay() {
+    if (appPlaceholder && appPlaceholder.parentNode) {
+      appPlaceholder.parentNode.insertBefore(app, appPlaceholder);
+      appPlaceholder.parentNode.removeChild(appPlaceholder);
+    }
+  }
+
   function launch() {
     if (!state.ready) {
       window.__theoryLaunchQueued = true;
@@ -789,6 +809,7 @@
       return;
     }
     state.open = true;
+    liftOverlay();
     app.classList.add("mcapp-open");
     document.body.classList.add("mcapp-locked");
     if (typeof window.__theorySetLaunchLoading === "function") {
@@ -803,6 +824,7 @@
     state.open = false;
     app.classList.remove("mcapp-open");
     document.body.classList.remove("mcapp-locked");
+    restoreOverlay();
   }
 
   closeBtn.addEventListener("click", close);

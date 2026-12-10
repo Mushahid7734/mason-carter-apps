@@ -16,8 +16,11 @@
 .mcapp-scope *,.mcapp-scope *::before,.mcapp-scope *::after{box-sizing:border-box}
 
 /* Overlay: full viewport inside the browser window, never the
-   Fullscreen API. Cream ground edge to edge. */
-.mcapp-overlay{position:fixed; inset:0; z-index:99990; display:none;
+   Fullscreen API. Cream ground edge to edge. The very high z-index
+   keeps the app and its reader above the Blogger theme top bar and
+   icon rail; app.js also lifts the overlay node to <body> on launch
+   so no theme ancestor stacking context can trap it below them. */
+.mcapp-overlay{position:fixed; inset:0; z-index:2147483000; display:none;
   background:var(--mc-ground); overflow:hidden}
 .mcapp-overlay.mcapp-open{display:flex; flex-direction:column}
 body.mcapp-locked{overflow:hidden}
@@ -143,7 +146,7 @@ body.mcapp-locked{overflow:hidden}
 
 /* Reader: replaces the grid on the same cream ground. Sticky header,
    centred reading column, generous type. */
-.mcapp-reader-head{position:sticky; top:0; z-index:5; display:flex;
+.mcapp-reader-head{position:sticky; top:0; z-index:10; display:flex;
   align-items:center; gap:12px; padding:10px 20px;
   background:var(--mc-ground); border-bottom:1px solid var(--mc-line-warm)}
 .mcapp-reader-brand{font-size:15px; font-weight:700; color:var(--mc-ink);
