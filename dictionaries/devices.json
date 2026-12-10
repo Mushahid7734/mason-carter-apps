@@ -1,0 +1,3509 @@
+{
+ "_meta": {
+  "title": "500 Poetic Devices",
+  "credit": "Mason Carter | Author",
+  "url": "https://www.authormasoncarter.com"
+ },
+ "entries": [
+  {
+   "name": "Metaphor",
+   "category": "Comparison",
+   "definition": "A direct comparison stating one thing is another, transferring qualities without “like” or “as.”",
+   "usage": "Fuse two ideas into one powerful image; make the abstract concrete.",
+   "example": "“All the world’s a stage, / And all the men and women merely players.” — Shakespeare"
+  },
+  {
+   "name": "Extended metaphor",
+   "category": "Comparison",
+   "definition": "A metaphor sustained across multiple lines, stanzas, or an entire poem.",
+   "usage": "Develop a complex web of associations while keeping the central image consistent.",
+   "example": "Dickinson’s “Hope is the thing with feathers” carries the bird image through the whole poem."
+  },
+  {
+   "name": "Implied metaphor",
+   "category": "Comparison",
+   "definition": "A metaphor that does not explicitly state the comparison; the reader infers the link.",
+   "usage": "Create subtlety and invite active interpretation.",
+   "example": "“He barked orders at the team” implies the person is like a dog."
+  },
+  {
+   "name": "Explicit metaphor",
+   "category": "Comparison",
+   "definition": "A metaphor that clearly names both the tenor and the vehicle.",
+   "usage": "When clarity and force matter more than subtlety.",
+   "example": "“Her eyes were diamonds.”"
+  },
+  {
+   "name": "Dead metaphor",
+   "category": "Comparison",
+   "definition": "A metaphor so common it has lost figurative force and is treated as ordinary language.",
+   "usage": "Avoid overuse; revive by twisting unexpectedly.",
+   "example": "“The leg of the table”; “time is running out.”"
+  },
+  {
+   "name": "Mixed metaphor",
+   "category": "Comparison",
+   "definition": "Combining two or more incompatible metaphors in one expression, often comic.",
+   "usage": "Usually a fault; can be deliberate for humor or surreal effect.",
+   "example": "“We’ll burn that bridge when we come to it.”"
+  },
+  {
+   "name": "Conceit",
+   "category": "Comparison",
+   "definition": "An elaborate, surprising metaphor drawing a striking parallel between dissimilar things.",
+   "usage": "Intellectual display and wit; common in metaphysical poetry.",
+   "example": "Donne’s compasses conceit in “A Valediction: Forbidding Mourning.”"
+  },
+  {
+   "name": "Petrarchan conceit",
+   "category": "Comparison",
+   "definition": "A hyperbolic comparison typical of Petrarchan love poetry, idealizing the beloved.",
+   "usage": "Evoke or parody the courtly-love tradition.",
+   "example": "Comparing the beloved’s eyes to the sun or lips to cherries."
+  },
+  {
+   "name": "Metaphysical conceit",
+   "category": "Comparison",
+   "definition": "A complex, ingenious comparison between very unlike things, characteristic of the Metaphysical poets.",
+   "usage": "Surprise the reader into new insight; blend emotion with logic.",
+   "example": "Donne’s “The Flea” uses a flea as conceit for physical union."
+  },
+  {
+   "name": "Simile",
+   "category": "Comparison",
+   "definition": "A comparison using “like,” “as,” or “than” between unlike things.",
+   "usage": "Make descriptions vivid while keeping the two things distinct.",
+   "example": "“My love is like a red, red rose / That’s newly sprung in June.” — Burns"
+  },
+  {
+   "name": "Extended simile",
+   "category": "Comparison",
+   "definition": "A simile developed at length, sometimes approaching an epic simile.",
+   "usage": "Enrich narrative or reflective passages with layered imagery.",
+   "example": "Homer’s extended comparisons of warriors to natural forces."
+  },
+  {
+   "name": "Personification",
+   "category": "Figurative Language",
+   "definition": "Giving human qualities, actions, or emotions to non-human entities or abstractions.",
+   "usage": "Animate the inanimate; create emotional connection.",
+   "example": "“Because I could not stop for Death – / He kindly stopped for me.” — Dickinson"
+  },
+  {
+   "name": "Anthropomorphism",
+   "category": "Figurative Language",
+   "definition": "Attributing human form, behavior, or psychology to animals or deities.",
+   "usage": "In fable, myth, or children’s verse to make characters relatable.",
+   "example": "Aesop’s talking animals; gods in classical epic."
+  },
+  {
+   "name": "Apostrophe",
+   "category": "Figurative Language",
+   "definition": "Direct address to an absent person, abstract idea, or inanimate object as if it could respond.",
+   "usage": "Heighten emotion, create intimacy, or dramatize thought.",
+   "example": "“O wild West Wind, thou breath of Autumn’s being…” — Shelley"
+  },
+  {
+   "name": "Hyperbole",
+   "category": "Exaggeration & Understatement",
+   "definition": "Deliberate exaggeration for emphasis, humor, or emotional intensity.",
+   "usage": "Amplify feeling or create comic effect.",
+   "example": "“I’ve told you a million times.”"
+  },
+  {
+   "name": "Understatement",
+   "category": "Exaggeration & Understatement",
+   "definition": "Presenting something as less important or severe than it is, often for ironic effect.",
+   "usage": "Create dry humor, stoicism, or quiet intensity.",
+   "example": "After a disaster: “It’s a bit of a mess.”"
+  },
+  {
+   "name": "Litotes",
+   "category": "Exaggeration & Understatement",
+   "definition": "Understatement by negating the opposite (e.g., “not bad” for “good”).",
+   "usage": "Subtle praise or irony; common in classical styles.",
+   "example": "“He’s no fool.”"
+  },
+  {
+   "name": "Meiosis",
+   "category": "Exaggeration & Understatement",
+   "definition": "A form of understatement that deliberately diminishes importance.",
+   "usage": "Ironic or modest tone.",
+   "example": "Calling a serious wound “just a scratch.”"
+  },
+  {
+   "name": "Irony",
+   "category": "Irony",
+   "definition": "A discrepancy between appearance and reality, expectation and outcome, or statement and meaning.",
+   "usage": "Reveal deeper truth, create tension, or critique.",
+   "example": "Saying “What lovely weather” during a storm."
+  },
+  {
+   "name": "Verbal irony",
+   "category": "Irony",
+   "definition": "Saying the opposite of what one means, often with a tone that signals true intent.",
+   "usage": "Sarcasm, wit, or gentle mockery.",
+   "example": "“Nice job” after an obvious mistake."
+  },
+  {
+   "name": "Situational irony",
+   "category": "Irony",
+   "definition": "When the outcome of a situation is the reverse of what was expected.",
+   "usage": "Highlight unpredictability or the gap between plan and result.",
+   "example": "A fire station burns down."
+  },
+  {
+   "name": "Dramatic irony",
+   "category": "Irony",
+   "definition": "When the audience knows something a character does not.",
+   "usage": "Build suspense or tragic pathos.",
+   "example": "In Oedipus Rex the audience knows Oedipus’s parentage before he does."
+  },
+  {
+   "name": "Cosmic irony",
+   "category": "Irony",
+   "definition": "The suggestion that fate or the universe is indifferent or hostile to human hopes.",
+   "usage": "Philosophical or tragic tone.",
+   "example": "A character strives for good only to be crushed by chance."
+  },
+  {
+   "name": "Structural irony",
+   "category": "Irony",
+   "definition": "Irony built into the overall design of a work, often via an unreliable narrator.",
+   "usage": "Sustain ambiguity or critique across a whole poem.",
+   "example": "A poem that appears to celebrate progress while its structure undermines that claim."
+  },
+  {
+   "name": "Paradox",
+   "category": "Paradox & Contrast",
+   "definition": "A seemingly self-contradictory statement that reveals a deeper truth.",
+   "usage": "Challenge assumptions; compress complex ideas.",
+   "example": "“The child is father of the man.” — Wordsworth"
+  },
+  {
+   "name": "Oxymoron",
+   "category": "Paradox & Contrast",
+   "definition": "A compressed paradox joining two contradictory terms in a single phrase.",
+   "usage": "Create tension, highlight complexity, or surprise.",
+   "example": "“Deafening silence”; “bitter sweet.”"
+  },
+  {
+   "name": "Antithesis",
+   "category": "Paradox & Contrast",
+   "definition": "Juxtaposition of contrasting ideas in balanced or parallel structures.",
+   "usage": "Clarify opposition; create memorable phrasing.",
+   "example": "“It was the best of times, it was the worst of times.” — Dickens"
+  },
+  {
+   "name": "Synesthesia",
+   "category": "Imagery",
+   "definition": "Describing one sense in terms of another (e.g., a “loud” color).",
+   "usage": "Enrich sensory texture and blur conventional boundaries.",
+   "example": "“The scent of the rose was a soft velvet.”"
+  },
+  {
+   "name": "Metonymy",
+   "category": "Substitution",
+   "definition": "Substituting the name of something closely associated for the thing itself.",
+   "usage": "Economy and vividness; evoke larger ideas through concrete tokens.",
+   "example": "“The crown” for monarchy; “the pen is mightier than the sword.”"
+  },
+  {
+   "name": "Synecdoche",
+   "category": "Substitution",
+   "definition": "A part stands for the whole, or the whole for a part.",
+   "usage": "Focus attention or create intimacy with a detail.",
+   "example": "“All hands on deck” (hands = sailors)."
+  },
+  {
+   "name": "Allegory",
+   "category": "Symbolism",
+   "definition": "A narrative in which characters and events systematically represent abstract ideas or moral qualities.",
+   "usage": "Teach, critique, or explore ideas through extended symbolic story.",
+   "example": "Bunyan’s The Pilgrim’s Progress; Orwell’s Animal Farm."
+  },
+  {
+   "name": "Analogy",
+   "category": "Comparison",
+   "definition": "A comparison that explains one thing by showing its similarity to another.",
+   "usage": "Clarify complex ideas; bridge the known and unknown.",
+   "example": "Comparing the structure of an atom to a solar system."
+  },
+  {
+   "name": "Symbolism",
+   "category": "Symbolism",
+   "definition": "Using objects, actions, or images to represent ideas beyond their literal meaning.",
+   "usage": "Layer meaning; allow readers to discover significance.",
+   "example": "A white dove for peace; a road for life’s journey."
+  },
+  {
+   "name": "Allusion",
+   "category": "Reference",
+   "definition": "An indirect reference to a person, event, text, or cultural artifact.",
+   "usage": "Enrich meaning economically; create intertextual resonance.",
+   "example": "“He met his Waterloo” alludes to Napoleon’s defeat."
+  },
+  {
+   "name": "Periphrasis",
+   "category": "Diction",
+   "definition": "Roundabout or elaborate phrasing used instead of a direct term.",
+   "usage": "Elevate style, avoid taboo, or create poetic distance.",
+   "example": "“The soft-footed messenger of night” for “owl.”"
+  },
+  {
+   "name": "Circumlocution",
+   "category": "Diction",
+   "definition": "Speaking around a subject rather than naming it directly.",
+   "usage": "Euphemism, formality, or stylistic flourish.",
+   "example": "“The thing that goes on two legs and thinks” for “human.”"
+  },
+  {
+   "name": "Euphemism",
+   "category": "Diction",
+   "definition": "A mild or indirect expression substituted for one considered harsh.",
+   "usage": "Softened tone or social politeness.",
+   "example": "“Passed away” instead of “died.”"
+  },
+  {
+   "name": "Dysphemism",
+   "category": "Diction",
+   "definition": "A harsh or offensive term used in place of a neutral one.",
+   "usage": "Shock, humor, or aggressive tone.",
+   "example": "Calling a cemetery a “boneyard.”"
+  },
+  {
+   "name": "Catachresis",
+   "category": "Figurative Language",
+   "definition": "The strained or deliberately incorrect use of a word, often creating a striking mixed metaphor.",
+   "usage": "Deliberate oddity or compression of meaning.",
+   "example": "“I will speak daggers to her” (Hamlet)."
+  },
+  {
+   "name": "Kenning",
+   "category": "Comparison",
+   "definition": "A metaphorical compound phrase used in place of a simple noun, characteristic of Old English and Norse poetry.",
+   "usage": "Evoke heroic or archaic atmosphere.",
+   "example": "“Whale-road” for sea; “battle-sweat” for blood."
+  },
+  {
+   "name": "Pathetic fallacy",
+   "category": "Figurative Language",
+   "definition": "Attributing human emotions to nature or inanimate objects, especially to mirror mood.",
+   "usage": "Atmospheric effect; can be subtle or sentimental.",
+   "example": "Storms raging during a character’s despair."
+  },
+  {
+   "name": "Transferred epithet",
+   "category": "Syntax",
+   "definition": "An adjective that logically belongs to one noun is attached to another associated noun.",
+   "usage": "Compress emotion into objects; create poetic surprise.",
+   "example": "“Sleepless night” (the person is sleepless)."
+  },
+  {
+   "name": "Hypallage",
+   "category": "Syntax",
+   "definition": "A figure in which the natural syntactic relationship of words is inverted or transferred.",
+   "usage": "Unusual emphasis or classical flavor.",
+   "example": "“The restless night” or Virgilian inversions."
+  },
+  {
+   "name": "Hendiadys",
+   "category": "Syntax",
+   "definition": "Expressing a single complex idea by two nouns joined by “and” instead of a noun and modifier.",
+   "usage": "Slow the pace, add weight, or create archaic dignity.",
+   "example": "“Sound and fury”; “nice and warm.”"
+  },
+  {
+   "name": "Hendiatris",
+   "category": "Syntax",
+   "definition": "Three words used to express one idea (the triad form of hendiadys).",
+   "usage": "Rhetorical climax or memorable triad.",
+   "example": "“Wine, women, and song.”"
+  },
+  {
+   "name": "Zeugma",
+   "category": "Syntax",
+   "definition": "A single word governs two or more other words in different senses.",
+   "usage": "Wit, economy, or surprise.",
+   "example": "“She broke his car and his heart.”"
+  },
+  {
+   "name": "Syllepsis",
+   "category": "Syntax",
+   "definition": "A form of zeugma in which the governing word does not fully agree with both elements.",
+   "usage": "Often comic or pointed.",
+   "example": "“He lost his coat and his temper.”"
+  },
+  {
+   "name": "Merism",
+   "category": "Rhetoric",
+   "definition": "Referring to a whole by naming two extreme parts or contrasting elements.",
+   "usage": "Suggest completeness or universality.",
+   "example": "“Young and old”; “heaven and earth.”"
+  },
+  {
+   "name": "Antonomasia",
+   "category": "Substitution",
+   "definition": "Using a proper name for a general type, or a descriptive phrase for a proper name.",
+   "usage": "Character shorthand or elevated reference.",
+   "example": "Calling a traitor “a Judas”; “the Bard” for Shakespeare."
+  },
+  {
+   "name": "Periphrasis",
+   "category": "Diction",
+   "definition": "Roundabout or elaborate phrasing used instead of a direct term.",
+   "usage": "Elevate style, avoid taboo, or create poetic distance.",
+   "example": "“The soft-footed messenger of night” for “owl.”"
+  },
+  {
+   "name": "Parable",
+   "category": "Narrative",
+   "definition": "A short allegorical story designed to teach a moral or spiritual lesson.",
+   "usage": "Didactic clarity with narrative interest.",
+   "example": "The Parable of the Good Samaritan."
+  },
+  {
+   "name": "Exemplum",
+   "category": "Narrative",
+   "definition": "A brief story or anecdote used to illustrate a moral point.",
+   "usage": "Moral persuasion through concrete instance.",
+   "example": "Chaucer’s use of exemplary tales."
+  },
+  {
+   "name": "Fable",
+   "category": "Narrative",
+   "definition": "A short narrative, usually with animal characters, that conveys a moral.",
+   "usage": "Simple, memorable ethical teaching.",
+   "example": "Aesop’s fables."
+  },
+  {
+   "name": "Analogy by comparison",
+   "category": "Comparison",
+   "definition": "Analogy that highlights shared qualities between two things.",
+   "usage": "Explain the unfamiliar by the familiar through similarity.",
+   "example": "Comparing learning to climbing a mountain."
+  },
+  {
+   "name": "Analogy by contrast",
+   "category": "Comparison",
+   "definition": "Analogy that clarifies by showing differences between two things.",
+   "usage": "Define by opposition or distinction.",
+   "example": "Comparing free verse to formal verse to highlight openness."
+  },
+  {
+   "name": "Archetype",
+   "category": "Symbolism",
+   "definition": "A recurrent symbol, character type, or narrative pattern across cultures.",
+   "usage": "Tap into deep cultural or psychological resonance.",
+   "example": "The hero’s journey; the wise mentor; the flood."
+  },
+  {
+   "name": "Motif",
+   "category": "Symbolism",
+   "definition": "A recurring element—image, idea, phrase, or situation—that unifies a work.",
+   "usage": "Reinforce theme through repetition and variation.",
+   "example": "Repeated references to birds or light in a sequence."
+  },
+  {
+   "name": "Leitmotif",
+   "category": "Symbolism",
+   "definition": "A recurring motif closely associated with a particular character, idea, or emotion.",
+   "usage": "Create recognition and emotional continuity.",
+   "example": "A particular image that always appears with a given character."
+  },
+  {
+   "name": "Topos",
+   "category": "Symbolism",
+   "definition": "A conventional theme or rhetorical commonplace.",
+   "usage": "Invoke tradition or play against expectation.",
+   "example": "The garden of love; the wheel of fortune; carpe diem."
+  },
+  {
+   "name": "Iconography",
+   "category": "Symbolism",
+   "definition": "The conventional visual or symbolic vocabulary associated with a subject or tradition.",
+   "usage": "Situate a poem within a recognizable symbolic system.",
+   "example": "Christian iconography of the cross, lamb, or rose."
+  },
+  {
+   "name": "Alliteration",
+   "category": "Sound",
+   "definition": "Repetition of the same consonant sound, usually at the beginnings of nearby words.",
+   "usage": "Create musicality, emphasis, or texture.",
+   "example": "“Softly singing, summer’s sweetness sighs.”"
+  },
+  {
+   "name": "Assonance",
+   "category": "Sound",
+   "definition": "Repetition of similar vowel sounds within nearby words.",
+   "usage": "Internal music without full rhyme; mood coloring.",
+   "example": "“The rain in Spain stays mainly in the plain.”"
+  },
+  {
+   "name": "Consonance",
+   "category": "Sound",
+   "definition": "Repetition of consonant sounds, especially at ends or middles of words, with different vowels.",
+   "usage": "Subtle sonic cohesion; often with slant rhyme.",
+   "example": "“Blank and think”; “odds and ends.”"
+  },
+  {
+   "name": "Onomatopoeia",
+   "category": "Sound",
+   "definition": "Words whose sound imitates the sound they describe.",
+   "usage": "Sensory immediacy; bring the scene into the ear.",
+   "example": "Buzz, hiss, crash, murmur, sizzle."
+  },
+  {
+   "name": "Sibilance",
+   "category": "Sound",
+   "definition": "Alliteration or consonance focusing on soft “s,” “sh,” or “z” sounds.",
+   "usage": "Create whispering, hissing, or smooth textures.",
+   "example": "“The silken, sad, uncertain rustling of each purple curtain.” — Poe"
+  },
+  {
+   "name": "Euphony",
+   "category": "Sound",
+   "definition": "Pleasing, harmonious combinations of sounds.",
+   "usage": "Beauty, calm, or lyrical flow.",
+   "example": "Lines rich in liquids (l, r) and soft vowels."
+  },
+  {
+   "name": "Cacophony",
+   "category": "Sound",
+   "definition": "Harsh, discordant combinations of sounds.",
+   "usage": "Discord, violence, or tension.",
+   "example": "Clusters of plosives: “crack, thud, spit.”"
+  },
+  {
+   "name": "Rhyme",
+   "category": "Rhyme",
+   "definition": "Correspondence of sound between words, usually involving the last stressed vowel and following sounds.",
+   "usage": "Structure, memory, pleasure, expectation and surprise.",
+   "example": "“Bright / night”; “love / dove.”"
+  },
+  {
+   "name": "End rhyme",
+   "category": "Rhyme",
+   "definition": "Rhyme occurring at the ends of lines.",
+   "usage": "Primary organizing force in many traditional forms.",
+   "example": "Most nursery rhymes and sonnets."
+  },
+  {
+   "name": "Internal rhyme",
+   "category": "Rhyme",
+   "definition": "Rhyme within a single line or between a word inside a line and a word at the end.",
+   "usage": "Extra musical density; surprise.",
+   "example": "“Once upon a midnight dreary, while I pondered, weak and weary.” — Poe"
+  },
+  {
+   "name": "Internal end rhyme",
+   "category": "Rhyme",
+   "definition": "Rhyme that occurs both internally and at the end of the line.",
+   "usage": "Dense sonic patterning.",
+   "example": "A line that rhymes a mid-word with its own ending word."
+  },
+  {
+   "name": "Slant rhyme",
+   "category": "Rhyme",
+   "definition": "Near or imperfect rhyme in which sounds are similar but not identical (also half/near/imperfect rhyme).",
+   "usage": "Modern subtlety; avoid sing-song; keep tension.",
+   "example": "“Worm / swarm”; “soul / all.” — Dickinson"
+  },
+  {
+   "name": "Half rhyme",
+   "category": "Rhyme",
+   "definition": "Another term for slant or imperfect rhyme.",
+   "usage": "Same uses as slant rhyme.",
+   "example": "“Years / yours”; “hall / hell.”"
+  },
+  {
+   "name": "Near rhyme",
+   "category": "Rhyme",
+   "definition": "Another term for slant rhyme.",
+   "usage": "Same uses as slant rhyme.",
+   "example": "“Heart / dark”; “love / move” (sometimes)."
+  },
+  {
+   "name": "Imperfect rhyme",
+   "category": "Rhyme",
+   "definition": "Another term for slant or half rhyme.",
+   "usage": "Same uses as slant rhyme.",
+   "example": "Any near correspondence of sound."
+  },
+  {
+   "name": "Eye rhyme",
+   "category": "Rhyme",
+   "definition": "Words that look as if they should rhyme because of spelling but do not when spoken.",
+   "usage": "Visual pattern; historical spelling play.",
+   "example": "“Love / move”; “laughter / daughter.”"
+  },
+  {
+   "name": "Identical rhyme",
+   "category": "Rhyme",
+   "definition": "Repetition of the exact same word or homograph as a “rhyme.”",
+   "usage": "Emphasis or refrain-like insistence.",
+   "example": "Rhyming “light” with “light.”"
+  },
+  {
+   "name": "Masculine rhyme",
+   "category": "Rhyme",
+   "definition": "Rhyme on a single stressed syllable at the end of the line.",
+   "usage": "Strong, conclusive cadence.",
+   "example": "“Cat / hat”; “desire / fire.”"
+  },
+  {
+   "name": "Feminine rhyme",
+   "category": "Rhyme",
+   "definition": "Rhyme of two syllables, the first stressed and the second unstressed.",
+   "usage": "Lighter, more flowing or comic effect.",
+   "example": "“Motion / ocean”; “clever / never.”"
+  },
+  {
+   "name": "Triple rhyme",
+   "category": "Rhyme",
+   "definition": "Rhyme of three syllables.",
+   "usage": "Comic or virtuosic display.",
+   "example": "“Beautiful / dutiful.”"
+  },
+  {
+   "name": "Monorhyme",
+   "category": "Rhyme",
+   "definition": "A poem or stanza in which every line ends with the same rhyme sound.",
+   "usage": "Hypnotic insistence or comic monotony.",
+   "example": "Some Arabic and Persian forms; experimental English pieces."
+  },
+  {
+   "name": "Multisyllabic rhyme",
+   "category": "Rhyme",
+   "definition": "Rhyme involving more than one syllable (includes feminine and triple).",
+   "usage": "Complexity and playfulness.",
+   "example": "“History / mystery.”"
+  },
+  {
+   "name": "Pararhyme",
+   "category": "Rhyme",
+   "definition": "Consonance in which the consonant frames match but the vowel changes.",
+   "usage": "Wilfred Owen’s characteristic technique.",
+   "example": "“Hall / hell”; “years / yours.” — Owen"
+  },
+  {
+   "name": "Holorhyme",
+   "category": "Rhyme",
+   "definition": "A rhyme in which entire lines or phrases sound identical (a form of advanced punning rhyme).",
+   "usage": "Extreme sonic identity; rare and playful.",
+   "example": "Two lines that are perfect homophones of each other."
+  },
+  {
+   "name": "Rich rhyme",
+   "category": "Rhyme",
+   "definition": "Rhyme in which the consonant preceding the rhyming vowel is also the same.",
+   "usage": "Very full sonic match; common in French.",
+   "example": "“Vain / vein.”"
+  },
+  {
+   "name": "Mosaic rhyme",
+   "category": "Rhyme",
+   "definition": "A rhyme in which a multisyllabic word rhymes with two or more shorter words.",
+   "usage": "Playful or virtuosic effect.",
+   "example": "“Universe / turn a verse.”"
+  },
+  {
+   "name": "Broken rhyme",
+   "category": "Rhyme",
+   "definition": "A rhyme created by splitting a word across a line break with a hyphen.",
+   "usage": "Experimental play; rare in traditional English.",
+   "example": "“En- / joy” rhyming with “boy.”"
+  },
+  {
+   "name": "Chain rhyme",
+   "category": "Rhyme",
+   "definition": "A rhyme scheme in which the last rhyme of one stanza becomes the first of the next.",
+   "usage": "Terza rima and interlocking forms.",
+   "example": "Dante’s Divine Comedy (aba bcb cdc…)."
+  },
+  {
+   "name": "Rhyme royal",
+   "category": "Rhyme",
+   "definition": "A seven-line stanza in iambic pentameter rhyming ababbcc.",
+   "usage": "Chaucerian narrative and lyric.",
+   "example": "Chaucer’s Troilus and Criseyde."
+  },
+  {
+   "name": "Leonine rhyme",
+   "category": "Rhyme",
+   "definition": "Internal rhyme between the word before the caesura and the end of the line.",
+   "usage": "Medieval Latin and some vernacular verse.",
+   "example": "A line that rhymes at the mid-point and the end."
+  },
+  {
+   "name": "Rhyme scheme",
+   "category": "Rhyme",
+   "definition": "The pattern of end rhymes in a stanza or poem, usually notated with letters.",
+   "usage": "Organize form; create expectation and closure.",
+   "example": "Shakespearean sonnet: abab cdcd efef gg."
+  },
+  {
+   "name": "Phonetic echo",
+   "category": "Sound",
+   "definition": "Repetition or near-repetition of sounds that creates an echoing effect across words or lines.",
+   "usage": "Sonic cohesion and memory.",
+   "example": "Subtle sound correspondences throughout a stanza."
+  },
+  {
+   "name": "Consonantal echo",
+   "category": "Sound",
+   "definition": "Echo created primarily through repeated consonant sounds.",
+   "usage": "Texture and unity without full rhyme.",
+   "example": "Repeated hard consonants across lines."
+  },
+  {
+   "name": "Vowel harmony",
+   "category": "Sound",
+   "definition": "Pleasing or patterned arrangement of vowel sounds within or across lines.",
+   "usage": "Musical coherence and mood.",
+   "example": "Sequences of open or closed vowels."
+  },
+  {
+   "name": "Plosive effect",
+   "category": "Sound",
+   "definition": "Use of plosive consonants (p, b, t, d, k, g) for percussive impact.",
+   "usage": "Force, abruptness, or violence.",
+   "example": "Clusters of “b” and “t” sounds."
+  },
+  {
+   "name": "Fricative effect",
+   "category": "Sound",
+   "definition": "Use of fricative consonants (f, v, s, z, th, sh) for continuous or hissing texture.",
+   "usage": "Whisper, friction, or smoothness.",
+   "example": "Soft “s” and “f” runs."
+  },
+  {
+   "name": "Liquid consonance",
+   "category": "Sound",
+   "definition": "Repetition of liquid consonants (l, r) for flowing, musical effect.",
+   "usage": "Euphony and fluidity.",
+   "example": "“Lullaby” of repeated l’s and r’s."
+  },
+  {
+   "name": "Nasal resonance",
+   "category": "Sound",
+   "definition": "Use of nasal consonants (m, n, ng) for humming or resonant quality.",
+   "usage": "Warmth, depth, or drone.",
+   "example": "“Humming” lines rich in m and n."
+  },
+  {
+   "name": "Sibilant harmony",
+   "category": "Sound",
+   "definition": "Coordinated use of sibilants for cohesive whispering or hissing texture.",
+   "usage": "Atmosphere of secrecy or softness.",
+   "example": "Consistent s/sh patterns."
+  },
+  {
+   "name": "Sound symbolism",
+   "category": "Sound",
+   "definition": "The idea that certain sounds inherently suggest particular meanings or qualities.",
+   "usage": "Reinforce sense through sound choice.",
+   "example": "“Sl-” words often suggest wetness or sliding."
+  },
+  {
+   "name": "Repetition",
+   "category": "Repetition",
+   "definition": "The deliberate reuse of words, phrases, sounds, or structures for emphasis, rhythm, or unity.",
+   "usage": "Core technique of poetry; can be lexical, syntactic, or sonic.",
+   "example": "Any refrain or anaphora."
+  },
+  {
+   "name": "Anaphora",
+   "category": "Repetition",
+   "definition": "Repetition of the same word or phrase at the beginning of successive lines or clauses.",
+   "usage": "Build intensity, create litany, or structure argument.",
+   "example": "“I have a dream…” — King"
+  },
+  {
+   "name": "Epiphora",
+   "category": "Repetition",
+   "definition": "Repetition of the same word or phrase at the end of successive lines or clauses (also epistrophe).",
+   "usage": "Strong closure or insistent ending.",
+   "example": "“…of the people, by the people, for the people.”"
+  },
+  {
+   "name": "Symploce",
+   "category": "Repetition",
+   "definition": "Combination of anaphora and epiphora: same openings and same closings.",
+   "usage": "Powerful framing and emphasis.",
+   "example": "Repeated openings and closings in successive clauses."
+  },
+  {
+   "name": "Anadiplosis",
+   "category": "Repetition",
+   "definition": "Repetition of the last word of one clause or line at the beginning of the next.",
+   "usage": "Create chain-like progression of thought.",
+   "example": "“Fear leads to anger. Anger leads to hate.”"
+  },
+  {
+   "name": "Epanalepsis",
+   "category": "Repetition",
+   "definition": "Repetition of the beginning word or phrase at the end of the same clause or line.",
+   "usage": "Circular emphasis; memorable closure.",
+   "example": "“Nothing is worse than doing nothing.”"
+  },
+  {
+   "name": "Epizeuxis",
+   "category": "Repetition",
+   "definition": "Immediate repetition of a word for intense emphasis, with no intervening words.",
+   "usage": "Passion, urgency, or obsession.",
+   "example": "“Never, never, never, never, never!” — King Lear"
+  },
+  {
+   "name": "Diacope",
+   "category": "Repetition",
+   "definition": "Repetition of a word or phrase with one or a few words in between.",
+   "usage": "Emotional insistence with slight variation.",
+   "example": "“To be, or not to be.”"
+  },
+  {
+   "name": "Mesodiplosis",
+   "category": "Repetition",
+   "definition": "Repetition of a word or phrase in the middle of successive clauses or lines.",
+   "usage": "Internal emphasis and structure.",
+   "example": "Repeated mid-line words across a sequence."
+  },
+  {
+   "name": "Polyptoton",
+   "category": "Repetition",
+   "definition": "Repetition of words derived from the same root but with different endings or forms.",
+   "usage": "Play on morphology; deepen a concept.",
+   "example": "“Judge not, that ye be not judged.”"
+  },
+  {
+   "name": "Antanaclasis",
+   "category": "Repetition",
+   "definition": "Repetition of a word in two different senses (a form of pun).",
+   "usage": "Wit and double meaning.",
+   "example": "“Your argument is sound, nothing but sound.”"
+  },
+  {
+   "name": "Paronomasia",
+   "category": "Repetition",
+   "definition": "A play on words that sound alike but have different meanings; broader term for punning.",
+   "usage": "Humor, ambiguity, or layered sense.",
+   "example": "“A little more than kin, and less than kind.” — Hamlet"
+  },
+  {
+   "name": "Refrain",
+   "category": "Repetition",
+   "definition": "A line or group of lines repeated at intervals throughout a poem.",
+   "usage": "Musical return, emotional anchor, or evolving meaning.",
+   "example": "The repeated lines in a villanelle or ballad."
+  },
+  {
+   "name": "Incremental repetition",
+   "category": "Repetition",
+   "definition": "Repetition with progressive variation, typical of traditional ballads.",
+   "usage": "Advance the story while maintaining formula.",
+   "example": "Ballad stanzas that repeat with small changes each time."
+  },
+  {
+   "name": "Lexical repetition",
+   "category": "Repetition",
+   "definition": "Repetition of the same word or words.",
+   "usage": "Emphasis and cohesion.",
+   "example": "Key nouns or verbs returning throughout."
+  },
+  {
+   "name": "Semantic repetition",
+   "category": "Repetition",
+   "definition": "Repetition of the same idea or meaning in different words.",
+   "usage": "Reinforce theme without exact verbal echo.",
+   "example": "Restating a central idea in varied phrasing."
+  },
+  {
+   "name": "Syntactic repetition",
+   "category": "Repetition",
+   "definition": "Repetition of the same sentence structure.",
+   "usage": "Rhythm and parallel force.",
+   "example": "Series of clauses with identical pattern."
+  },
+  {
+   "name": "Phonological repetition",
+   "category": "Repetition",
+   "definition": "Repetition of sounds (alliteration, assonance, etc.).",
+   "usage": "Sonic unity.",
+   "example": "Any patterned sound recurrence."
+  },
+  {
+   "name": "Structural repetition",
+   "category": "Structure",
+   "definition": "Repetition of larger formal patterns (stanza shapes, refrain positions).",
+   "usage": "Architectural unity.",
+   "example": "Identical stanza forms repeating."
+  },
+  {
+   "name": "Ring composition",
+   "category": "Structure",
+   "definition": "A chiastic or circular structure in which the ending returns to the beginning (A-B-C-B-A).",
+   "usage": "Sense of completion and enclosure.",
+   "example": "Many oral and classical narratives."
+  },
+  {
+   "name": "Recursion",
+   "category": "Structure",
+   "definition": "A structure that refers back to or embeds a version of itself.",
+   "usage": "Self-similarity and depth.",
+   "example": "A poem that contains a miniature version of its own form."
+  },
+  {
+   "name": "Parallel repetition",
+   "category": "Repetition",
+   "definition": "Repetition of parallel structures or ideas.",
+   "usage": "Balance and reinforcement.",
+   "example": "Matched phrases across lines."
+  },
+  {
+   "name": "Repetitive parallelism",
+   "category": "Repetition",
+   "definition": "Parallelism reinforced by repeated wording.",
+   "usage": "Strong rhetorical patterning.",
+   "example": "Repeated openings with parallel clauses."
+  },
+  {
+   "name": "Catchphrase repetition",
+   "category": "Repetition",
+   "definition": "Repetition of a memorable short phrase as a signature or refrain.",
+   "usage": "Memorability and branding of idea.",
+   "example": "A short tag line returning."
+  },
+  {
+   "name": "Repeated motif",
+   "category": "Repetition",
+   "definition": "A motif that recurs throughout the work.",
+   "usage": "Thematic unity.",
+   "example": "Any recurring image or idea."
+  },
+  {
+   "name": "Repeated image",
+   "category": "Repetition",
+   "definition": "A specific image that returns.",
+   "usage": "Accumulate meaning around one visual.",
+   "example": "The same object or scene revisited."
+  },
+  {
+   "name": "Repeated sound pattern",
+   "category": "Repetition",
+   "definition": "A sonic pattern that returns.",
+   "usage": "Musical coherence.",
+   "example": "Recurring alliterative or rhythmic figure."
+  },
+  {
+   "name": "Repeated syntactic frame",
+   "category": "Repetition",
+   "definition": "A sentence or clause frame that is reused with different content.",
+   "usage": "Structural echo.",
+   "example": "“It was the…; it was the…”"
+  },
+  {
+   "name": "Repeated opening",
+   "category": "Repetition",
+   "definition": "The same opening word or phrase at the start of successive units.",
+   "usage": "Anaphora at larger scale.",
+   "example": "Each stanza beginning identically."
+  },
+  {
+   "name": "Repeated closing",
+   "category": "Repetition",
+   "definition": "The same closing word or phrase at the end of successive units.",
+   "usage": "Epiphora at larger scale.",
+   "example": "Each stanza ending identically."
+  },
+  {
+   "name": "Rhetorical question",
+   "category": "Rhetoric",
+   "definition": "A question asked for effect, not expecting an answer.",
+   "usage": "Engage the reader, emphasize a point, or express emotion.",
+   "example": "“Shall I compare thee to a summer’s day?”"
+  },
+  {
+   "name": "Hypophora",
+   "category": "Rhetoric",
+   "definition": "Raising a question and then immediately answering it.",
+   "usage": "Guide the reader’s thought; control the argument.",
+   "example": "“What is the answer? It is this…”"
+  },
+  {
+   "name": "Erotesis",
+   "category": "Rhetoric",
+   "definition": "A strong rhetorical question expressing emotion or making a point.",
+   "usage": "Emphatic interrogation.",
+   "example": "“How long must we wait?”"
+  },
+  {
+   "name": "Ecphonesis",
+   "category": "Rhetoric",
+   "definition": "An emotional exclamation or outcry.",
+   "usage": "Sudden intensity of feeling.",
+   "example": "“O tempora! O mores!”"
+  },
+  {
+   "name": "Exclamation",
+   "category": "Rhetoric",
+   "definition": "A sudden cry or remark expressing strong emotion.",
+   "usage": "Mark intensity or surprise.",
+   "example": "“What a piece of work is a man!”"
+  },
+  {
+   "name": "Invocation",
+   "category": "Rhetoric",
+   "definition": "A formal call upon a muse, deity, or higher power for inspiration or aid.",
+   "usage": "Epic and formal openings.",
+   "example": "“Sing, goddess, the anger of Peleus’ son Achilles…” — Iliad"
+  },
+  {
+   "name": "Direct address",
+   "category": "Rhetoric",
+   "definition": "Speaking directly to a person, object, or abstraction.",
+   "usage": "Create intimacy or urgency.",
+   "example": "Addressing the reader or a named figure."
+  },
+  {
+   "name": "Imperative",
+   "category": "Rhetoric",
+   "definition": "A command or instruction.",
+   "usage": "Direct the reader or create urgency.",
+   "example": "“Look!”; “Remember…”"
+  },
+  {
+   "name": "Interrogation",
+   "category": "Rhetoric",
+   "definition": "The use of questions as a rhetorical strategy.",
+   "usage": "Engage, challenge, or structure thought.",
+   "example": "Series of probing questions."
+  },
+  {
+   "name": "Apostrophe",
+   "category": "Rhetoric",
+   "definition": "Direct address to an absent person, abstract idea, or inanimate object as if it could respond.",
+   "usage": "Heighten emotion, create intimacy, or dramatize thought.",
+   "example": "“O wild West Wind, thou breath of Autumn’s being…” — Shelley"
+  },
+  {
+   "name": "Ethos",
+   "category": "Rhetoric",
+   "definition": "An appeal based on the speaker’s character or credibility.",
+   "usage": "Establish trustworthiness.",
+   "example": "A poet presenting themselves as experienced or sincere."
+  },
+  {
+   "name": "Pathos",
+   "category": "Rhetoric",
+   "definition": "An appeal to the audience’s emotions.",
+   "usage": "Move the reader to feeling.",
+   "example": "Images of suffering or joy designed to stir empathy."
+  },
+  {
+   "name": "Logos",
+   "category": "Rhetoric",
+   "definition": "An appeal to reason and logic.",
+   "usage": "Persuade through argument or evidence.",
+   "example": "A carefully reasoned poetic argument."
+  },
+  {
+   "name": "Amplification",
+   "category": "Rhetoric",
+   "definition": "Expanding a statement by adding detail, examples, or restatements.",
+   "usage": "Emphasize importance or build grandeur.",
+   "example": "Listing many aspects of a single idea."
+  },
+  {
+   "name": "Accumulation",
+   "category": "Rhetoric",
+   "definition": "Piling up details or arguments to increase force.",
+   "usage": "Overwhelm with evidence or intensity.",
+   "example": "A long list of related items."
+  },
+  {
+   "name": "Enumeration",
+   "category": "Rhetoric",
+   "definition": "Listing items one by one.",
+   "usage": "Clarity, abundance, or ritual.",
+   "example": "Numbered or sequential lists."
+  },
+  {
+   "name": "Cataloguing",
+   "category": "Rhetoric",
+   "definition": "An extended list of people, things, or attributes.",
+   "usage": "Epic abundance or democratic inclusiveness.",
+   "example": "Whitman’s catalogues of American life."
+  },
+  {
+   "name": "Climax",
+   "category": "Rhetoric",
+   "definition": "Arrangement of words or clauses in ascending order of importance or intensity.",
+   "usage": "Build toward a peak.",
+   "example": "“Of the people, by the people, for the people.”"
+  },
+  {
+   "name": "Anticlimax",
+   "category": "Rhetoric",
+   "definition": "A sudden drop from the elevated or serious to the trivial or ridiculous.",
+   "usage": "Comic deflation or ironic letdown.",
+   "example": "A grand build-up ending in something mundane."
+  },
+  {
+   "name": "Bathos",
+   "category": "Rhetoric",
+   "definition": "An unintentional or intentional descent into the trivial; failed sublime.",
+   "usage": "Often comic; can be a fault or a device.",
+   "example": "High-flown language that collapses into the ordinary."
+  },
+  {
+   "name": "Gradatio",
+   "category": "Rhetoric",
+   "definition": "A ladder-like structure in which each clause builds on the last (related to climax and anadiplosis).",
+   "usage": "Stepwise intensification.",
+   "example": "A chain of ascending statements."
+  },
+  {
+   "name": "Auxesis",
+   "category": "Rhetoric",
+   "definition": "Arrangement in ascending order of importance; a form of climax.",
+   "usage": "Build intensity.",
+   "example": "From least to most significant."
+  },
+  {
+   "name": "Meiosis",
+   "category": "Rhetoric",
+   "definition": "A form of understatement that deliberately diminishes importance.",
+   "usage": "Ironic or modest tone.",
+   "example": "Calling a serious wound “just a scratch.”"
+  },
+  {
+   "name": "Correctio",
+   "category": "Rhetoric",
+   "definition": "Correcting or amending a statement just made, for emphasis or precision.",
+   "usage": "Refine or heighten a claim.",
+   "example": "“He was brave—no, he was heroic.”"
+  },
+  {
+   "name": "Concessio",
+   "category": "Rhetoric",
+   "definition": "Conceding a point in order to strengthen one’s own argument.",
+   "usage": "Appear fair while advancing a stronger claim.",
+   "example": "“Granted that…, yet…”"
+  },
+  {
+   "name": "Antanagoge",
+   "category": "Rhetoric",
+   "definition": "Putting a good point beside a bad one to qualify or balance it.",
+   "usage": "Mitigate criticism or create balance.",
+   "example": "“The pay is low, but the work is rewarding.”"
+  },
+  {
+   "name": "Paraleipsis",
+   "category": "Rhetoric",
+   "definition": "Pretending to pass over something while actually calling attention to it.",
+   "usage": "Indirect emphasis; rhetorical slyness.",
+   "example": "“I will not mention his many failures…”"
+  },
+  {
+   "name": "Praeteritio",
+   "category": "Rhetoric",
+   "definition": "Another name for paraleipsis / apophasis.",
+   "usage": "Same uses as paraleipsis.",
+   "example": "Drawing attention by claiming not to mention."
+  },
+  {
+   "name": "Apophasis",
+   "category": "Rhetoric",
+   "definition": "Pretending to deny or pass over something while calling attention to it.",
+   "usage": "Indirect emphasis.",
+   "example": "“I will not speak of his crimes.”"
+  },
+  {
+   "name": "Aposiopesis",
+   "category": "Rhetoric",
+   "definition": "A sudden breaking off in speech, leaving a sentence unfinished.",
+   "usage": "Overwhelm of emotion, hesitation, or implication.",
+   "example": "“If you do that again, I’ll—!”"
+  },
+  {
+   "name": "Dubitatio",
+   "category": "Rhetoric",
+   "definition": "Feigned or real expression of doubt or uncertainty.",
+   "usage": "Seem thoughtful or invite the reader in.",
+   "example": "“How shall I begin? What words can serve?”"
+  },
+  {
+   "name": "Exergasia",
+   "category": "Repetition",
+   "definition": "Restating the same idea in different words for emphasis or clarity.",
+   "usage": "Reinforce without exact repetition.",
+   "example": "Several varied statements of one thought."
+  },
+  {
+   "name": "Distinctio",
+   "category": "Rhetoric",
+   "definition": "Explicitly distinguishing the meanings of a word or concept.",
+   "usage": "Clarify ambiguity or sharpen argument.",
+   "example": "“By freedom I mean not license, but…”"
+  },
+  {
+   "name": "Refutation",
+   "category": "Rhetoric",
+   "definition": "The part of an argument that answers opposing claims.",
+   "usage": "Strengthen one’s position by addressing objections.",
+   "example": "Directly countering a contrary view."
+  },
+  {
+   "name": "Procatalepsis",
+   "category": "Rhetoric",
+   "definition": "Anticipating an objection and answering it in advance.",
+   "usage": "Disarm counter-arguments.",
+   "example": "“Some will say this is impossible; yet…”"
+  },
+  {
+   "name": "Conduplicatio",
+   "category": "Repetition",
+   "definition": "Repetition of a key word from a preceding phrase or clause for emphasis.",
+   "usage": "Keep a term alive and stressed.",
+   "example": "Repeating a noun to launch the next thought."
+  },
+  {
+   "name": "Commoratio",
+   "category": "Repetition",
+   "definition": "Dwelling on a point by repeating it in different ways.",
+   "usage": "Emphasize by lingering.",
+   "example": "Multiple restatements of the same idea."
+  },
+  {
+   "name": "Expeditio",
+   "category": "Rhetoric",
+   "definition": "Rejecting all but one of a series of alternatives.",
+   "usage": "Narrow to the preferred conclusion.",
+   "example": "“Not A, not B, not C, but D.”"
+  },
+  {
+   "name": "Epimone",
+   "category": "Repetition",
+   "definition": "Persistent repetition of the same question or phrase for emphasis.",
+   "usage": "Insistence and emotional pressure.",
+   "example": "Repeating a question or plea."
+  },
+  {
+   "name": "Syncrisis",
+   "category": "Contrast & Paradox",
+   "definition": "A comparison of opposite persons or things in parallel clauses.",
+   "usage": "Sharp contrast through balanced structure.",
+   "example": "Paired opposing descriptions."
+  },
+  {
+   "name": "Antithesis",
+   "category": "Contrast & Paradox",
+   "definition": "Juxtaposition of contrasting ideas in balanced or parallel structures.",
+   "usage": "Clarify opposition; create memorable phrasing.",
+   "example": "“It was the best of times, it was the worst of times.” — Dickens"
+  },
+  {
+   "name": "Oxymoron",
+   "category": "Contrast & Paradox",
+   "definition": "A compressed paradox joining two contradictory terms in a single phrase.",
+   "usage": "Create tension, highlight complexity, or surprise.",
+   "example": "“Deafening silence”; “bitter sweet.”"
+  },
+  {
+   "name": "Paradox",
+   "category": "Contrast & Paradox",
+   "definition": "A seemingly self-contradictory statement that reveals a deeper truth.",
+   "usage": "Challenge assumptions; compress complex ideas.",
+   "example": "“The child is father of the man.” — Wordsworth"
+  },
+  {
+   "name": "Chiasmus",
+   "category": "Contrast & Paradox",
+   "definition": "A rhetorical inversion in which the order of words or ideas is reversed in parallel clauses (ABBA).",
+   "usage": "Balance, emphasis, memorability.",
+   "example": "“Ask not what your country can do for you—ask what you can do for your country.”"
+  },
+  {
+   "name": "Antimetabole",
+   "category": "Contrast & Paradox",
+   "definition": "A specific form of chiasmus that repeats the exact words in reversed order.",
+   "usage": "Pointed, quotable opposition.",
+   "example": "“Fair is foul, and foul is fair.”"
+  },
+  {
+   "name": "Juxtaposition",
+   "category": "Contrast & Paradox",
+   "definition": "Placing two elements side by side for comparison or contrast without explicit comment.",
+   "usage": "Let the reader perceive the relationship.",
+   "example": "Images of wealth next to poverty."
+  },
+  {
+   "name": "Contrast",
+   "category": "Contrast & Paradox",
+   "definition": "The general technique of setting opposing elements against each other.",
+   "usage": "Clarify by difference; create tension.",
+   "example": "Any deliberate opposition of images or ideas."
+  },
+  {
+   "name": "Dialectic",
+   "category": "Contrast & Paradox",
+   "definition": "The interplay of opposing ideas or forces that generates meaning or progress.",
+   "usage": "Philosophical or argumentative tension.",
+   "example": "Thesis and antithesis moving toward synthesis."
+  },
+  {
+   "name": "Contradiction",
+   "category": "Contrast & Paradox",
+   "definition": "Direct opposition or inconsistency between statements or images.",
+   "usage": "Highlight conflict or paradox.",
+   "example": "Two claims that cannot both be true in the same sense."
+  },
+  {
+   "name": "Counterpoint",
+   "category": "Contrast & Paradox",
+   "definition": "The combination of contrasting elements in a balanced, interwoven way (musical metaphor).",
+   "usage": "Complexity through simultaneous difference.",
+   "example": "Two tones or voices held in tension."
+  },
+  {
+   "name": "Foil",
+   "category": "Contrast & Paradox",
+   "definition": "A character or image that contrasts with another to highlight particular qualities.",
+   "usage": "Clarify character or theme through difference.",
+   "example": "A cautious friend beside a reckless hero."
+  },
+  {
+   "name": "Binary opposition",
+   "category": "Contrast & Paradox",
+   "definition": "The pairing of contrasting terms that structure meaning (light/dark, nature/culture).",
+   "usage": "Organize thematic tension.",
+   "example": "Life/death imagery throughout a poem."
+  },
+  {
+   "name": "Polarity",
+   "category": "Contrast & Paradox",
+   "definition": "Strong opposition between two poles or extremes.",
+   "usage": "Dramatic tension.",
+   "example": "Absolute light versus absolute dark."
+  },
+  {
+   "name": "Reversal",
+   "category": "Contrast & Paradox",
+   "definition": "A turning of the expected order or outcome.",
+   "usage": "Surprise or irony.",
+   "example": "The last becoming first."
+  },
+  {
+   "name": "Inversion of expectations",
+   "category": "Contrast & Paradox",
+   "definition": "Deliberately thwarting what the reader anticipates.",
+   "usage": "Freshness and critical force.",
+   "example": "A poem that refuses the expected moral."
+  },
+  {
+   "name": "Paradoxical statement",
+   "category": "Contrast & Paradox",
+   "definition": "A statement that appears contradictory yet holds truth.",
+   "usage": "Challenge assumptions.",
+   "example": "Any concise paradox."
+  },
+  {
+   "name": "Paradoxical image",
+   "category": "Contrast & Paradox",
+   "definition": "An image that combines contradictory elements.",
+   "usage": "Visual or sensory paradox.",
+   "example": "A “darkness visible” or similar."
+  },
+  {
+   "name": "Antithetical parallelism",
+   "category": "Contrast & Paradox",
+   "definition": "Parallel structure that emphasizes opposition.",
+   "usage": "Balanced contrast.",
+   "example": "Paired lines that negate each other."
+  },
+  {
+   "name": "Contrastive parallelism",
+   "category": "Contrast & Paradox",
+   "definition": "Parallel structures used to highlight differences.",
+   "usage": "Clear comparison by form.",
+   "example": "Matching syntax with opposing content."
+  },
+  {
+   "name": "Semantic opposition",
+   "category": "Contrast & Paradox",
+   "definition": "Opposition at the level of meaning rather than form.",
+   "usage": "Thematic contrast.",
+   "example": "Words or ideas set against each other by sense."
+  },
+  {
+   "name": "Parallelism",
+   "category": "Syntax",
+   "definition": "Similarity of structure in a pair or series of related words, phrases, or clauses.",
+   "usage": "Rhythm, clarity, and rhetorical force.",
+   "example": "“I came, I saw, I conquered.”"
+  },
+  {
+   "name": "Isocolon",
+   "category": "Syntax",
+   "definition": "Parallel structure of approximately equal length and corresponding structure.",
+   "usage": "Heightened symmetry and elegance.",
+   "example": "“Veni, vidi, vici.”"
+  },
+  {
+   "name": "Tricolon",
+   "category": "Syntax",
+   "definition": "A series of three parallel elements.",
+   "usage": "Memorable triad; sense of completeness.",
+   "example": "“Life, liberty, and the pursuit of happiness.”"
+  },
+  {
+   "name": "Polysyndeton",
+   "category": "Syntax",
+   "definition": "The deliberate use of many conjunctions.",
+   "usage": "Slow pace, weight, or abundance.",
+   "example": "“And the rain fell and the floods came and the winds blew…”"
+  },
+  {
+   "name": "Asyndeton",
+   "category": "Syntax",
+   "definition": "The omission of conjunctions between related clauses.",
+   "usage": "Speed, urgency, or starkness.",
+   "example": "“I came, I saw, I conquered.”"
+  },
+  {
+   "name": "Ellipsis",
+   "category": "Syntax",
+   "definition": "The omission of words that are understood from context.",
+   "usage": "Economy, speed, or implication.",
+   "example": "“To err is human; to forgive, divine.”"
+  },
+  {
+   "name": "Inversion",
+   "category": "Syntax",
+   "definition": "Reversal of normal word order.",
+   "usage": "Emphasis or metrical convenience.",
+   "example": "“Blue the sky” instead of “the sky is blue.”"
+  },
+  {
+   "name": "Anastrophe",
+   "category": "Syntax",
+   "definition": "Inversion of the usual word order, especially for emphasis or poetic effect.",
+   "usage": "Emphasis, archaic flavor, or meter.",
+   "example": "“Powerful you have become.”"
+  },
+  {
+   "name": "Hyperbaton",
+   "category": "Syntax",
+   "definition": "A broader disruption of normal word order, often separating words that belong together.",
+   "usage": "Surprise, emphasis, or classical imitation.",
+   "example": "Unusual separation of adjective and noun."
+  },
+  {
+   "name": "Parenthesis",
+   "category": "Syntax",
+   "definition": "An explanatory or qualifying word, phrase, or clause inserted into a sentence.",
+   "usage": "Add information or create a conversational aside.",
+   "example": "A dash or parenthesis interrupting the main flow."
+  },
+  {
+   "name": "Tmesis",
+   "category": "Syntax",
+   "definition": "Inserting a word into the middle of another word or compound.",
+   "usage": "Emphasis or playful disruption.",
+   "example": "“Abso-bloody-lutely.”"
+  },
+  {
+   "name": "Pleonasm",
+   "category": "Syntax",
+   "definition": "The use of more words than necessary; redundancy for emphasis or style.",
+   "usage": "Intensity or classical fullness.",
+   "example": "“I saw it with my own eyes.”"
+  },
+  {
+   "name": "Tautology",
+   "category": "Syntax",
+   "definition": "Saying the same thing twice in different words; redundant statement.",
+   "usage": "Emphasize or (unintentionally) weaken.",
+   "example": "“Free gift”; “necessary essentials.”"
+  },
+  {
+   "name": "Brachylogia",
+   "category": "Syntax",
+   "definition": "Conciseness of speech; omitting conjunctions or using extreme brevity.",
+   "usage": "Speed and density.",
+   "example": "Very compressed phrases."
+  },
+  {
+   "name": "Parataxis",
+   "category": "Syntax",
+   "definition": "Placing clauses or phrases side by side without coordinating or subordinating conjunctions.",
+   "usage": "Immediacy, equality of elements, oral feel.",
+   "example": "“I came. I saw. I conquered.”"
+  },
+  {
+   "name": "Hypotaxis",
+   "category": "Syntax",
+   "definition": "Using subordination to show logical relationships between clauses.",
+   "usage": "Complex, hierarchical thought.",
+   "example": "Sentences with many dependent clauses."
+  },
+  {
+   "name": "Zeugma",
+   "category": "Syntax",
+   "definition": "A single word governs two or more other words in different senses.",
+   "usage": "Wit, economy, or surprise.",
+   "example": "“She broke his car and his heart.”"
+  },
+  {
+   "name": "Syllepsis",
+   "category": "Syntax",
+   "definition": "A form of zeugma in which the governing word does not fully agree with both elements.",
+   "usage": "Often comic or pointed.",
+   "example": "“He lost his coat and his temper.”"
+  },
+  {
+   "name": "Anacoluthon",
+   "category": "Syntax",
+   "definition": "A sudden break in grammatical sequence; beginning a sentence one way and ending another.",
+   "usage": "Spontaneity, emotion, or realistic speech.",
+   "example": "A sentence that shifts construction mid-way."
+  },
+  {
+   "name": "Asyndetic coordination",
+   "category": "Syntax",
+   "definition": "Coordination without conjunctions (related to asyndeton).",
+   "usage": "Rapid listing.",
+   "example": "Items in a series with only commas."
+  },
+  {
+   "name": "Syndetic coordination",
+   "category": "Syntax",
+   "definition": "Coordination with conjunctions (related to polysyndeton).",
+   "usage": "Explicit linking.",
+   "example": "Items joined by “and” or “or.”"
+  },
+  {
+   "name": "Periodic sentence",
+   "category": "Syntax",
+   "definition": "A sentence that withholds its main clause until the end.",
+   "usage": "Suspense and formal elevation.",
+   "example": "Long introductory clauses leading to a final main statement."
+  },
+  {
+   "name": "Loose sentence",
+   "category": "Syntax",
+   "definition": "A sentence that states its main idea early and then adds modifiers.",
+   "usage": "Natural, flowing, conversational movement.",
+   "example": "Main clause first, then details."
+  },
+  {
+   "name": "Cumulative sentence",
+   "category": "Syntax",
+   "definition": "A sentence that begins with a main clause and then accumulates detail.",
+   "usage": "Build richness after the core statement.",
+   "example": "Main idea + successive modifiers."
+  },
+  {
+   "name": "Balanced sentence",
+   "category": "Syntax",
+   "definition": "A sentence with two or more equal and parallel parts.",
+   "usage": "Symmetry and clarity.",
+   "example": "Two matching clauses of similar weight."
+  },
+  {
+   "name": "Fragmentation",
+   "category": "Syntax",
+   "definition": "The use of sentence fragments for effect.",
+   "usage": "Speed, emphasis, or modern texture.",
+   "example": "Isolated phrases standing as units."
+  },
+  {
+   "name": "Sentence inversion",
+   "category": "Syntax",
+   "definition": "Inversion of normal sentence order.",
+   "usage": "Emphasis or variety.",
+   "example": "Any deliberate reordering of subject, verb, object."
+  },
+  {
+   "name": "Syntactic ambiguity",
+   "category": "Syntax",
+   "definition": "A structure that can be parsed in more than one way.",
+   "usage": "Playful or meaningful double reading.",
+   "example": "A phrase that attaches to more than one head."
+  },
+  {
+   "name": "Grammatical ambiguity",
+   "category": "Syntax",
+   "definition": "Ambiguity arising from grammar rather than word meaning.",
+   "usage": "Same uses as syntactic ambiguity.",
+   "example": "Unclear pronoun reference or modifier attachment."
+  },
+  {
+   "name": "Delayed syntax",
+   "category": "Syntax",
+   "definition": "Withholding key grammatical elements until late in the sentence or line.",
+   "usage": "Suspense and emphasis.",
+   "example": "Subject or verb held until the end."
+  },
+  {
+   "name": "Enjambment",
+   "category": "Line & Structure",
+   "definition": "The continuation of a sentence or clause across a line break without terminal punctuation.",
+   "usage": "Create momentum, surprise, or dual meanings at the break.",
+   "example": "“April is the cruellest month, breeding / Lilacs out of the dead land…” — Eliot"
+  },
+  {
+   "name": "End-stopping",
+   "category": "Line & Structure",
+   "definition": "A line that ends with a clear syntactic and often punctuated pause.",
+   "usage": "Emphasis, closure, or measured pace.",
+   "example": "Most lines in a heroic couplet."
+  },
+  {
+   "name": "Caesura",
+   "category": "Line & Structure",
+   "definition": "A strong pause or break within a line, often marked by punctuation.",
+   "usage": "Control rhythm; create balance or tension inside the line.",
+   "example": "“To be, or not to be — that is the question.”"
+  },
+  {
+   "name": "Medial caesura",
+   "category": "Line & Structure",
+   "definition": "A caesura occurring near the middle of the line.",
+   "usage": "Classic balance in Anglo-Saxon and later verse.",
+   "example": "Old English half-line structure."
+  },
+  {
+   "name": "Initial caesura",
+   "category": "Line & Structure",
+   "definition": "A caesura near the beginning of the line.",
+   "usage": "Unusual emphasis or interruption early.",
+   "example": "A pause after the first foot or so."
+  },
+  {
+   "name": "Terminal caesura",
+   "category": "Line & Structure",
+   "definition": "A caesura near the end of the line.",
+   "usage": "Strong close or hesitation before the line end.",
+   "example": "A late pause before the final words."
+  },
+  {
+   "name": "Masculine caesura",
+   "category": "Line & Structure",
+   "definition": "A caesura that follows a stressed syllable.",
+   "usage": "Strong, decisive break.",
+   "example": "Pause after a stressed word."
+  },
+  {
+   "name": "Feminine caesura",
+   "category": "Line & Structure",
+   "definition": "A caesura that follows an unstressed syllable.",
+   "usage": "Softer, more flowing break.",
+   "example": "Pause after a light syllable."
+  },
+  {
+   "name": "Diæresis",
+   "category": "Line & Structure",
+   "definition": "The separation of two adjacent vowels into distinct syllables; also a mark indicating that separation.",
+   "usage": "Preserve syllable count or classical scansion.",
+   "example": "“Cooperate” pronounced as four syllables; the ¨ mark."
+  },
+  {
+   "name": "Synaloepha",
+   "category": "Line & Structure",
+   "definition": "The blending or elision of two vowels across a word boundary so they form one syllable.",
+   "usage": "Maintain meter in classical and Romance verse.",
+   "example": "“Th’ expanse” for “the expanse.”"
+  },
+  {
+   "name": "Elision",
+   "category": "Line & Structure",
+   "definition": "The omission of a vowel or syllable to maintain meter or ease pronunciation.",
+   "usage": "Metrical regularity.",
+   "example": "“O’er” for “over”; “ne’er” for “never.”"
+  },
+  {
+   "name": "Line break",
+   "category": "Line & Structure",
+   "definition": "The point at which a line of verse ends and the next begins.",
+   "usage": "Fundamental unit of poetic form; controls pace and emphasis.",
+   "example": "Any end of a poetic line."
+  },
+  {
+   "name": "Stanza break",
+   "category": "Line & Structure",
+   "definition": "The division between groups of lines that form a unit.",
+   "usage": "Organize progression; create rest or shift.",
+   "example": "Any multi-stanza poem."
+  },
+  {
+   "name": "White space",
+   "category": "Line & Structure",
+   "definition": "The deliberate use of blank space on the page as a structural or expressive element.",
+   "usage": "Silence, isolation, visual form, or breath.",
+   "example": "Concrete poetry or large gaps between stanzas."
+  },
+  {
+   "name": "Indentation",
+   "category": "Line & Structure",
+   "definition": "The horizontal placement of lines relative to the left margin.",
+   "usage": "Visual hierarchy, subordination, or shape.",
+   "example": "Varied indents in free verse or shaped poems."
+  },
+  {
+   "name": "Visual lineation",
+   "category": "Line & Structure",
+   "definition": "Line breaks and spacing chosen primarily for visual effect.",
+   "usage": "Shape and spatial meaning.",
+   "example": "Poems that use the page as a visual field."
+  },
+  {
+   "name": "Irregular lineation",
+   "category": "Line & Structure",
+   "definition": "Line lengths and breaks that do not follow a fixed pattern.",
+   "usage": "Organic or expressive free-verse movement.",
+   "example": "Most free verse."
+  },
+  {
+   "name": "Run-on line",
+   "category": "Line & Structure",
+   "definition": "Another term for an enjambed line.",
+   "usage": "Same uses as enjambment.",
+   "example": "Any line whose sense continues to the next."
+  },
+  {
+   "name": "End-stopped line",
+   "category": "Line & Structure",
+   "definition": "A line that is end-stopped.",
+   "usage": "Same uses as end-stopping.",
+   "example": "A line with terminal pause."
+  },
+  {
+   "name": "Stanzaic variation",
+   "category": "Line & Structure",
+   "definition": "Changing stanza forms within a single poem.",
+   "usage": "Mark shifts in tone, speaker, or section.",
+   "example": "A poem that moves from quatrains to tercets."
+  },
+  {
+   "name": "Refrain structure",
+   "category": "Line & Structure",
+   "definition": "A form organized around the regular return of a refrain.",
+   "usage": "Musical and thematic return.",
+   "example": "Ballades, villanelles, many songs."
+  },
+  {
+   "name": "Circular structure",
+   "category": "Line & Structure",
+   "definition": "A poem that returns at the end to its beginning image, phrase, or situation.",
+   "usage": "Closure, inevitability, or transformed return.",
+   "example": "Many lyrics that end where they began, changed."
+  },
+  {
+   "name": "Linear structure",
+   "category": "Line & Structure",
+   "definition": "A structure that progresses steadily from beginning to end without return.",
+   "usage": "Narrative or argumentative drive.",
+   "example": "A poem that moves forward without circling back."
+  },
+  {
+   "name": "Fragmentary structure",
+   "category": "Line & Structure",
+   "definition": "A structure composed of incomplete or broken units.",
+   "usage": "Modernist rupture; trauma or incompletion.",
+   "example": "Poems of shards and gaps."
+  },
+  {
+   "name": "Episodic structure",
+   "category": "Line & Structure",
+   "definition": "A structure of relatively independent episodes or sections.",
+   "usage": "Series of moments rather than continuous plot.",
+   "example": "A sequence of related but separable scenes."
+  },
+  {
+   "name": "Parallel structure",
+   "category": "Line & Structure",
+   "definition": "Structural units that mirror one another.",
+   "usage": "Balance and comparison.",
+   "example": "Matching stanzas or sections."
+  },
+  {
+   "name": "Symmetrical structure",
+   "category": "Line & Structure",
+   "definition": "A structure with balanced, mirror-like arrangement.",
+   "usage": "Formal beauty and closure.",
+   "example": "A-B-C-B-A or similar."
+  },
+  {
+   "name": "Asymmetrical structure",
+   "category": "Line & Structure",
+   "definition": "A structure that deliberately avoids balance.",
+   "usage": "Openness, tension, or modern irregularity.",
+   "example": "Uneven stanza lengths or sections."
+  },
+  {
+   "name": "Frame structure",
+   "category": "Line & Structure",
+   "definition": "A narrative or lyric enclosed by an outer framing device.",
+   "usage": "Distance, context, or multiple perspectives.",
+   "example": "A poem that begins and ends with the same scene or speaker."
+  },
+  {
+   "name": "Ring structure",
+   "category": "Line & Structure",
+   "definition": "Another term for ring composition.",
+   "usage": "Same uses as ring composition.",
+   "example": "Circular A-B-C-B-A design."
+  },
+  {
+   "name": "Meter",
+   "category": "Meter and Rhythm",
+   "definition": "The regular pattern of stressed and unstressed syllables in a line of verse.",
+   "usage": "Provide rhythmic backbone; vary for expressive effect.",
+   "example": "Iambic pentameter is the most common English meter."
+  },
+  {
+   "name": "Rhythm",
+   "category": "Meter and Rhythm",
+   "definition": "The patterned recurrence of sound and stress in poetry; broader than meter.",
+   "usage": "The felt movement of the line.",
+   "example": "Any patterned flow of language."
+  },
+  {
+   "name": "Foot",
+   "category": "Meter and Rhythm",
+   "definition": "The basic unit of meter, consisting of a specific combination of stressed and unstressed syllables.",
+   "usage": "Build lines by repeating or varying feet.",
+   "example": "Iamb (˘´), trochee (´˘), anapest (˘˘´), dactyl (´˘˘)."
+  },
+  {
+   "name": "Iamb",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of one unstressed syllable followed by one stressed syllable (˘´).",
+   "usage": "Natural to English speech; versatile and speech-like.",
+   "example": "“to BE or NOT to BE.”"
+  },
+  {
+   "name": "Trochee",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of one stressed syllable followed by one unstressed (´˘).",
+   "usage": "Falling rhythm; often forceful or song-like.",
+   "example": "“TYger TYger BURNing BRIGHT.”"
+  },
+  {
+   "name": "Anapest",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of two unstressed syllables followed by one stressed (˘˘´).",
+   "usage": "Galloping or light, rapid movement.",
+   "example": "“in the BLEAK midWINTer.”"
+  },
+  {
+   "name": "Dactyl",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of one stressed syllable followed by two unstressed (´˘˘).",
+   "usage": "Classical epic feel; falling, expansive rhythm.",
+   "example": "“THIS is the FORest priMEval.”"
+  },
+  {
+   "name": "Spondee",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of two stressed syllables (´´).",
+   "usage": "Weight, emphasis, or slowing.",
+   "example": "“BREAK, BREAK, BREAK.”"
+  },
+  {
+   "name": "Pyrrhic",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of two unstressed syllables (˘˘).",
+   "usage": "Lightness; usually a variation within a stronger meter.",
+   "example": "Often analyzed in combination with surrounding feet."
+  },
+  {
+   "name": "Amphibrach",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of unstressed–stressed–unstressed (˘´˘).",
+   "usage": "Gentle, rocking rhythm.",
+   "example": "“arRANGEMent.”"
+  },
+  {
+   "name": "Amphimacer",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of stressed–unstressed–stressed (´˘´); also called cretic.",
+   "usage": "Strong, deliberate cadence.",
+   "example": "“FOR-tu-NATE.”"
+  },
+  {
+   "name": "Tribrach",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of three unstressed syllables (˘˘˘).",
+   "usage": "Very light; rare in English stress-based verse.",
+   "example": "Mostly theoretical in English."
+  },
+  {
+   "name": "Molossus",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of three stressed syllables (´´´).",
+   "usage": "Extreme weight; rare.",
+   "example": "Three consecutive stresses."
+  },
+  {
+   "name": "Bacchius",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of unstressed–stressed–stressed (˘´´).",
+   "usage": "Rising then heavy.",
+   "example": "Classical quantitative foot."
+  },
+  {
+   "name": "Antibacchius",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of stressed–stressed–unstressed (´´˘).",
+   "usage": "Heavy then light.",
+   "example": "Classical quantitative foot."
+  },
+  {
+   "name": "Choriamb",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical foot of stressed–unstressed–unstressed–stressed (´˘˘´).",
+   "usage": "Classical lyric foot.",
+   "example": "Used in Aeolic meters."
+  },
+  {
+   "name": "Ionic minor",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical unit of two unstressed + two stressed (˘˘´´).",
+   "usage": "Classical quantitative measure.",
+   "example": "Greek and Latin verse."
+  },
+  {
+   "name": "Ionic major",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical unit of two stressed + two unstressed (´´˘˘).",
+   "usage": "Classical quantitative measure.",
+   "example": "Greek and Latin verse."
+  },
+  {
+   "name": "First paeon",
+   "category": "Meter and Rhythm",
+   "definition": "A foot of stressed + three unstressed (´˘˘˘).",
+   "usage": "Classical quantitative foot.",
+   "example": "Greek metrics."
+  },
+  {
+   "name": "Second paeon",
+   "category": "Meter and Rhythm",
+   "definition": "A foot of unstressed + stressed + two unstressed (˘´˘˘).",
+   "usage": "Classical quantitative foot.",
+   "example": "Greek metrics."
+  },
+  {
+   "name": "Third paeon",
+   "category": "Meter and Rhythm",
+   "definition": "A foot of two unstressed + stressed + unstressed (˘˘´˘).",
+   "usage": "Classical quantitative foot.",
+   "example": "Greek metrics."
+  },
+  {
+   "name": "Fourth paeon",
+   "category": "Meter and Rhythm",
+   "definition": "A foot of three unstressed + stressed (˘˘˘´).",
+   "usage": "Classical quantitative foot.",
+   "example": "Greek metrics."
+  },
+  {
+   "name": "Cretic",
+   "category": "Meter and Rhythm",
+   "definition": "Another name for the amphimacer (´˘´).",
+   "usage": "Strong central stress.",
+   "example": "Classical and some modern uses."
+  },
+  {
+   "name": "Palimbacchius",
+   "category": "Meter and Rhythm",
+   "definition": "Another name for the antibacchius (´´˘).",
+   "usage": "Classical foot.",
+   "example": "Greek metrics."
+  },
+  {
+   "name": "Proceleusmatic",
+   "category": "Meter and Rhythm",
+   "definition": "A foot of four unstressed syllables (˘˘˘˘).",
+   "usage": "Very light; rare.",
+   "example": "Classical theory."
+  },
+  {
+   "name": "Antispast",
+   "category": "Meter and Rhythm",
+   "definition": "A foot of unstressed–stressed–stressed–unstressed (˘´´˘).",
+   "usage": "Classical quantitative foot.",
+   "example": "Greek metrics."
+  },
+  {
+   "name": "Dochmiac",
+   "category": "Meter and Rhythm",
+   "definition": "A complex classical foot, typically ˘´´˘´ or variants, used for emotional intensity.",
+   "usage": "Greek tragedy for agitation.",
+   "example": "Dochmiac meters in Greek drama."
+  },
+  {
+   "name": "Epitrite",
+   "category": "Meter and Rhythm",
+   "definition": "A foot of three long and one short syllable in various orders (classical).",
+   "usage": "Quantitative variation.",
+   "example": "Greek and Latin metrics."
+  },
+  {
+   "name": "Monometer",
+   "category": "Meter and Rhythm",
+   "definition": "A line of one metrical foot.",
+   "usage": "Extreme brevity; rare and striking.",
+   "example": "A one-foot line."
+  },
+  {
+   "name": "Dimeter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of two metrical feet.",
+   "usage": "Short, often song-like or emphatic.",
+   "example": "Two-foot lines."
+  },
+  {
+   "name": "Trimeter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of three metrical feet.",
+   "usage": "Common in Greek drama and English hymns.",
+   "example": "Three-foot lines."
+  },
+  {
+   "name": "Tetrameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of four metrical feet.",
+   "usage": "Very common in English song and ballad.",
+   "example": "Four-foot lines."
+  },
+  {
+   "name": "Pentameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of five metrical feet.",
+   "usage": "The standard English dramatic and sonnet line.",
+   "example": "Five-foot lines; iambic pentameter."
+  },
+  {
+   "name": "Hexameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of six metrical feet.",
+   "usage": "Classical epic line; also English alexandrine.",
+   "example": "Six-foot lines; dactylic hexameter."
+  },
+  {
+   "name": "Heptameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of seven metrical feet.",
+   "usage": "Long, narrative or ballad-like.",
+   "example": "Seven-foot lines; fourteener when iambic."
+  },
+  {
+   "name": "Octameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of eight metrical feet.",
+   "usage": "Very long; often song-like or experimental.",
+   "example": "Eight-foot lines."
+  },
+  {
+   "name": "Acatalectic meter",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical line that is complete; has the full number of syllables expected.",
+   "usage": "Regular, complete cadence.",
+   "example": "A full iambic pentameter of ten syllables."
+  },
+  {
+   "name": "Catalectic meter",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical line that is missing its final unstressed syllable.",
+   "usage": "Create abruptness or strong ending.",
+   "example": "A trochaic line ending on a stress."
+  },
+  {
+   "name": "Hypercatalectic meter",
+   "category": "Meter and Rhythm",
+   "definition": "A metrical line that has an extra syllable beyond the expected pattern.",
+   "usage": "Slight overflow or feminine ending.",
+   "example": "An iambic line with an extra unstressed syllable."
+  },
+  {
+   "name": "Substitution",
+   "category": "Meter and Rhythm",
+   "definition": "Replacing the expected foot with a different one for variation.",
+   "usage": "Avoid monotony; expressively vary the rhythm.",
+   "example": "A trochee in the first position of an iambic line."
+  },
+  {
+   "name": "Metrical variation",
+   "category": "Meter and Rhythm",
+   "definition": "Any departure from the strict base meter.",
+   "usage": "Naturalness and expressive range.",
+   "example": "Inversions, substitutions, extrametrical syllables."
+  },
+  {
+   "name": "Metrical inversion",
+   "category": "Meter and Rhythm",
+   "definition": "Reversing the stress pattern of a foot (e.g., trochee for iamb).",
+   "usage": "Emphasis or variety at the start of a line.",
+   "example": "Initial trochaic substitution in iambic pentameter."
+  },
+  {
+   "name": "Stress",
+   "category": "Meter and Rhythm",
+   "definition": "The relative emphasis given to a syllable in pronunciation.",
+   "usage": "Foundation of English meter.",
+   "example": "Primary stress in a word or foot."
+  },
+  {
+   "name": "Secondary stress",
+   "category": "Meter and Rhythm",
+   "definition": "A weaker stress within a word or phrase.",
+   "usage": "Nuance in longer words and lines.",
+   "example": "The second stress in a four-syllable word."
+  },
+  {
+   "name": "Syllabic stress",
+   "category": "Meter and Rhythm",
+   "definition": "Stress determined by the syllable structure of the language.",
+   "usage": "English stress-timed rhythm.",
+   "example": "Lexical and phrasal stress."
+  },
+  {
+   "name": "Rhythmic stress",
+   "category": "Meter and Rhythm",
+   "definition": "Stress as it functions in the rhythmic pattern of the line.",
+   "usage": "The beat of the verse.",
+   "example": "Beats that form the meter."
+  },
+  {
+   "name": "Accentual verse",
+   "category": "Meter and Rhythm",
+   "definition": "Verse that counts stresses (accents) per line rather than total syllables.",
+   "usage": "Old English and some modern strong-stress meters.",
+   "example": "Four-stress alliterative line."
+  },
+  {
+   "name": "Syllabic verse",
+   "category": "Meter and Rhythm",
+   "definition": "Verse that counts syllables per line regardless of stress.",
+   "usage": "French and some modern English practice.",
+   "example": "A fixed syllable count per line."
+  },
+  {
+   "name": "Accentual-syllabic verse",
+   "category": "Meter and Rhythm",
+   "definition": "Verse that counts both stresses and syllables (the standard English tradition).",
+   "usage": "Most traditional English meters.",
+   "example": "Iambic pentameter: five stresses, ten syllables."
+  },
+  {
+   "name": "Quantitative verse",
+   "category": "Meter and Rhythm",
+   "definition": "Verse based on the length (quantity) of syllables rather than stress.",
+   "usage": "Classical Greek and Latin meters.",
+   "example": "Dactylic hexameter in Homer and Virgil."
+  },
+  {
+   "name": "Iambic monometer",
+   "category": "Meter and Rhythm",
+   "definition": "A line of one iambic foot.",
+   "usage": "Extreme brevity.",
+   "example": "A two-syllable rising line."
+  },
+  {
+   "name": "Iambic dimeter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of two iambic feet.",
+   "usage": "Short, song-like.",
+   "example": "Four-syllable rising lines."
+  },
+  {
+   "name": "Iambic trimeter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of three iambic feet.",
+   "usage": "Common in Greek drama and English hymns.",
+   "example": "Six-syllable rising lines."
+  },
+  {
+   "name": "Iambic tetrameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of four iambic feet.",
+   "usage": "Very common in English narrative and song.",
+   "example": "Eight-syllable rising lines."
+  },
+  {
+   "name": "Iambic pentameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of five iambic feet (ten syllables in rising rhythm).",
+   "usage": "The workhorse of English dramatic and narrative verse.",
+   "example": "“Shall I compare thee to a summer’s day?”"
+  },
+  {
+   "name": "Iambic hexameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of six iambic feet; the English alexandrine.",
+   "usage": "Expansive or concluding line.",
+   "example": "Twelve-syllable rising lines."
+  },
+  {
+   "name": "Trochaic dimeter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of two trochaic feet.",
+   "usage": "Short falling rhythm.",
+   "example": "Four-syllable falling lines."
+  },
+  {
+   "name": "Trochaic tetrameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of four trochaic feet.",
+   "usage": "Song-like falling rhythm; Longfellow, etc.",
+   "example": "“Hiawatha” meter."
+  },
+  {
+   "name": "Trochaic octameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of eight trochaic feet.",
+   "usage": "Long, hypnotic falling lines.",
+   "example": "Poe’s “The Raven” uses a related form."
+  },
+  {
+   "name": "Anapestic trimeter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of three anapestic feet.",
+   "usage": "Light, galloping short line.",
+   "example": "Nine-syllable rising lines."
+  },
+  {
+   "name": "Anapestic tetrameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of four anapestic feet.",
+   "usage": "Galloping narrative or comic meter.",
+   "example": "Byron’s “The Destruction of Sennacherib.”"
+  },
+  {
+   "name": "Dactylic dimeter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of two dactylic feet.",
+   "usage": "Short falling classical feel.",
+   "example": "Six-syllable falling lines."
+  },
+  {
+   "name": "Dactylic trimeter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of three dactylic feet.",
+   "usage": "Classical lyric measure.",
+   "example": "Nine-syllable falling lines."
+  },
+  {
+   "name": "Dactylic hexameter",
+   "category": "Meter and Rhythm",
+   "definition": "A line of six dactylic feet; the classical epic line.",
+   "usage": "Homeric and Virgilian epic.",
+   "example": "The meter of the Iliad and Aeneid."
+  },
+  {
+   "name": "Spondaic verse",
+   "category": "Meter and Rhythm",
+   "definition": "Verse that makes prominent use of spondees.",
+   "usage": "Weight and solemnity.",
+   "example": "Lines heavy with double stresses."
+  },
+  {
+   "name": "Blank verse",
+   "category": "Meter and Rhythm",
+   "definition": "Unrhymed iambic pentameter.",
+   "usage": "Serious, flexible, speech-like verse without rhyme.",
+   "example": "Shakespeare’s plays; Milton’s Paradise Lost."
+  },
+  {
+   "name": "Heroic verse",
+   "category": "Meter and Rhythm",
+   "definition": "Usually iambic pentameter, often in rhymed couplets (heroic couplets) or blank verse for epic.",
+   "usage": "Elevated narrative or dramatic verse.",
+   "example": "The traditional English epic and dramatic meter."
+  },
+  {
+   "name": "Common meter",
+   "category": "Meter and Rhythm",
+   "definition": "A quatrain alternating iambic tetrameter and trimeter, rhyming abcb or abab.",
+   "usage": "Hymns and ballads; Emily Dickinson.",
+   "example": "8-6-8-6 syllable pattern."
+  },
+  {
+   "name": "Long meter",
+   "category": "Meter and Rhythm",
+   "definition": "A quatrain of iambic tetrameter lines, usually rhyming abab or abcb.",
+   "usage": "Hymn form.",
+   "example": "8-8-8-8 syllable pattern."
+  },
+  {
+   "name": "Short meter",
+   "category": "Meter and Rhythm",
+   "definition": "A quatrain with lines of 6-6-8-6 syllables (iambic), common in hymns.",
+   "usage": "Hymn form.",
+   "example": "6-6-8-6 pattern."
+  },
+  {
+   "name": "Ballad meter",
+   "category": "Meter and Rhythm",
+   "definition": "Another name for common meter, especially in narrative ballads.",
+   "usage": "Traditional storytelling verse.",
+   "example": "Alternating tetrameter and trimeter."
+  },
+  {
+   "name": "Poulter's measure",
+   "category": "Meter and Rhythm",
+   "definition": "Alternating iambic hexameter and heptameter (12 and 14 syllables).",
+   "usage": "Elizabethan narrative and lyric.",
+   "example": "Long alternating lines."
+  },
+  {
+   "name": "Fourteener",
+   "category": "Meter and Rhythm",
+   "definition": "An iambic heptameter line (fourteen syllables).",
+   "usage": "Narrative and translation verse; Chapman’s Homer.",
+   "example": "Fourteen-syllable iambic lines."
+  },
+  {
+   "name": "Sprung rhythm",
+   "category": "Meter and Rhythm",
+   "definition": "Hopkins’s system in which each foot begins with a stress and may have a variable number of unstressed syllables.",
+   "usage": "Capture the energy of natural speech and strong stresses.",
+   "example": "Hopkins’s own poems."
+  },
+  {
+   "name": "Free rhythm",
+   "category": "Meter and Rhythm",
+   "definition": "Rhythm that does not follow a regular metrical pattern.",
+   "usage": "Organic, speech-based movement.",
+   "example": "Most free verse."
+  },
+  {
+   "name": "Quantitative meter",
+   "category": "Meter and Rhythm",
+   "definition": "Meter based on syllable length rather than stress.",
+   "usage": "Classical practice.",
+   "example": "Greek and Latin verse systems."
+  },
+  {
+   "name": "Accentual meter",
+   "category": "Meter and Rhythm",
+   "definition": "Meter that counts stresses per line.",
+   "usage": "Old English and strong-stress traditions.",
+   "example": "Four-stress alliterative verse."
+  },
+  {
+   "name": "Syllabic meter",
+   "category": "Meter and Rhythm",
+   "definition": "Meter that counts syllables per line.",
+   "usage": "French and some modern English.",
+   "example": "Fixed syllable counts."
+  },
+  {
+   "name": "Mixed meter",
+   "category": "Meter and Rhythm",
+   "definition": "A poem that combines different metrical patterns.",
+   "usage": "Variety and expressive shift.",
+   "example": "Changing feet or line lengths."
+  },
+  {
+   "name": "Heterometric verse",
+   "category": "Meter and Rhythm",
+   "definition": "Verse in which stanzas contain lines of different metrical lengths.",
+   "usage": "Varied stanza shape.",
+   "example": "Odes with unequal line lengths."
+  },
+  {
+   "name": "Sonnet",
+   "category": "Sonnet Forms",
+   "definition": "A 14-line poem, traditionally in iambic pentameter, with a specific rhyme scheme and a turn (volta).",
+   "usage": "Concentrated argument or emotion; formal constraint as generative force.",
+   "example": "Shakespearean, Petrarchan, Spenserian, and modern variants."
+  },
+  {
+   "name": "Petrarchan sonnet",
+   "category": "Sonnet Forms",
+   "definition": "Octave (abbaabba) + sestet (various schemes); volta usually after line 8.",
+   "usage": "Problem/solution or observation/reflection structure.",
+   "example": "Many of Milton’s and early English sonnets."
+  },
+  {
+   "name": "Shakespearean sonnet",
+   "category": "Sonnet Forms",
+   "definition": "Three quatrains (abab cdcd efef) + couplet (gg); volta often near the end.",
+   "usage": "Develop an idea through three stages then clinch it.",
+   "example": "Shakespeare’s 154 sonnets."
+  },
+  {
+   "name": "Spenserian sonnet",
+   "category": "Sonnet Forms",
+   "definition": "Rhyme scheme abab bcbc cdcd ee, linking the quatrains.",
+   "usage": "Interlocking progression.",
+   "example": "Spenser’s Amoretti."
+  },
+  {
+   "name": "Miltonic sonnet",
+   "category": "Sonnet Forms",
+   "definition": "A Petrarchan sonnet with little or no pause at the volta; more continuous argument.",
+   "usage": "Intellectual and political sonnets.",
+   "example": "Milton’s sonnets."
+  },
+  {
+   "name": "Curtal sonnet",
+   "category": "Sonnet Forms",
+   "definition": "Hopkins’s shortened sonnet: 10½ lines (6 + 4½) with a proportionally reduced structure.",
+   "usage": "Compressed intensity.",
+   "example": "Hopkins’s “Pied Beauty.”"
+  },
+  {
+   "name": "Terza rima",
+   "category": "Stanza Forms",
+   "definition": "Interlocking three-line stanzas rhyming aba bcb cdc…",
+   "usage": "Forward drive with continuous linkage.",
+   "example": "Dante’s Divine Comedy; Shelley’s “Ode to the West Wind.”"
+  },
+  {
+   "name": "Ottava rima",
+   "category": "Stanza Forms",
+   "definition": "Eight-line stanza rhyming abababcc, usually in iambic pentameter.",
+   "usage": "Narrative with a witty or conclusive couplet.",
+   "example": "Byron’s Don Juan; Yeats’s “Sailing to Byzantium.”"
+  },
+  {
+   "name": "Rhyme royal",
+   "category": "Stanza Forms",
+   "definition": "A seven-line stanza in iambic pentameter rhyming ababbcc.",
+   "usage": "Chaucerian narrative and lyric.",
+   "example": "Chaucer’s Troilus and Criseyde."
+  },
+  {
+   "name": "Spenserian stanza",
+   "category": "Stanza Forms",
+   "definition": "Nine-line stanza: eight iambic pentameters + one alexandrine, rhyming ababbcbcc.",
+   "usage": "Rich, slow narrative movement.",
+   "example": "Spenser’s The Faerie Queene."
+  },
+  {
+   "name": "Heroic couplet",
+   "category": "Stanza Forms",
+   "definition": "A pair of rhymed iambic pentameter lines, often end-stopped and self-contained.",
+   "usage": "Neoclassical clarity, wit, and closure.",
+   "example": "Pope’s Essay on Man and The Rape of the Lock."
+  },
+  {
+   "name": "Rhyming couplet",
+   "category": "Stanza Forms",
+   "definition": "Any two consecutive rhyming lines.",
+   "usage": "Closure, epigram, or simple pairing.",
+   "example": "The final couplet of a Shakespearean sonnet."
+  },
+  {
+   "name": "Quatrain",
+   "category": "Stanza Forms",
+   "definition": "A four-line stanza.",
+   "usage": "The most common English stanza form.",
+   "example": "Ballad stanzas, hymn stanzas, many lyrics."
+  },
+  {
+   "name": "Tercet",
+   "category": "Stanza Forms",
+   "definition": "A three-line stanza.",
+   "usage": "Compact unit; used in terza rima, villanelle, etc.",
+   "example": "Any three-line group."
+  },
+  {
+   "name": "Cinquain",
+   "category": "Stanza Forms",
+   "definition": "A five-line stanza or poem; also a modern syllabic form (2-4-6-8-2).",
+   "usage": "Short lyric or modern constraint.",
+   "example": "Adelaide Crapsey’s cinquains."
+  },
+  {
+   "name": "Sestet",
+   "category": "Stanza Forms",
+   "definition": "A six-line stanza, or the last six lines of a Petrarchan sonnet.",
+   "usage": "Resolution or development after an octave.",
+   "example": "The sestet of a sonnet."
+  },
+  {
+   "name": "Octave",
+   "category": "Stanza Forms",
+   "definition": "An eight-line stanza, or the first eight lines of a Petrarchan sonnet.",
+   "usage": "Statement or problem section.",
+   "example": "The octave of a sonnet."
+  },
+  {
+   "name": "Couplet",
+   "category": "Stanza Forms",
+   "definition": "A two-line stanza or unit, often rhymed.",
+   "usage": "Epigrammatic force or simple pairing.",
+   "example": "Any two-line unit."
+  },
+  {
+   "name": "Triplet",
+   "category": "Stanza Forms",
+   "definition": "A three-line rhyming unit (aaa).",
+   "usage": "Emphasis or variation within a larger form.",
+   "example": "A rhymed tercet."
+  },
+  {
+   "name": "Monostich",
+   "category": "Stanza Forms",
+   "definition": "A single-line poem or stanza.",
+   "usage": "Extreme compression.",
+   "example": "A complete poem in one line."
+  },
+  {
+   "name": "Blank verse",
+   "category": "Poetic Forms",
+   "definition": "Unrhymed iambic pentameter.",
+   "usage": "Serious, flexible, speech-like verse without rhyme.",
+   "example": "Shakespeare’s plays; Milton’s Paradise Lost."
+  },
+  {
+   "name": "Free verse",
+   "category": "Poetic Forms",
+   "definition": "Poetry that does not follow a regular meter or rhyme scheme.",
+   "usage": "Organic form; modern and contemporary default for many poets.",
+   "example": "Whitman, Williams, much 20th–21st century poetry."
+  },
+  {
+   "name": "Prose poetry",
+   "category": "Poetic Forms",
+   "definition": "A composition that looks like prose but uses poetic techniques of imagery, rhythm, and compression.",
+   "usage": "Blur genre boundaries; lyric intensity without line breaks.",
+   "example": "Baudelaire’s Paris Spleen; many contemporary prose poems."
+  },
+  {
+   "name": "Concrete poetry",
+   "category": "Poetic Forms",
+   "definition": "Poetry in which the visual arrangement of words on the page is an essential part of the meaning.",
+   "usage": "Shape as content; visual wit or embodiment.",
+   "example": "George Herbert’s “Easter Wings”; modern pattern poems."
+  },
+  {
+   "name": "Visual poetry",
+   "category": "Poetic Forms",
+   "definition": "Poetry that emphasizes visual design, including but not limited to concrete poetry.",
+   "usage": "Page as visual field.",
+   "example": "Any poem whose look is integral to its meaning."
+  },
+  {
+   "name": "Shape poetry",
+   "category": "Poetic Forms",
+   "definition": "Poetry written in the shape of its subject.",
+   "usage": "Visual representation of content.",
+   "example": "A poem about a tree shaped like a tree."
+  },
+  {
+   "name": "Acrostic",
+   "category": "Poetic Forms",
+   "definition": "A poem in which the first letters of each line spell a word or message.",
+   "usage": "Hidden dedication or playful constraint.",
+   "example": "Many Renaissance and modern acrostics."
+  },
+  {
+   "name": "Telestich",
+   "category": "Poetic Forms",
+   "definition": "A poem in which the last letters of each line spell a word or message.",
+   "usage": "Hidden message at line ends.",
+   "example": "Rare constrained form."
+  },
+  {
+   "name": "Mesostich",
+   "category": "Poetic Forms",
+   "definition": "A poem in which letters in the middle of lines spell a word or message.",
+   "usage": "Hidden medial message.",
+   "example": "Rare constrained form."
+  },
+  {
+   "name": "Abecedarian",
+   "category": "Poetic Forms",
+   "definition": "A poem in which lines or stanzas begin with successive letters of the alphabet.",
+   "usage": "Alphabetical constraint and progression.",
+   "example": "Psalm 119; modern abecedarians."
+  },
+  {
+   "name": "Anagrammatic poetry",
+   "category": "Poetic Forms",
+   "definition": "Poetry that rearranges the letters of a word or phrase to form new words or lines.",
+   "usage": "Letter-play and constraint.",
+   "example": "Poems built from anagrams of a source phrase."
+  },
+  {
+   "name": "Cento",
+   "category": "Poetic Forms",
+   "definition": "A poem composed entirely of lines or phrases taken from other poems.",
+   "usage": "Intertextual collage; homage or critique.",
+   "example": "Classical and modern centos."
+  },
+  {
+   "name": "Found poetry",
+   "category": "Poetic Forms",
+   "definition": "Poetry created by selecting and arranging existing text not originally intended as poetry.",
+   "usage": "Reveal the poetic in the ordinary or bureaucratic.",
+   "example": "Erasure and cut-up techniques."
+  },
+  {
+   "name": "Erasure poetry",
+   "category": "Poetic Forms",
+   "definition": "A form of found poetry created by erasing words from an existing text, leaving a new poem.",
+   "usage": "Reveal, critique, or transform a source text.",
+   "example": "Contemporary erasure projects."
+  },
+  {
+   "name": "Cut-up poetry",
+   "category": "Poetic Forms",
+   "definition": "Poetry made by cutting up existing text and rearranging the pieces.",
+   "usage": "Chance and collage; Burroughs and others.",
+   "example": "Randomized or recomposed fragments."
+  },
+  {
+   "name": "Ekphrastic poetry",
+   "category": "Poetic Forms",
+   "definition": "Poetry that responds to or describes a work of visual art.",
+   "usage": "Dialogue between media; meditation on representation.",
+   "example": "Keats’s “Ode on a Grecian Urn”; many modern ekphrases."
+  },
+  {
+   "name": "Persona poem",
+   "category": "Poetic Forms",
+   "definition": "A poem written in the voice of a character or mask distinct from the poet.",
+   "usage": "Explore other perspectives; create dramatic distance.",
+   "example": "Any dramatic monologue or clearly fictional voice."
+  },
+  {
+   "name": "Dramatic monologue",
+   "category": "Poetic Forms",
+   "definition": "A poem in the voice of a single speaker (not the poet) addressing a silent listener at a critical moment.",
+   "usage": "Character revelation through speech; Browning’s specialty.",
+   "example": "Browning’s “My Last Duchess.”"
+  },
+  {
+   "name": "Soliloquy poem",
+   "category": "Poetic Forms",
+   "definition": "A poem in the form of a soliloquy—speech by a character alone, revealing inner thought.",
+   "usage": "Interiority and self-address.",
+   "example": "Poems that stage private speech."
+  },
+  {
+   "name": "Epistolary poem",
+   "category": "Poetic Forms",
+   "definition": "A poem in the form of a letter.",
+   "usage": "Address, intimacy, or historical voice.",
+   "example": "Poems written as correspondence."
+  },
+  {
+   "name": "Villanelle",
+   "category": "Poetic Forms",
+   "definition": "19 lines: five tercets + a quatrain, with two refrains and two repeating rhymes.",
+   "usage": "Obsession, circularity, intensifying return.",
+   "example": "Dylan Thomas’s “Do not go gentle into that good night.”"
+  },
+  {
+   "name": "Sestina",
+   "category": "Poetic Forms",
+   "definition": "Six stanzas of six lines each + a three-line envoi; end-words repeat in a rotating pattern.",
+   "usage": "Meditative circling around a set of key terms.",
+   "example": "Elizabeth Bishop’s “Sestina.”"
+  },
+  {
+   "name": "Pantoum",
+   "category": "Poetic Forms",
+   "definition": "A series of quatrains in which the second and fourth lines of each stanza become the first and third of the next.",
+   "usage": "Hypnotic, interlocking repetition with gradual shift.",
+   "example": "Modern English pantoums exploring memory or trauma."
+  },
+  {
+   "name": "Ghazal",
+   "category": "Poetic Forms",
+   "definition": "A series of autonomous couplets linked by a repeated refrain (radif) and rhyme (qafia), often on love or loss.",
+   "usage": "Independent yet thematically related couplets; Persian/Urdu tradition.",
+   "example": "Agha Shahid Ali’s English ghazals."
+  },
+  {
+   "name": "Haiku",
+   "category": "Poetic Forms",
+   "definition": "A short poem, traditionally 5-7-5 syllables in Japanese, often presenting a moment of perception linked to nature and season.",
+   "usage": "Brevity, suggestion, seasonal reference (kigo), cutting word (kireji).",
+   "example": "Bashō’s frog-pond haiku."
+  },
+  {
+   "name": "Tanka",
+   "category": "Poetic Forms",
+   "definition": "A five-line Japanese form (traditionally 5-7-5-7-7) that often adds a more personal or emotional response to the haiku-like opening.",
+   "usage": "Slightly longer lyric moment than haiku.",
+   "example": "Classical Japanese tanka sequences."
+  },
+  {
+   "name": "Renga",
+   "category": "Poetic Forms",
+   "definition": "A collaborative linked-verse form in which poets alternate stanzas following complex rules.",
+   "usage": "Communal composition and seasonal progression.",
+   "example": "Japanese collaborative sequences."
+  },
+  {
+   "name": "Senryū",
+   "category": "Poetic Forms",
+   "definition": "A short Japanese form similar to haiku in length but focused on human nature and often humorous or satirical.",
+   "usage": "Witty observation of people rather than nature.",
+   "example": "Comic or pointed three-line poems."
+  },
+  {
+   "name": "Limerick",
+   "category": "Poetic Forms",
+   "definition": "A five-line comic poem with rhyme scheme aabba and a distinctive bouncing meter.",
+   "usage": "Humor, nonsense, light satire.",
+   "example": "Edward Lear’s limericks."
+  },
+  {
+   "name": "Ode",
+   "category": "Poetic Forms",
+   "definition": "A lyric poem of elevated style addressing a person, thing, or abstract entity, often in stanzas of varied length.",
+   "usage": "Praise, meditation, public or private celebration.",
+   "example": "Keats’s odes; Horace’s odes."
+  },
+  {
+   "name": "Elegy",
+   "category": "Poetic Forms",
+   "definition": "A poem of mourning, usually for a particular person, that may also reflect on larger themes of loss and mortality.",
+   "usage": "Grief, consolation, or philosophical reflection.",
+   "example": "Milton’s “Lycidas”; Gray’s “Elegy Written in a Country Churchyard.”"
+  },
+  {
+   "name": "Epitaph",
+   "category": "Poetic Forms",
+   "definition": "A short poem or inscription suitable for a tombstone; a brief memorial poem.",
+   "usage": "Compressed memorial statement.",
+   "example": "Any short poem for the dead."
+  },
+  {
+   "name": "Epigram",
+   "category": "Poetic Forms",
+   "definition": "A short, witty, often satirical poem or statement.",
+   "usage": "Pointed observation in compressed form.",
+   "example": "Many of Martial’s or Pope’s couplets."
+  },
+  {
+   "name": "Dirge",
+   "category": "Poetic Forms",
+   "definition": "A mournful song or poem for the dead; a funeral lament.",
+   "usage": "Communal or ritual mourning.",
+   "example": "Funeral songs and poems."
+  },
+  {
+   "name": "Hymn",
+   "category": "Poetic Forms",
+   "definition": "A religious song or poem of praise, often in stanzas suitable for singing.",
+   "usage": "Devotional and communal voice.",
+   "example": "Traditional Christian hymns."
+  },
+  {
+   "name": "Psalm",
+   "category": "Poetic Forms",
+   "definition": "A sacred song or poem, especially from the biblical Book of Psalms; any poem of praise or lament to the divine.",
+   "usage": "Devotional intensity.",
+   "example": "Biblical psalms and modern imitations."
+  },
+  {
+   "name": "Madrigal",
+   "category": "Poetic Forms",
+   "definition": "Originally a short secular lyric set to music; later a poetic form of varying length and rhyme.",
+   "usage": "Musical, often amorous lyric.",
+   "example": "Renaissance madrigal verse."
+  },
+  {
+   "name": "Aubade",
+   "category": "Poetic Forms",
+   "definition": "A dawn poem, often about lovers parting at daybreak.",
+   "usage": "Morning, separation, and fleeting intimacy.",
+   "example": "Poems of dawn and farewell."
+  },
+  {
+   "name": "Nocturne",
+   "category": "Poetic Forms",
+   "definition": "A poem of the night; a night-piece.",
+   "usage": "Night atmosphere, meditation, or mystery.",
+   "example": "Poems set at night."
+  },
+  {
+   "name": "Pastoral",
+   "category": "Poetic Forms",
+   "definition": "Poetry that idealizes rural life and shepherds; a mode rather than a fixed form.",
+   "usage": "Idealized nature and simplicity.",
+   "example": "Classical eclogues; modern rural lyrics."
+  },
+  {
+   "name": "Idyllic poem",
+   "category": "Poetic Forms",
+   "definition": "A short poem of peaceful, idealized rural or domestic life.",
+   "usage": "Calm beauty and simplicity.",
+   "example": "Idylls of quiet scenes."
+  },
+  {
+   "name": "Bucolic poem",
+   "category": "Poetic Forms",
+   "definition": "Pastoral poetry concerned with shepherds and rural life (from Greek boukolos, herdsman).",
+   "usage": "Classical pastoral tradition.",
+   "example": "Theocritus and Virgil’s pastoral poems."
+  },
+  {
+   "name": "Georgic",
+   "category": "Poetic Forms",
+   "definition": "Poetry about rural labor and agriculture; instructional and descriptive.",
+   "usage": "Work, land, and practical knowledge.",
+   "example": "Virgil’s Georgics."
+  },
+  {
+   "name": "Eclogue",
+   "category": "Poetic Forms",
+   "definition": "A short pastoral dialogue or monologue, often between shepherds.",
+   "usage": "Classical pastoral form.",
+   "example": "Virgil’s Eclogues."
+  },
+  {
+   "name": "Ballad",
+   "category": "Poetic Forms",
+   "definition": "A narrative poem, often in quatrains with alternating tetrameter and trimeter and a simple rhyme scheme, originally oral.",
+   "usage": "Storytelling with refrain and incremental repetition.",
+   "example": "Traditional folk ballads; literary ballads by Coleridge, Keats, etc."
+  },
+  {
+   "name": "Lay",
+   "category": "Poetic Forms",
+   "definition": "A short narrative poem, often of romance or adventure; also a song.",
+   "usage": "Medieval and romantic narrative.",
+   "example": "Breton lays; Scott’s lays."
+  },
+  {
+   "name": "Lai",
+   "category": "Poetic Forms",
+   "definition": "A medieval French lyric or short narrative form with varied stanza structures and rhyme.",
+   "usage": "Medieval courtly and narrative verse.",
+   "example": "Marie de France’s lais."
+  },
+  {
+   "name": "Rondeau",
+   "category": "Poetic Forms",
+   "definition": "A fixed form with a refrain and limited rhyme (typically 15 lines with only two rhymes).",
+   "usage": "Musical return and constraint.",
+   "example": "Medieval and later rondeaux."
+  },
+  {
+   "name": "Rondel",
+   "category": "Poetic Forms",
+   "definition": "A fixed form related to the rondeau, usually 13 or 14 lines with a two-rhyme scheme and refrain.",
+   "usage": "Circular lyric form.",
+   "example": "Medieval and Renaissance rondels."
+  },
+  {
+   "name": "Roundel",
+   "category": "Poetic Forms",
+   "definition": "A variation of the rondeau, notably used by Swinburne (11 lines with refrain).",
+   "usage": "Compact refrain form.",
+   "example": "Swinburne’s roundels."
+  },
+  {
+   "name": "Narrative voice",
+   "category": "Voice & Narrative",
+   "definition": "The voice or perspective through which a story is told.",
+   "usage": "Control distance, reliability, and tone.",
+   "example": "First-person, third-person, etc."
+  },
+  {
+   "name": "Persona",
+   "category": "Voice & Narrative",
+   "definition": "The speaker or mask adopted by the poet; a created voice distinct from the biographical author.",
+   "usage": "Explore other perspectives; create dramatic distance.",
+   "example": "Any dramatic monologue or poem in a clearly fictional voice."
+  },
+  {
+   "name": "Speaker",
+   "category": "Voice & Narrative",
+   "definition": "The voice that utters the poem; may or may not be the poet.",
+   "usage": "The immediate source of the poem’s language.",
+   "example": "The “I” of a lyric."
+  },
+  {
+   "name": "Dramatic speaker",
+   "category": "Voice & Narrative",
+   "definition": "A speaker clearly distinct from the poet, engaged in a dramatic situation.",
+   "usage": "Character and situation drive the poem.",
+   "example": "Browning’s dukes and monks."
+  },
+  {
+   "name": "Unreliable speaker",
+   "category": "Voice & Narrative",
+   "definition": "A speaker whose account or judgment the reader has reason to doubt.",
+   "usage": "Irony, psychological complexity, or social critique.",
+   "example": "Many Browning monologues; modern persona poems with clear bias."
+  },
+  {
+   "name": "Characterization",
+   "category": "Voice & Narrative",
+   "definition": "The creation and revelation of character in a poem.",
+   "usage": "Make figures vivid and motivated.",
+   "example": "Direct statement or indirect showing."
+  },
+  {
+   "name": "Direct characterization",
+   "category": "Voice & Narrative",
+   "definition": "Explicitly stating a character’s traits.",
+   "usage": "Clarity and speed.",
+   "example": "“He was a proud and lonely man.”"
+  },
+  {
+   "name": "Indirect characterization",
+   "category": "Voice & Narrative",
+   "definition": "Revealing character through action, speech, appearance, or others’ reactions.",
+   "usage": "Show rather than tell; invite inference.",
+   "example": "A character’s choices and words reveal them."
+  },
+  {
+   "name": "Dialogue",
+   "category": "Voice & Narrative",
+   "definition": "Spoken exchange between characters in a poem.",
+   "usage": "Drama, conflict, and voice.",
+   "example": "Quoted speech in narrative or dramatic poems."
+  },
+  {
+   "name": "Monologue",
+   "category": "Voice & Narrative",
+   "definition": "An extended speech by one character.",
+   "usage": "Character revelation and rhetorical display.",
+   "example": "Any long speech by a single speaker."
+  },
+  {
+   "name": "Interior monologue",
+   "category": "Voice & Narrative",
+   "definition": "A representation of a character’s inner thoughts, often in a continuous flow.",
+   "usage": "Access to private consciousness.",
+   "example": "Passages of unspoken thought."
+  },
+  {
+   "name": "Stream of consciousness",
+   "category": "Voice & Narrative",
+   "definition": "A narrative mode that attempts to capture the continuous flow of a character’s thoughts and sensations.",
+   "usage": "Interiority and psychological realism.",
+   "example": "Modernist passages of unfiltered thought."
+  },
+  {
+   "name": "Soliloquy",
+   "category": "Voice & Narrative",
+   "definition": "A speech by a character alone on stage (or in a poem), revealing inner thought to the audience.",
+   "usage": "Private revelation in a public form.",
+   "example": "Hamlet’s soliloquies; poetic imitations."
+  },
+  {
+   "name": "Dramatic situation",
+   "category": "Voice & Narrative",
+   "definition": "The specific circumstances and conflict in which a speaker or characters are placed.",
+   "usage": "Ground the poem in a concrete moment.",
+   "example": "The setting and stakes of a dramatic monologue."
+  },
+  {
+   "name": "Narrative frame",
+   "category": "Voice & Narrative",
+   "definition": "An outer narrative that encloses an inner story or poem.",
+   "usage": "Distance, context, or multiple levels.",
+   "example": "A speaker who introduces another’s tale."
+  },
+  {
+   "name": "Flashback",
+   "category": "Voice & Narrative",
+   "definition": "A shift to an earlier time within the narrative present.",
+   "usage": "Reveal history or motivation.",
+   "example": "A memory interrupting the present-tense action."
+  },
+  {
+   "name": "Flash-forward",
+   "category": "Voice & Narrative",
+   "definition": "A shift to a later time within the narrative.",
+   "usage": "Foreshadow or show consequence.",
+   "example": "A glimpse of the future."
+  },
+  {
+   "name": "Foreshadowing",
+   "category": "Voice & Narrative",
+   "definition": "Hints or clues about events that will occur later.",
+   "usage": "Build anticipation or inevitability.",
+   "example": "Early images that later gain tragic force."
+  },
+  {
+   "name": "In medias res",
+   "category": "Voice & Narrative",
+   "definition": "Beginning a narrative in the middle of the action rather than at the chronological start.",
+   "usage": "Immediate engagement; fill in background later.",
+   "example": "Many epics and modern narrative poems."
+  },
+  {
+   "name": "Prolepsis",
+   "category": "Voice & Narrative",
+   "definition": "A flash-forward; also the anticipation of an objection or event.",
+   "usage": "Temporal leap forward or rhetorical anticipation.",
+   "example": "A glimpse of what is to come."
+  },
+  {
+   "name": "Analepsis",
+   "category": "Voice & Narrative",
+   "definition": "A flashback; a return to an earlier time.",
+   "usage": "Temporal leap backward.",
+   "example": "A return to prior events."
+  },
+  {
+   "name": "Narrative withholding",
+   "category": "Voice & Narrative",
+   "definition": "Deliberately delaying information the reader wants.",
+   "usage": "Suspense and delayed revelation.",
+   "example": "Holding back a key fact."
+  },
+  {
+   "name": "Delayed revelation",
+   "category": "Voice & Narrative",
+   "definition": "The late disclosure of important information.",
+   "usage": "Surprise or reconfiguration of meaning.",
+   "example": "A twist that reinterprets what came before."
+  },
+  {
+   "name": "Unreliable narration",
+   "category": "Voice & Narrative",
+   "definition": "Narration whose accuracy or good faith the reader has reason to question.",
+   "usage": "Irony and complexity.",
+   "example": "A narrator whose bias or limits are visible."
+  },
+  {
+   "name": "Focalization",
+   "category": "Voice & Narrative",
+   "definition": "The perspective through which a narrative is presented (who sees, whose consciousness filters the events).",
+   "usage": "Control information and empathy.",
+   "example": "Internal, external, or zero focalization."
+  },
+  {
+   "name": "Internal focalization",
+   "category": "Voice & Narrative",
+   "definition": "Events are filtered through a character’s consciousness.",
+   "usage": "Subjective and limited view.",
+   "example": "Seeing only what a character knows and feels."
+  },
+  {
+   "name": "External focalization",
+   "category": "Voice & Narrative",
+   "definition": "Events are described from outside, without access to characters’ thoughts.",
+   "usage": "Objective surface view.",
+   "example": "Behavior and appearance only."
+  },
+  {
+   "name": "Zero focalization",
+   "category": "Voice & Narrative",
+   "definition": "An omniscient perspective with unrestricted access to all characters and information.",
+   "usage": "God’s-eye view.",
+   "example": "Traditional omniscient narration."
+  },
+  {
+   "name": "Narrative perspective",
+   "category": "Voice & Narrative",
+   "definition": "The overall point of view from which the story is told.",
+   "usage": "Shape the reader’s relation to events.",
+   "example": "First-person, third-person limited, omniscient, etc."
+  },
+  {
+   "name": "Narrative distance",
+   "category": "Voice & Narrative",
+   "definition": "The degree of emotional or temporal distance between narrator and events or characters.",
+   "usage": "Control intimacy and irony.",
+   "example": "Close or detached telling."
+  },
+  {
+   "name": "Imagery",
+   "category": "Imagery",
+   "definition": "Language that appeals to the senses, creating mental pictures or sensory experiences.",
+   "usage": "Make abstract ideas concrete and emotionally immediate.",
+   "example": "Any vivid sensory description."
+  },
+  {
+   "name": "Visual imagery",
+   "category": "Imagery",
+   "definition": "Imagery that appeals to the sense of sight.",
+   "usage": "Primary mode for most poetry; color, shape, light, movement.",
+   "example": "Descriptions of landscape, faces, or objects."
+  },
+  {
+   "name": "Auditory imagery",
+   "category": "Imagery",
+   "definition": "Imagery that appeals to the sense of hearing.",
+   "usage": "Soundscape, music, voice, silence.",
+   "example": "Onomatopoeia and descriptions of music or noise."
+  },
+  {
+   "name": "Olfactory imagery",
+   "category": "Imagery",
+   "definition": "Imagery that appeals to the sense of smell.",
+   "usage": "Powerful memory and atmosphere triggers.",
+   "example": "The scent of rain, smoke, or flowers."
+  },
+  {
+   "name": "Gustatory imagery",
+   "category": "Imagery",
+   "definition": "Imagery that appeals to the sense of taste.",
+   "usage": "Intimacy, pleasure, or disgust.",
+   "example": "Descriptions of food, drink, or bitterness."
+  },
+  {
+   "name": "Tactile imagery",
+   "category": "Imagery",
+   "definition": "Imagery that appeals to the sense of touch.",
+   "usage": "Texture, temperature, pressure, pain.",
+   "example": "Rough stone, soft skin, cold wind."
+  },
+  {
+   "name": "Kinesthetic imagery",
+   "category": "Imagery",
+   "definition": "Imagery of movement and bodily sensation.",
+   "usage": "Convey action, tension, or physical experience.",
+   "example": "Running, falling, the feel of muscles working."
+  },
+  {
+   "name": "Organic imagery",
+   "category": "Imagery",
+   "definition": "Imagery of internal bodily sensation (hunger, thirst, fatigue, pain).",
+   "usage": "Visceral and intimate physical experience.",
+   "example": "Descriptions of hunger, ache, or breath."
+  },
+  {
+   "name": "Thermal imagery",
+   "category": "Imagery",
+   "definition": "Imagery of heat and cold.",
+   "usage": "Atmosphere and physical state.",
+   "example": "Scorching sun or biting frost."
+  },
+  {
+   "name": "Spatial imagery",
+   "category": "Imagery",
+   "definition": "Imagery of space, distance, size, and position.",
+   "usage": "Orientation and scale.",
+   "example": "Vast landscapes or confined rooms."
+  },
+  {
+   "name": "Temporal imagery",
+   "category": "Imagery",
+   "definition": "Imagery of time, duration, and change.",
+   "usage": "Memory, anticipation, and process.",
+   "example": "Clocks, seasons, aging."
+  },
+  {
+   "name": "Color imagery",
+   "category": "Imagery",
+   "definition": "Imagery focused on color.",
+   "usage": "Mood, symbolism, and visual intensity.",
+   "example": "Fields of a single dominant color."
+  },
+  {
+   "name": "Light imagery",
+   "category": "Imagery",
+   "definition": "Imagery of light, brightness, and illumination.",
+   "usage": "Revelation, hope, or clarity.",
+   "example": "Dawn, lamps, radiance."
+  },
+  {
+   "name": "Darkness imagery",
+   "category": "Imagery",
+   "definition": "Imagery of darkness, shadow, and obscurity.",
+   "usage": "Mystery, fear, or the unknown.",
+   "example": "Night, caves, shadow."
+  },
+  {
+   "name": "Nature imagery",
+   "category": "Imagery",
+   "definition": "Imagery drawn from the natural world.",
+   "usage": "Traditional and universal source of comparison.",
+   "example": "Trees, rivers, weather, animals."
+  },
+  {
+   "name": "Animal imagery",
+   "category": "Imagery",
+   "definition": "Imagery of animals and their qualities.",
+   "usage": "Character comparison and instinct.",
+   "example": "Lions for courage; snakes for deceit."
+  },
+  {
+   "name": "Floral imagery",
+   "category": "Imagery",
+   "definition": "Imagery of flowers and plants.",
+   "usage": "Beauty, transience, and growth.",
+   "example": "Roses, lilies, blooming and fading."
+  },
+  {
+   "name": "Seasonal imagery",
+   "category": "Imagery",
+   "definition": "Imagery of the seasons.",
+   "usage": "Cycles of life, mood, and time.",
+   "example": "Spring for renewal; winter for death."
+  },
+  {
+   "name": "Religious imagery",
+   "category": "Imagery",
+   "definition": "Imagery drawn from religious traditions and symbols.",
+   "usage": "Sacred resonance and moral weight.",
+   "example": "Crosses, temples, rituals."
+  },
+  {
+   "name": "Biblical imagery",
+   "category": "Imagery",
+   "definition": "Imagery specifically from the Bible.",
+   "usage": "Western cultural and moral resonance.",
+   "example": "Eden, flood, crucifixion, wilderness."
+  },
+  {
+   "name": "Mythological imagery",
+   "category": "Imagery",
+   "definition": "Imagery drawn from myth.",
+   "usage": "Archetypal depth and cultural memory.",
+   "example": "Olympian gods, underworld, heroes."
+  },
+  {
+   "name": "Cosmic imagery",
+   "category": "Imagery",
+   "definition": "Imagery of stars, planets, space, and the universe.",
+   "usage": "Scale, destiny, and wonder.",
+   "example": "Constellations, infinite space."
+  },
+  {
+   "name": "Maritime imagery",
+   "category": "Imagery",
+   "definition": "Imagery of the sea, ships, and seafaring.",
+   "usage": "Journey, danger, and the unknown.",
+   "example": "Waves, voyages, storms at sea."
+  },
+  {
+   "name": "Urban imagery",
+   "category": "Imagery",
+   "definition": "Imagery of cities and built environments.",
+   "usage": "Modern life, crowds, and architecture.",
+   "example": "Streets, buildings, traffic."
+  },
+  {
+   "name": "Rural imagery",
+   "category": "Imagery",
+   "definition": "Imagery of the countryside and rural life.",
+   "usage": "Pastoral calm or agricultural labor.",
+   "example": "Fields, farms, villages."
+  },
+  {
+   "name": "Bodily imagery",
+   "category": "Imagery",
+   "definition": "Imagery of the human body and its parts.",
+   "usage": "Intimacy, vulnerability, and mortality.",
+   "example": "Hands, heart, bones, breath."
+  },
+  {
+   "name": "Sensory juxtaposition",
+   "category": "Imagery",
+   "definition": "Placing contrasting sensory images side by side.",
+   "usage": "Heighten perception through contrast.",
+   "example": "Sweet scent against harsh sound."
+  },
+  {
+   "name": "Synesthetic imagery",
+   "category": "Imagery",
+   "definition": "Imagery that blends different senses.",
+   "usage": "Unusual, heightened perception.",
+   "example": "“A loud yellow” or “a sweet sound.”"
+  },
+  {
+   "name": "Recurring imagery",
+   "category": "Imagery",
+   "definition": "Images that return throughout a poem or sequence, accumulating meaning.",
+   "usage": "Thematic unity and development.",
+   "example": "Repeated water, light, or bird imagery."
+  },
+  {
+   "name": "Image pattern",
+   "category": "Imagery",
+   "definition": "A systematic network of related images that structures a poem’s meaning.",
+   "usage": "Coherent symbolic design.",
+   "example": "A poem organized around a set of linked images."
+  },
+  {
+   "name": "Diction",
+   "category": "Diction & Language",
+   "definition": "The choice of words and style of expression in a poem.",
+   "usage": "Tone, register, precision, and atmosphere all depend on diction.",
+   "example": "Elevated vs. colloquial, archaic vs. contemporary."
+  },
+  {
+   "name": "Elevated diction",
+   "category": "Diction & Language",
+   "definition": "Formal, often archaic or Latinate vocabulary associated with high style.",
+   "usage": "Grandeur, seriousness, or distance.",
+   "example": "Miltonic or neoclassical poetic diction."
+  },
+  {
+   "name": "Colloquial diction",
+   "category": "Diction & Language",
+   "definition": "Everyday, informal language.",
+   "usage": "Intimacy, realism, or democratic tone.",
+   "example": "Many modern and spoken-word poems."
+  },
+  {
+   "name": "Archaic diction",
+   "category": "Diction & Language",
+   "definition": "Deliberately old-fashioned vocabulary.",
+   "usage": "Historical atmosphere or elevated distance.",
+   "example": "“Thee,” “thou,” “ere,” “whilom.”"
+  },
+  {
+   "name": "Formal diction",
+   "category": "Diction & Language",
+   "definition": "Careful, correct, and often impersonal language.",
+   "usage": "Seriousness and decorum.",
+   "example": "Official or ceremonial tone."
+  },
+  {
+   "name": "Informal diction",
+   "category": "Diction & Language",
+   "definition": "Relaxed, everyday language short of full colloquialism.",
+   "usage": "Approachability.",
+   "example": "Conversational but not slangy."
+  },
+  {
+   "name": "Vernacular",
+   "category": "Diction & Language",
+   "definition": "The native or everyday language of a people or region.",
+   "usage": "Local color and authenticity.",
+   "example": "Regional speech in poetry."
+  },
+  {
+   "name": "Dialect",
+   "category": "Diction & Language",
+   "definition": "A regional or social variety of language.",
+   "usage": "Character, place, and identity.",
+   "example": "Poems written in a specific dialect."
+  },
+  {
+   "name": "Neologism",
+   "category": "Diction & Language",
+   "definition": "A newly coined word or expression.",
+   "usage": "Freshness, precision, or playful invention.",
+   "example": "Hopkins’s “inscape”; contemporary coinages."
+  },
+  {
+   "name": "Archaism",
+   "category": "Diction & Language",
+   "definition": "The use of deliberately old-fashioned words or forms.",
+   "usage": "Historical atmosphere or elevated distance.",
+   "example": "“Thee,” “thou,” “ere.”"
+  },
+  {
+   "name": "Coinage",
+   "category": "Diction & Language",
+   "definition": "The invention of a new word; a neologism.",
+   "usage": "Lexical creativity.",
+   "example": "Any newly minted term."
+  },
+  {
+   "name": "Portmanteau",
+   "category": "Diction & Language",
+   "definition": "A word formed by blending the sounds and meanings of two others.",
+   "usage": "Compression and inventiveness.",
+   "example": "“Smoke + fog = smog”; Carroll’s “chortle.”"
+  },
+  {
+   "name": "Ambiguity",
+   "category": "Diction & Language",
+   "definition": "The capacity of a word, phrase, or text to support more than one interpretation.",
+   "usage": "Richness and openness; controlled multiplicity of meaning.",
+   "example": "Empson’s seven types; many poetic cruxes."
+  },
+  {
+   "name": "Lexical ambiguity",
+   "category": "Diction & Language",
+   "definition": "Ambiguity arising from a word’s multiple meanings.",
+   "usage": "Pun and layered sense.",
+   "example": "A word that can mean two different things."
+  },
+  {
+   "name": "Semantic ambiguity",
+   "category": "Diction & Language",
+   "definition": "Ambiguity at the level of meaning more broadly.",
+   "usage": "Open interpretation.",
+   "example": "Unclear reference or sense."
+  },
+  {
+   "name": "Polysemy",
+   "category": "Diction & Language",
+   "definition": "The coexistence of many possible meanings for a word or phrase.",
+   "usage": "Richness of a single term.",
+   "example": "A word with a network of related senses."
+  },
+  {
+   "name": "Homonymy",
+   "category": "Diction & Language",
+   "definition": "Words that share the same form but have different meanings and origins.",
+   "usage": "Pun and potential confusion.",
+   "example": "“Bank” (river) and “bank” (money)."
+  },
+  {
+   "name": "Homograph",
+   "category": "Diction & Language",
+   "definition": "Words that are spelled the same but have different meanings or pronunciations.",
+   "usage": "Visual identity, possible different sound.",
+   "example": "“Lead” (metal) and “lead” (guide)."
+  },
+  {
+   "name": "Homophone",
+   "category": "Diction & Language",
+   "definition": "Words that sound the same but have different meanings or spellings.",
+   "usage": "Sound-based pun.",
+   "example": "“Right” and “write.”"
+  },
+  {
+   "name": "Double entendre",
+   "category": "Diction & Language",
+   "definition": "A phrase that can be understood in two ways, one of which is often risqué or ironic.",
+   "usage": "Wit and layered meaning.",
+   "example": "A remark with an innocent and a suggestive reading."
+  },
+  {
+   "name": "Pun",
+   "category": "Diction & Language",
+   "definition": "A play on the multiple meanings of a word or on words that sound alike.",
+   "usage": "Wit, double sense, or thematic linking.",
+   "example": "Shakespearean wordplay; modern light verse."
+  },
+  {
+   "name": "Paronomasia",
+   "category": "Diction & Language",
+   "definition": "A play on words that sound alike but have different meanings; broader term for punning.",
+   "usage": "Humor, ambiguity, or layered sense.",
+   "example": "“A little more than kin, and less than kind.” — Hamlet"
+  },
+  {
+   "name": "Malapropism",
+   "category": "Diction & Language",
+   "definition": "The mistaken use of a word in place of a similar-sounding one, often with comic effect.",
+   "usage": "Character comedy or satire of pretension.",
+   "example": "“He’s the pineapple of politeness” for “pinnacle.”"
+  },
+  {
+   "name": "Mot juste",
+   "category": "Diction & Language",
+   "definition": "The exact right word for a particular context (Flaubert’s ideal).",
+   "usage": "Seek the single most accurate and resonant term.",
+   "example": "The word that feels inevitable once found."
+  },
+  {
+   "name": "Semantic field",
+   "category": "Diction & Language",
+   "definition": "A set of words related in meaning and covering a particular conceptual domain.",
+   "usage": "Coherent vocabulary for a theme.",
+   "example": "Words of light, or of warfare, clustered together."
+  },
+  {
+   "name": "Lexical field",
+   "category": "Diction & Language",
+   "definition": "Another term for a semantic field; a group of related words.",
+   "usage": "Same uses as semantic field.",
+   "example": "A network of related terms."
+  },
+  {
+   "name": "Connotation",
+   "category": "Diction & Language",
+   "definition": "The associated or secondary meanings and emotional overtones of a word.",
+   "usage": "Emotional coloring and implication.",
+   "example": "“Home” vs. “house.”"
+  },
+  {
+   "name": "Denotation",
+   "category": "Diction & Language",
+   "definition": "The literal, dictionary meaning of a word.",
+   "usage": "Clarity and precision; base layer of sense.",
+   "example": "The primary definition before connotations."
+  },
+  {
+   "name": "Semantic shift",
+   "category": "Diction & Language",
+   "definition": "A change in a word’s meaning over time or within a text.",
+   "usage": "Historical or contextual evolution of sense.",
+   "example": "A word that narrows, widens, or alters its meaning."
+  },
+  {
+   "name": "Wordplay",
+   "category": "Diction & Language",
+   "definition": "Any playful or artful manipulation of words and their meanings or sounds.",
+   "usage": "Wit, pleasure, and layered sense.",
+   "example": "Puns, anagrams, and other verbal games."
+  },
+  {
+   "name": "Defamiliarization",
+   "category": "Diction & Language",
+   "definition": "Making the familiar strange so that it can be freshly perceived (Shklovsky’s ostranenie).",
+   "usage": "Renew attention; resist automatized perception.",
+   "example": "Unusual description of ordinary objects or acts."
+  },
+  {
+   "name": "Verbal collage",
+   "category": "Diction & Language",
+   "definition": "A composition made by assembling fragments of language from different sources.",
+   "usage": "Juxtaposition and intertextual density.",
+   "example": "Poems built from quoted or found scraps."
+  },
+  {
+   "name": "Polyphony",
+   "category": "Diction & Language",
+   "definition": "The presence of multiple independent voices or perspectives within a single work (Bakhtinian sense).",
+   "usage": "Complexity of viewpoint; resistance to single authority.",
+   "example": "Poems that incorporate quoted speech or competing registers."
+  },
+  {
+   "name": "Heteroglossia",
+   "category": "Diction & Language",
+   "definition": "The coexistence of different social languages, dialects, and registers within a text (Bakhtin).",
+   "usage": "Social and stylistic diversity of language.",
+   "example": "A poem that mixes high and low, official and vernacular."
+  },
+  {
+   "name": "Code-switching",
+   "category": "Diction & Language",
+   "definition": "Alternating between two or more languages or language varieties within a single text.",
+   "usage": "Identity, hybridity, or social commentary.",
+   "example": "Bilingual poems or poems that shift registers dramatically."
+  },
+  {
+   "name": "Intertextuality",
+   "category": "Diction & Language",
+   "definition": "The shaping of a text’s meaning by other texts; the web of references and echoes between works.",
+   "usage": "Dialogue with tradition; layered meaning.",
+   "example": "Allusion, quotation, parody, and response poems."
+  },
+  {
+   "name": "Metapoetry",
+   "category": "Diction & Language",
+   "definition": "Poetry that is explicitly about poetry, the act of writing, or the nature of the poem itself.",
+   "usage": "Reflect on craft, language, or the limits of representation.",
+   "example": "Poems that address the reader about the poem being written."
+  },
+  {
+   "name": "Self-reflexivity",
+   "category": "Diction & Language",
+   "definition": "A work’s awareness of itself as a constructed artifact.",
+   "usage": "Highlight artifice; question realism or sincerity.",
+   "example": "Poems that comment on their own making."
+  },
+  {
+   "name": "Prosopopoeia",
+   "category": "Diction & Language",
+   "definition": "A form of personification in which an absent or imaginary person or thing is represented as speaking.",
+   "usage": "Give voice to the dead, abstractions, or objects.",
+   "example": "Classical and Renaissance examples of speaking tombs or virtues."
+  },
+  {
+   "name": "Enargeia",
+   "category": "Diction & Language",
+   "definition": "The quality of vivid, almost visual presence in description; bringing a scene before the mind’s eye.",
+   "usage": "Rhetorical and poetic ideal of lifelike representation.",
+   "example": "Passages that make the reader feel they are witnessing the event."
+  }
+ ]
+}
