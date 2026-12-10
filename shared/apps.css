@@ -1,197 +1,281 @@
 /* Mason Carter study apps: shared design system.
-   Warm paper, slate ink, amber-brown accent, serif headings.
-   Calm reading layout: few boxes, hairline dividers, wide measure on mobile.
+   Pattern: card grid first, click a card and a calm reader opens in
+   place of the grid, inside the browser window. Cream ground, slate
+   ink, flat muted colour bands on cards, serif headings, no gradients.
    Scoped under .mcapp-scope so it never leaks into the Blogger theme.
    Apps by Mason Carter | Author (authormasoncarter.com). */
 
 .mcapp-scope{
-  --mc-paper:#fffdf6; --mc-paper2:#f8f3e6; --mc-ink:#263238; --mc-body:#33404d;
-  --mc-muted:#5d6b78; --mc-accent:#9a5b13; --mc-accent2:#7a3b2e;
-  --mc-line:#e3d9c2; --mc-chip:#f3ead6; --mc-sel:#f7e8c8;
+  --mc-ground:#fbf7e8; --mc-paper:#fffdf6; --mc-paper2:#f8f3e6;
+  --mc-ink:#263238; --mc-body:#33404d; --mc-muted:#5d6b78;
+  --mc-accent:#9a5b13; --mc-accent2:#7a3b2e; --mc-teal:#315c5b;
+  --mc-line:#e3d9c2; --mc-line-warm:#e8dcc0; --mc-sel:#f7e8c8;
   font-family:Georgia,"Times New Roman",serif; color:var(--mc-body);
   font-size:17px; line-height:1.65; box-sizing:border-box;
 }
 .mcapp-scope *,.mcapp-scope *::before,.mcapp-scope *::after{box-sizing:border-box}
 
-/* Overlay: full viewport inside the browser window, never true fullscreen.
-   Edge to edge, flat paper, no frame eating into the reading width. */
+/* Overlay: full viewport inside the browser window, never the
+   Fullscreen API. Cream ground edge to edge. */
 .mcapp-overlay{position:fixed; inset:0; z-index:99990; display:none;
-  background:var(--mc-paper); overflow:hidden}
+  background:var(--mc-ground); overflow:hidden}
 .mcapp-overlay.mcapp-open{display:flex; flex-direction:column}
 body.mcapp-locked{overflow:hidden}
 
-/* Header stays put; search and close are always reachable. */
-.mcapp-head{display:flex; align-items:center; gap:12px; padding:12px 20px 8px;
-  flex:0 0 auto}
-.mcapp-head h2{margin:0; font-size:22px; line-height:1.15; color:var(--mc-ink)}
-.mcapp-head .mcapp-sub{margin:1px 0 0; font-size:12.5px; color:var(--mc-muted);
+/* Header band: brand pill left, pill search and circular close right. */
+.mcapp-head{display:flex; align-items:center; gap:14px; flex:0 0 auto;
+  padding:12px 20px; background:var(--mc-paper);
+  border-bottom:1px solid var(--mc-line-warm)}
+.mcapp-brand{display:flex; align-items:center; gap:10px; min-width:0;
+  background:var(--mc-paper2); border:1px solid var(--mc-line-warm);
+  border-radius:999px; padding:5px 16px 5px 6px}
+.mcapp-brand-mark{display:flex; align-items:center; justify-content:center;
+  width:34px; height:34px; border-radius:50%; flex:0 0 auto;
+  background:var(--mc-teal); color:var(--mc-paper);
+  font-size:19px; font-weight:700; line-height:1}
+.mcapp-brand strong{display:block; font-size:16.5px; line-height:1.15;
+  color:var(--mc-ink); white-space:nowrap}
+.mcapp-brand small{display:block; font-size:10.5px; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--mc-accent);
+  font-family:Verdana,Geneva,sans-serif; font-weight:700}
+.mcapp-head-actions{display:flex; align-items:center; gap:10px;
+  margin-left:auto; flex:1 1 auto; justify-content:flex-end; min-width:0}
+.mcapp-search{width:100%; max-width:380px; font-size:16px; padding:10px 16px;
+  border:1px solid var(--mc-line-warm); border-radius:999px;
+  background:#fff; color:var(--mc-ink);
   font-family:Verdana,Geneva,sans-serif}
-.mcapp-close{margin-left:auto; flex:0 0 auto; cursor:pointer; border:1px solid var(--mc-accent);
-  background:transparent; color:var(--mc-accent2); border-radius:999px;
-  font-family:Verdana,Geneva,sans-serif; font-size:13.5px; font-weight:700; padding:8px 15px}
-.mcapp-close:hover{background:var(--mc-sel)}
-
-.mcapp-tools{padding:6px 20px 10px; flex:0 0 auto; display:flex; flex-direction:column;
-  gap:8px; border-bottom:1px solid var(--mc-line)}
-.mcapp-search{width:100%; max-width:560px; font-size:16px; padding:10px 14px;
-  border:1px solid var(--mc-line); border-radius:999px; background:#fff; color:var(--mc-ink);
+.mcapp-search:focus{outline:2px solid var(--mc-teal); outline-offset:1px}
+.mcapp-round-btn{flex:0 0 auto; width:42px; height:42px; border-radius:50%;
+  cursor:pointer; border:1px solid var(--mc-line-warm); background:#fff;
+  color:var(--mc-accent2); font-size:19px; line-height:1;
+  display:inline-flex; align-items:center; justify-content:center;
   font-family:Verdana,Geneva,sans-serif}
-.mcapp-search:focus{outline:2px solid var(--mc-accent); outline-offset:1px}
-/* One quiet row of filters that scrolls sideways instead of wrapping
-   into a block of pills. */
-.mcapp-chips{display:flex; flex-wrap:nowrap; gap:6px; overflow-x:auto;
-  scrollbar-width:none; padding-bottom:2px; -webkit-overflow-scrolling:touch}
-.mcapp-chips::-webkit-scrollbar{display:none}
-.mcapp-chip{flex:0 0 auto; cursor:pointer; border:1px solid transparent;
-  background:transparent; color:var(--mc-muted); border-radius:999px;
-  padding:5px 11px; font-size:12.5px; font-family:Verdana,Geneva,sans-serif}
-.mcapp-chip:hover{color:var(--mc-accent2); border-color:var(--mc-line)}
-.mcapp-chip.mcapp-on{background:var(--mc-accent); color:var(--mc-paper)}
-.mcapp-status{font-size:12.5px; color:var(--mc-muted); font-family:Verdana,Geneva,sans-serif}
-.mcapp-kbd-hint{font-size:11.5px; color:var(--mc-muted); font-family:Verdana,Geneva,sans-serif}
+.mcapp-round-btn:hover{background:var(--mc-sel); border-color:var(--mc-accent)}
+.mcapp-round-btn.mcapp-on{background:var(--mc-teal); border-color:var(--mc-teal);
+  color:var(--mc-paper)}
 
-/* Timeline strip (movements, history): small and quiet. */
-.mcapp-timeline{display:flex; gap:0; overflow-x:auto; padding:10px 20px 2px; flex:0 0 auto;
+/* Scrolling main area holds home (tabs, banner, grid) or reader. */
+.mcapp-main{flex:1 1 auto; overflow-y:auto; min-height:0;
+  -webkit-overflow-scrolling:touch}
+.mcapp-home{max-width:1180px; margin:0 auto; padding:16px 20px 28px}
+.mcapp-reader[hidden],.mcapp-home[hidden]{display:none}
+
+/* Category tabs: one scrolling row, white with a warm border,
+   active tab pale amber with a stronger border. */
+.mcapp-tabs{display:flex; flex-wrap:nowrap; gap:8px; overflow-x:auto;
+  scrollbar-width:none; padding:2px 2px 10px;
+  -webkit-overflow-scrolling:touch}
+.mcapp-tabs::-webkit-scrollbar{display:none}
+.mcapp-tab{flex:0 0 auto; cursor:pointer; background:#fff;
+  border:1px solid var(--mc-line-warm); border-radius:12px;
+  color:var(--mc-body); padding:9px 15px; font-size:13.5px;
+  font-family:Verdana,Geneva,sans-serif}
+.mcapp-tab:hover{border-color:var(--mc-accent)}
+.mcapp-tab.mcapp-on{background:var(--mc-sel); border-color:var(--mc-accent);
+  color:var(--mc-ink); font-weight:700}
+
+/* Section banner: white card, serif title, one quiet line. */
+.mcapp-banner{background:#fff; border:1px solid var(--mc-line-warm);
+  border-radius:16px; padding:20px 24px 16px; margin:0 0 18px}
+.mcapp-banner h3{margin:0 0 4px; font-size:27px; line-height:1.15;
+  color:var(--mc-ink)}
+.mcapp-banner p{margin:0; color:var(--mc-muted); line-height:1.55}
+.mcapp-status{font-size:12.5px; color:var(--mc-muted);
+  font-family:Verdana,Geneva,sans-serif; margin-top:8px}
+.mcapp-banner .mcapp-status{margin-top:8px}
+
+/* Timeline strip (movements): small and quiet, above the grid. */
+.mcapp-timeline{display:flex; gap:0; overflow-x:auto; padding:2px 2px 14px;
   scrollbar-width:thin}
-.mcapp-tl-item{flex:0 0 auto; cursor:pointer; background:none; border:none; text-align:left;
-  padding:0 14px 8px 0; position:relative; font-family:Verdana,Geneva,sans-serif;
-  color:var(--mc-muted); font-size:11.5px; max-width:160px}
-.mcapp-tl-item::before{content:""; display:block; width:9px; height:9px; border-radius:50%;
-  background:var(--mc-paper); border:2px solid var(--mc-accent); margin-bottom:5px}
-.mcapp-tl-item::after{content:""; position:absolute; top:4px; left:11px; right:0; height:1px;
-  background:var(--mc-line)}
+.mcapp-tl-item{flex:0 0 auto; cursor:pointer; background:none; border:none;
+  text-align:left; padding:0 16px 8px 0; position:relative;
+  font-family:Verdana,Geneva,sans-serif; color:var(--mc-muted);
+  font-size:11.5px; max-width:170px}
+.mcapp-tl-item::before{content:""; display:block; width:9px; height:9px;
+  border-radius:50%; background:var(--mc-paper);
+  border:2px solid var(--mc-teal); margin-bottom:5px}
+.mcapp-tl-item::after{content:""; position:absolute; top:4px; left:11px;
+  right:0; height:1px; background:var(--mc-line)}
 .mcapp-tl-item:last-child::after{display:none}
-.mcapp-tl-item strong{display:block; color:var(--mc-ink); font-size:12px; line-height:1.3}
+.mcapp-tl-item strong{display:block; color:var(--mc-ink); font-size:12px;
+  line-height:1.3}
 .mcapp-tl-item.mcapp-on{color:var(--mc-accent2)}
-.mcapp-tl-item.mcapp-on::before{background:var(--mc-accent)}
+.mcapp-tl-item.mcapp-on::before{background:var(--mc-teal)}
 
-/* Two panes on desktop: a narrow quiet list, a wide calm reading column. */
-.mcapp-panes{flex:1 1 auto; display:grid;
-  grid-template-columns:minmax(230px,300px) minmax(0,1fr); gap:0; min-height:0}
-.mcapp-list{overflow-y:auto; padding:12px 10px 24px 20px;
-  border-right:1px solid var(--mc-line)}
-.mcapp-detail{overflow-y:auto; padding:22px 40px 40px; min-width:0}
-.mcapp-count{font-size:12.5px; color:var(--mc-muted);
-  font-family:Verdana,Geneva,sans-serif; margin:2px 0 8px}
-.mcapp-item{display:block; width:100%; text-align:left; cursor:pointer; background:none;
-  border:none; border-bottom:1px solid var(--mc-line); border-radius:0;
-  padding:11px 8px 11px 10px; margin:0; font-family:inherit; color:var(--mc-body)}
-.mcapp-item:hover{background:var(--mc-paper2)}
-.mcapp-item.mcapp-sel{background:var(--mc-sel); box-shadow:inset 3px 0 0 var(--mc-accent)}
-.mcapp-item strong{display:block; font-size:16px; color:var(--mc-ink); line-height:1.35}
-.mcapp-item .mcapp-item-meta{display:block; font-size:12px; color:var(--mc-muted);
-  font-family:Verdana,Geneva,sans-serif; margin-top:2px}
-.mcapp-empty{padding:18px 6px; color:var(--mc-muted); line-height:1.6}
+/* Card grid: portrait-ish cards, whole card clickable, only a colour
+   band, title, two badges and a quiet footer. Fixed column sizing
+   keeps card width steady when the grid is filtered. */
+.mcapp-grid{display:grid; gap:16px;
+  grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.mcapp-tile{display:flex; flex-direction:column; text-align:left;
+  cursor:pointer; background:#fff; border:1px solid var(--mc-line-warm);
+  border-radius:16px; padding:0; overflow:hidden; font-family:inherit;
+  color:var(--mc-body); min-height:262px}
+.mcapp-tile:hover{border-color:var(--mc-accent);
+  box-shadow:0 4px 16px rgba(38,50,56,.10)}
+.mcapp-tile:focus-visible{outline:2px solid var(--mc-teal); outline-offset:2px}
+.mcapp-tile-visual{position:relative; display:flex; align-items:center;
+  justify-content:center; height:104px; flex:0 0 auto;
+  background:var(--mc-teal)}
+.mcapp-tile-initial{font-size:52px; line-height:1; color:var(--mc-paper);
+  font-weight:700}
+.mcapp-tile-fav{position:absolute; top:9px; right:12px; color:var(--mc-sel);
+  font-size:17px; line-height:1}
+.mcapp-tile-body{display:flex; flex-direction:column; flex:1 1 auto;
+  padding:15px 17px 13px}
+.mcapp-tile-body strong{font-size:18.5px; line-height:1.3;
+  color:var(--mc-ink)}
+.mcapp-tile-rule{display:block; width:38px; height:2px; margin:10px 0;
+  background:var(--mc-accent)}
+.mcapp-badges{display:flex; flex-wrap:wrap; gap:6px}
+.mcapp-badge{border:1px solid var(--mc-line-warm); background:var(--mc-paper2);
+  border-radius:999px; padding:3px 10px; font-size:11.5px;
+  font-family:Verdana,Geneva,sans-serif; color:var(--mc-muted);
+  max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.mcapp-tile-foot{margin-top:auto; padding-top:14px; font-size:10px;
+  letter-spacing:.16em; color:var(--mc-muted);
+  font-family:Verdana,Geneva,sans-serif; font-weight:700}
+.mcapp-empty{padding:26px 10px; color:var(--mc-muted); line-height:1.65;
+  max-width:560px}
+.mcapp-credit{font-size:12px; color:var(--mc-muted); text-align:center;
+  padding:22px 18px 4px}
+.mcapp-credit a{color:var(--mc-accent2)}
 
-/* Reading column: prose measure, plain sections, hairline dividers. */
-.mcapp-card{max-width:800px; margin:0 auto; font-size:17.5px; line-height:1.7}
-.mcapp-card .mcapp-kicker{letter-spacing:.13em; text-transform:uppercase; font-size:11px;
-  color:var(--mc-accent); font-family:Verdana,Geneva,sans-serif; font-weight:700}
-.mcapp-card h3{margin:4px 0 4px; font-size:32px; line-height:1.15; color:var(--mc-ink)}
-.mcapp-card .mcapp-dates{margin:0 0 14px; font-style:italic; color:var(--mc-accent2);
-  font-size:16px}
-.mcapp-card h4{margin:30px 0 8px; padding-top:18px; border-top:1px solid var(--mc-line);
-  font-size:18px; color:var(--mc-accent2)}
-.mcapp-card p{line-height:1.7; margin:0 0 12px}
-.mcapp-card ul,.mcapp-card ol{line-height:1.7; margin:0 0 12px; padding-left:22px}
-.mcapp-card li{margin:0 0 5px}
-.mcapp-hook{border-left:3px solid var(--mc-accent); padding:2px 0 2px 16px;
-  margin:16px 0 20px; line-height:1.65; font-size:18px; color:var(--mc-ink)}
-.mcapp-hook strong{color:var(--mc-accent2)}
-.mcapp-tags{display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 4px}
-.mcapp-tag{border:1px solid var(--mc-line); background:transparent; border-radius:999px;
-  padding:3px 10px; font-size:12.5px; font-family:Verdana,Geneva,sans-serif;
-  color:var(--mc-muted)}
+/* Reader: replaces the grid on the same cream ground. Sticky header,
+   centred reading column, generous type. */
+.mcapp-reader-head{position:sticky; top:0; z-index:5; display:flex;
+  align-items:center; gap:12px; padding:10px 20px;
+  background:var(--mc-ground); border-bottom:1px solid var(--mc-line-warm)}
+.mcapp-reader-brand{font-size:15px; font-weight:700; color:var(--mc-ink);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.mcapp-reader-actions{display:flex; gap:9px; margin-left:auto; flex:0 0 auto}
+.mcapp-card{max-width:710px; margin:0 auto; padding:34px 24px 18px;
+  font-size:17.5px; line-height:1.68}
+.mcapp-reader-body .mcapp-badges{justify-content:center}
+.mcapp-card h3{margin:14px 0 6px; font-size:31px; line-height:1.18;
+  color:var(--mc-ink); text-align:center}
+.mcapp-card .mcapp-dates{margin:0; font-style:italic;
+  color:var(--mc-accent2); font-size:16px; text-align:center}
+.mcapp-reader-rule{display:block; width:52px; height:2px;
+  background:var(--mc-accent); margin:18px auto 24px}
+.mcapp-card h4{margin:32px 0 9px; font-size:19.5px; color:var(--mc-teal)}
+.mcapp-card p{line-height:1.68; margin:0 0 13px}
+.mcapp-card ul,.mcapp-card ol{line-height:1.68; margin:0 0 13px;
+  padding-left:22px}
+.mcapp-card li{margin:0 0 6px}
+.mcapp-card a{color:var(--mc-accent2)}
+.mcapp-kicker{letter-spacing:.13em; text-transform:uppercase; font-size:11px;
+  color:var(--mc-accent); font-family:Verdana,Geneva,sans-serif;
+  font-weight:700; text-align:center}
+/* One callout style: dashed border card, used for hooks and tips. */
+.mcapp-hook,.mcapp-callout{border:1.5px dashed var(--mc-accent);
+  border-radius:14px; background:#fff; padding:16px 20px;
+  margin:20px 0 24px; line-height:1.62; font-size:17.5px;
+  color:var(--mc-ink)}
+.mcapp-hook strong,.mcapp-callout strong{color:var(--mc-accent2)}
+.mcapp-tags{display:flex; flex-wrap:wrap; gap:7px; margin:8px 0 4px}
+.mcapp-tag{border:1px solid var(--mc-line-warm); background:#fff;
+  border-radius:999px; padding:4px 12px; font-size:12.5px;
+  font-family:Verdana,Geneva,sans-serif; color:var(--mc-muted)}
 a.mcapp-tag{color:var(--mc-accent2); text-decoration:none}
 a.mcapp-tag:hover{border-color:var(--mc-accent)}
-.mcapp-actions{display:flex; flex-wrap:wrap; gap:9px; margin:22px 0 6px}
-.mcapp-btn{cursor:pointer; border:1px solid var(--mc-accent); background:transparent;
-  color:var(--mc-accent2); border-radius:999px; padding:9px 16px; font-size:13.5px;
-  font-family:Verdana,Geneva,sans-serif; font-weight:700}
-.mcapp-btn:hover{background:var(--mc-sel)}
-.mcapp-btn.mcapp-on{background:var(--mc-accent); color:var(--mc-paper)}
-.mcapp-credit{font-size:12px; color:var(--mc-muted); text-align:center;
-  padding:8px 18px 12px; flex:0 0 auto}
-.mcapp-credit a{color:var(--mc-accent2)}
-.mcapp-back{display:none; cursor:pointer; border:none; background:none;
-  color:var(--mc-accent2); font-family:Verdana,Geneva,sans-serif; font-size:14px;
-  font-weight:700; padding:10px 2px; margin:0 0 6px}
 
-/* Expand and collapse groups (history ages): plain headings, no boxes. */
-.mcapp-group{margin:0 0 4px}
-.mcapp-group-head{display:flex; align-items:baseline; gap:8px; width:100%; text-align:left;
-  cursor:pointer; background:none; border:none; border-bottom:1px solid var(--mc-line);
-  border-radius:0; padding:12px 8px 10px 10px; font-family:inherit; color:var(--mc-ink)}
-.mcapp-group-head strong{font-size:16.5px}
-.mcapp-group-head .mcapp-item-meta{font-size:12px; color:var(--mc-muted);
-  font-family:Verdana,Geneva,sans-serif}
-.mcapp-group-body{padding:2px 0 6px 8px}
-
-/* Term and concept rows: a divider and a clear tap target, not a card. */
+/* Term and concept rows: a divider and a clear tap target. */
 .mcapp-scope .mcapp-defs{display:block; margin:0 0 16px}
 .mcapp-scope .mcapp-def{border:none; border-top:1px solid var(--mc-line);
   border-radius:0; background:transparent; padding:0}
 .mcapp-scope .mcapp-def:last-child{border-bottom:1px solid var(--mc-line)}
-.mcapp-scope .mcapp-def summary{cursor:pointer; font-weight:700; color:var(--mc-ink);
-  padding:11px 26px 11px 2px; position:relative; list-style:none; line-height:1.45}
+.mcapp-scope .mcapp-def summary{cursor:pointer; font-weight:700;
+  color:var(--mc-ink); padding:11px 26px 11px 2px; position:relative;
+  list-style:none; line-height:1.45}
 .mcapp-scope .mcapp-def summary::-webkit-details-marker{display:none}
-.mcapp-scope .mcapp-def summary::after{content:"+"; position:absolute; right:4px; top:9px;
-  font-family:Verdana,Geneva,sans-serif; font-weight:400; font-size:18px;
-  color:var(--mc-accent)}
+.mcapp-scope .mcapp-def summary::after{content:"+"; position:absolute;
+  right:4px; top:9px; font-family:Verdana,Geneva,sans-serif;
+  font-weight:400; font-size:18px; color:var(--mc-accent)}
 .mcapp-scope .mcapp-def[open] summary::after{content:"\2212"}
-.mcapp-scope .mcapp-def p{margin:0 0 14px; padding:0 2px; line-height:1.7}
-.mcapp-scope .mcapp-readings{line-height:1.7; margin:0 0 16px; padding-left:20px}
-.mcapp-scope .mcapp-term-group{margin:18px 0 4px; font-size:13px; color:var(--mc-accent);
-  letter-spacing:.08em; text-transform:uppercase;
+.mcapp-scope .mcapp-def p{margin:0 0 14px; padding:0 2px; line-height:1.68}
+.mcapp-scope .mcapp-readings{line-height:1.68; margin:0 0 16px;
+  padding-left:20px}
+.mcapp-scope .mcapp-term-group{margin:18px 0 4px; font-size:13px;
+  color:var(--mc-accent); letter-spacing:.08em; text-transform:uppercase;
   font-family:Verdana,Geneva,sans-serif; font-weight:700}
-.mcapp-scope .mcapp-planned-note{margin:0 0 8px; color:var(--mc-muted); line-height:1.6}
-.mcapp-scope .mcapp-planned-articles{line-height:1.65; margin:0 0 16px; padding-left:20px}
+.mcapp-scope .mcapp-planned-note{margin:0 0 8px; color:var(--mc-muted);
+  line-height:1.6}
+.mcapp-scope .mcapp-planned-articles{line-height:1.65; margin:0 0 16px;
+  padding-left:20px}
 .mcapp-scope .mcapp-planned-articles li{margin:0 0 7px}
-/* Thinkers: one clear section each, terms nested inside. */
 .mcapp-scope .mcapp-thinker{border-top:1px solid var(--mc-line); margin:0}
 .mcapp-scope .mcapp-thinker>summary{font-size:18px; padding:14px 26px 14px 2px}
 .mcapp-scope .mcapp-thinker .mcapp-defs{margin-left:2px}
 .mcapp-scope .mcapp-application{border-left:3px solid var(--mc-line);
-  padding:2px 0 2px 14px; margin:12px 0 16px; line-height:1.65; color:var(--mc-body)}
+  padding:2px 0 2px 14px; margin:12px 0 16px; line-height:1.65}
 
-/* Mobile: list and reading are separate screens. The reading screen uses
-   the full width, one padding layer, large text, and the filters and
-   timeline step aside so the words get the room. */
+/* Reader footer: Previous and Next pills with a counter. */
+.mcapp-pager{display:flex; align-items:center; justify-content:space-between;
+  gap:14px; max-width:710px; margin:0 auto; padding:14px 24px 40px}
+.mcapp-pager-btn{cursor:pointer; border:1px solid var(--mc-line-warm);
+  background:#fff; color:var(--mc-accent2); border-radius:999px;
+  padding:11px 20px; font-size:14px; font-weight:700;
+  font-family:Verdana,Geneva,sans-serif}
+.mcapp-pager-btn:hover:not(:disabled){background:var(--mc-sel);
+  border-color:var(--mc-accent)}
+.mcapp-pager-btn:disabled{opacity:.38; cursor:default}
+.mcapp-pager-count{font-size:13px; color:var(--mc-muted);
+  font-family:Verdana,Geneva,sans-serif; white-space:nowrap}
+
+/* Legacy helpers kept for any older markup. */
+.mcapp-actions{display:flex; flex-wrap:wrap; gap:9px; margin:22px 0 6px}
+.mcapp-btn{cursor:pointer; border:1px solid var(--mc-accent);
+  background:transparent; color:var(--mc-accent2); border-radius:999px;
+  padding:9px 16px; font-size:13.5px; font-family:Verdana,Geneva,sans-serif;
+  font-weight:700}
+.mcapp-btn:hover{background:var(--mc-sel)}
+.mcapp-btn.mcapp-on{background:var(--mc-accent); color:var(--mc-paper)}
+.mcapp-count{font-size:12.5px; color:var(--mc-muted);
+  font-family:Verdana,Geneva,sans-serif}
+.mcapp-kbd-hint{font-size:11.5px; color:var(--mc-muted);
+  font-family:Verdana,Geneva,sans-serif}
+
+/* Mobile: two card columns on a phone, reader text full width with
+   one padding layer and nothing squeezing it. */
 @media (max-width:760px){
-  .mcapp-head{padding:10px 16px 4px}
-  .mcapp-head h2{font-size:19px}
-  .mcapp-head .mcapp-sub{display:none}
-  .mcapp-tools{padding:6px 16px 8px; gap:6px}
-  .mcapp-search{max-width:none; padding:11px 14px}
-  .mcapp-kbd-hint{display:none}
-  .mcapp-status{font-size:12px}
-  .mcapp-timeline{padding:8px 16px 0}
-  .mcapp-panes{grid-template-columns:minmax(0,1fr)}
-  .mcapp-list{border-right:none; padding:6px 16px 24px}
-  .mcapp-item{padding:13px 4px 13px 8px}
-  .mcapp-item strong{font-size:16.5px}
-  .mcapp-detail{padding:6px 18px 36px}
-  .mcapp-card{max-width:none; font-size:17.5px; line-height:1.7}
+  .mcapp-head{padding:10px 14px; gap:10px}
+  .mcapp-brand{padding:4px 12px 4px 5px}
+  .mcapp-brand-mark{width:30px; height:30px; font-size:16px}
+  .mcapp-brand strong{font-size:14.5px}
+  .mcapp-brand small{display:none}
+  .mcapp-search{padding:10px 14px}
+  .mcapp-round-btn{width:40px; height:40px}
+  .mcapp-home{padding:12px 14px 24px}
+  .mcapp-banner{padding:16px 18px 13px; margin-bottom:14px}
+  .mcapp-banner h3{font-size:23px}
+  .mcapp-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+  .mcapp-tile{min-height:232px; border-radius:14px}
+  .mcapp-tile-visual{height:82px}
+  .mcapp-tile-initial{font-size:42px}
+  .mcapp-tile-body{padding:12px 13px 11px}
+  .mcapp-tile-body strong{font-size:16px}
+  .mcapp-tile-rule{margin:8px 0}
+  .mcapp-badge{font-size:10.5px; padding:2px 8px}
+  .mcapp-reader-head{padding:9px 14px}
+  .mcapp-reader-brand{font-size:13.5px}
+  .mcapp-reader-actions{gap:7px}
+  .mcapp-card{max-width:none; padding:26px 20px 14px;
+    font-size:17.5px; line-height:1.68}
   .mcapp-card h3{font-size:27px}
-  .mcapp-card h4{margin-top:26px}
-  .mcapp-hook{font-size:17.5px; padding-left:14px}
-  .mcapp-back{display:block; position:sticky; top:0; z-index:3;
-    background:var(--mc-paper); width:100%; text-align:left;
-    border-bottom:1px solid var(--mc-line); margin:0 0 12px}
-  .mcapp-panes.mcapp-show-detail .mcapp-list{display:none}
-  .mcapp-panes:not(.mcapp-show-detail) .mcapp-detail{display:none}
-  /* While reading, hide everything that is not the text, the back
-     button, search or close. */
-  .mcapp-overlay:has(.mcapp-panes.mcapp-show-detail) .mcapp-chips,
-  .mcapp-overlay:has(.mcapp-panes.mcapp-show-detail) .mcapp-timeline,
-  .mcapp-overlay:has(.mcapp-panes.mcapp-show-detail) .mcapp-status,
-  .mcapp-overlay:has(.mcapp-panes.mcapp-show-detail) .mcapp-credit{display:none}
-  .mcapp-overlay:has(.mcapp-panes.mcapp-show-detail) .mcapp-tools{
-    border-bottom:none; padding-bottom:2px}
+  .mcapp-card h4{margin-top:27px}
+  .mcapp-hook,.mcapp-callout{padding:14px 16px; font-size:17px}
+  .mcapp-pager{padding:12px 20px 36px}
+  .mcapp-pager-btn{padding:11px 16px}
+}
+@media (max-width:380px){
+  .mcapp-brand strong{display:none}
+  .mcapp-tile-body strong{font-size:15px}
 }
 
 @media print{
-  .mcapp-head,.mcapp-tools,.mcapp-timeline,.mcapp-list,.mcapp-back,.mcapp-actions{display:none}
+  .mcapp-head,.mcapp-tabs,.mcapp-banner,.mcapp-timeline,.mcapp-grid,
+  .mcapp-reader-head,.mcapp-pager{display:none}
   .mcapp-overlay{position:static; overflow:visible}
-  .mcapp-detail{overflow:visible}
+  .mcapp-main{overflow:visible}
 }

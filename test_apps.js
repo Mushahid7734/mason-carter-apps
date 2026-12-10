@@ -318,24 +318,61 @@ try {
   check("history search by writer", hits.length > 0);
 } catch (e) { check("history helpers load (" + e.message + ")", false); }
 
-/* ---------- Calm reading layout (CSS assertions) ---------- */
+/* ---------- Card grid and reader layout ---------- */
 try {
   const css = fs.readFileSync(path.join(ROOT, "shared/apps.css"), "utf8");
   const mobile = css.slice(css.indexOf("@media (max-width:760px)"));
   check("css no gradients", !/linear-gradient|radial-gradient/.test(css));
+  check("css cream ground", /--mc-ground:#fbf7e8/.test(css));
   check("css base font at least 17px", /\.mcapp-scope\{[^}]*font-size:17px/.test(css));
-  check("css desktop reading measure 800px", /\.mcapp-card\{max-width:800px/.test(css));
-  check("css mobile detail full width padding 18px",
-    /\.mcapp-detail\{padding:6px 18px 36px\}/.test(mobile));
-  check("css mobile card 17.5px and 1.7 line height",
-    /\.mcapp-card\{max-width:none; font-size:17\.5px; line-height:1\.7\}/.test(mobile));
-  check("css mobile reading hides chips and timeline",
-    /mcapp-show-detail\) \.mcapp-chips/.test(mobile) &&
-    /mcapp-show-detail\) \.mcapp-timeline/.test(mobile));
-  check("css chips single scrolling row", /\.mcapp-chips\{display:flex; flex-wrap:nowrap/.test(css));
+  check("css card grid auto-fill", /\.mcapp-grid\{display:grid;[^}]*repeat\(auto-fill,minmax\(210px,1fr\)\)/.test(css));
+  check("css mobile grid two columns",
+    /\.mcapp-grid\{grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/.test(mobile));
+  check("css tile visual band and initial",
+    /\.mcapp-tile-visual\{/.test(css) && /\.mcapp-tile-initial\{/.test(css));
+  check("css tile footer quiet label", /\.mcapp-tile-foot\{/.test(css));
+  check("css badges pill style", /\.mcapp-badge\{[^}]*border-radius:999px/.test(css));
+  check("css tabs white warm border, active pale amber",
+    /\.mcapp-tab\{[^}]*background:#fff;[^}]*border-radius:12px/.test(css) &&
+    /\.mcapp-tab\.mcapp-on\{background:var\(--mc-sel\)/.test(css));
+  check("css banner white card", /\.mcapp-banner\{background:#fff/.test(css));
+  check("css brand pill and round buttons",
+    /\.mcapp-brand\{/.test(css) && /\.mcapp-round-btn\{[^}]*border-radius:50%/.test(css));
+  check("css reader column 710px", /\.mcapp-card\{max-width:710px/.test(css));
+  check("css reader body 17.5px and 1.68 line height",
+    /\.mcapp-card\{max-width:710px;[^}]*font-size:17\.5px; line-height:1\.68/.test(css));
+  check("css mobile reader full width 20px padding",
+    /\.mcapp-card\{max-width:none; padding:26px 20px 14px/.test(mobile));
+  check("css reader head sticky", /\.mcapp-reader-head\{position:sticky/.test(css));
+  check("css callout dashed border",
+    /\.mcapp-hook,\.mcapp-callout\{border:1\.5px dashed/.test(css));
+  check("css pager pills and counter",
+    /\.mcapp-pager\{/.test(css) && /\.mcapp-pager-btn\{/.test(css) &&
+    /\.mcapp-pager-count\{/.test(css));
   check("css term rows are dividers not cards",
     /\.mcapp-def\{border:none; border-top:1px solid/.test(css));
 } catch (e) { check("css assertions load (" + e.message + ")", false); }
+
+/* Each app renders the card grid, reader, badges and pager, and no
+   longer uses the old two pane list layout. */
+for (const rel of ["theory/app.js", "movements/app.js", "history/app.js"]) {
+  const src = fs.readFileSync(path.join(ROOT, rel), "utf8");
+  check(rel + " renders card grid", /mcapp-grid/.test(src) && /mcapp-tile/.test(src));
+  check(rel + " tile visual, badges and footer",
+    /mcapp-tile-visual/.test(src) && /mcapp-badge/.test(src) &&
+    /CLASS WITH MASON/.test(src));
+  check(rel + " renders reader with sticky head actions",
+    /mcapp-reader/.test(src) && /mcapp-reader-head/.test(src) &&
+    /mcapp-round-btn/.test(src));
+  check(rel + " pager previous next counter",
+    /mcapp-pager/.test(src) && /Previous/.test(src) && /Next/.test(src) &&
+    /of /.test(src));
+  check(rel + " tabs and banner", /mcapp-tabs/.test(src) && /mcapp-banner/.test(src));
+  check(rel + " brand pill header", /mcapp-brand/.test(src));
+  check(rel + " no old panes layout", !/mcapp-panes|mcapp-list|mcapp-detail/.test(src));
+  check(rel + " escape and arrow keys",
+    /Escape/.test(src) && /ArrowLeft/.test(src) && /ArrowRight/.test(src));
+}
 
 console.log(passed + " passed, " + failed + " failed");
 console.log("Counts: theory " + (theory.theories || []).length +

@@ -165,6 +165,7 @@
 
   var state = {
     ready: false,
+    loadError: false,
     meta: {},
     families: [],
     theories: [],
@@ -174,9 +175,16 @@
     favourites: loadFavourites(),
     results: [],
     selected: null,
+    readerList: [],
+    view: "home",
     open: false,
-    showDetail: false
+    savedHomeScroll: 0,
+    originName: null
   };
+
+  /* Muted flat tones for the card visuals, chosen by family index. */
+  var TONES = ["#7a8b6f", "#8a6d5c", "#5f7a8a", "#7d6b8a",
+    "#a08a5a", "#6b8a7d", "#96685e", "#5c6b8a"];
 
   /* ---------- DOM skeleton ---------- */
 
@@ -187,6 +195,15 @@
     return node;
   }
 
+  function safeFocus(node) {
+    if (!node) return;
+    try {
+      node.focus({ preventScroll: true });
+    } catch (e) {
+      node.focus();
+    }
+  }
+
   app.classList.add("mcapp-scope", "mcapp-overlay");
   app.setAttribute("role", "dialog");
   app.setAttribute("aria-modal", "true");
@@ -194,47 +211,94 @@
   app.innerHTML = "";
 
   var head = el("div", "mcapp-head");
-  var headText = el("div");
-  headText.appendChild(el("h2", null, "Critical Literary Theory"));
-  headText.appendChild(el("p", "mcapp-sub",
-    "Approaches, thinkers, key terms and worked examples for students of literature"));
-  var closeBtn = el("button", "mcapp-close", "Close");
-  closeBtn.type = "button";
-  closeBtn.setAttribute("aria-label", "Close Critical Literary Theory");
-  head.appendChild(headText);
-  head.appendChild(closeBtn);
-
-  var tools = el("div", "mcapp-tools");
+  var brand = el("div", "mcapp-brand");
+  brand.appendChild(el("span", "mcapp-brand-mark", "M"));
+  var brandText = el("span");
+  brandText.appendChild(el("strong", null, "Critical Literary Theory"));
+  brandText.appendChild(el("small", null, "Class with Mason"));
+  brand.appendChild(brandText);
+  var headActions = el("div", "mcapp-head-actions");
   var search = el("input", "mcapp-search");
   search.type = "search";
   search.placeholder = "Search theories, thinkers, key terms...";
   search.setAttribute("aria-label", "Search theories, thinkers and key terms");
-  var chips = el("div", "mcapp-chips");
-  var status = el("div", "mcapp-status");
+  var closeBtn = el("button", "mcapp-round-btn mcapp-close", "×");
+  closeBtn.type = "button";
+  closeBtn.setAttribute("aria-label", "Close");
+  closeBtn.title = "Close";
+  headActions.appendChild(search);
+  headActions.appendChild(closeBtn);
+  head.appendChild(brand);
+  head.appendChild(headActions);
+
+  var main = el("main", "mcapp-main");
+  main.id = "theory-main";
+
+  var home = el("section", "mcapp-home");
+  var tabs = el("div", "mcapp-tabs");
+  var banner = el("div", "mcapp-banner");
+  var bannerTitle = el("h3", null, "All approaches");
+  var bannerSub = el("p", null,
+    "Approaches, thinkers, key terms and worked examples for students of literature");
+  var status = el("p", "mcapp-status");
   status.setAttribute("role", "status");
-  var kbdHint = el("div", "mcapp-kbd-hint",
-    "Press / to search, arrow keys to move through the list, Esc to step back.");
-  tools.appendChild(search);
-  tools.appendChild(chips);
-  tools.appendChild(status);
-  tools.appendChild(kbdHint);
-
-  var panes = el("div", "mcapp-panes");
-  var listPane = el("div", "mcapp-list");
-  var count = el("p", "mcapp-count");
-  var listBox = el("div");
-  listPane.appendChild(count);
-  listPane.appendChild(listBox);
-  var detailPane = el("div", "mcapp-detail");
-  panes.appendChild(listPane);
-  panes.appendChild(detailPane);
-
+  banner.appendChild(bannerTitle);
+  banner.appendChild(bannerSub);
+  banner.appendChild(status);
+  var grid = el("div", "mcapp-grid");
   var credit = el("p", "mcapp-credit", FALLBACK_CREDIT);
+  home.appendChild(tabs);
+  home.appendChild(banner);
+  home.appendChild(grid);
+  home.appendChild(credit);
 
+  var reader = el("section", "mcapp-reader");
+  reader.hidden = true;
+  var readerHead = el("div", "mcapp-reader-head");
+  readerHead.appendChild(el("span", "mcapp-reader-brand", "Critical Literary Theory"));
+  var readerActions = el("div", "mcapp-reader-actions");
+  var backBtn = el("button", "mcapp-round-btn", "←");
+  backBtn.type = "button";
+  backBtn.setAttribute("aria-label", "Back to cards");
+  backBtn.title = "Back to cards";
+  var favBtn = el("button", "mcapp-round-btn", "☆");
+  favBtn.type = "button";
+  favBtn.setAttribute("aria-label", "Save to favourites");
+  favBtn.title = "Save to favourites";
+  var copyBtn = el("button", "mcapp-round-btn", "⧉");
+  copyBtn.type = "button";
+  copyBtn.setAttribute("aria-label", "Copy summary");
+  copyBtn.title = "Copy summary";
+  var readerCloseBtn = el("button", "mcapp-round-btn mcapp-close", "×");
+  readerCloseBtn.type = "button";
+  readerCloseBtn.setAttribute("aria-label", "Close");
+  readerCloseBtn.title = "Close";
+  readerActions.appendChild(backBtn);
+  readerActions.appendChild(favBtn);
+  readerActions.appendChild(copyBtn);
+  readerActions.appendChild(readerCloseBtn);
+  readerHead.appendChild(readerActions);
+
+  var readerBody = el("article", "mcapp-card mcapp-reader-body");
+
+  var pager = el("footer", "mcapp-pager");
+  var prevBtn = el("button", "mcapp-pager-btn", "Previous");
+  prevBtn.type = "button";
+  var pagerCount = el("span", "mcapp-pager-count", "0 of 0");
+  var nextBtn = el("button", "mcapp-pager-btn", "Next");
+  nextBtn.type = "button";
+  pager.appendChild(prevBtn);
+  pager.appendChild(pagerCount);
+  pager.appendChild(nextBtn);
+
+  reader.appendChild(readerHead);
+  reader.appendChild(readerBody);
+  reader.appendChild(pager);
+
+  main.appendChild(home);
+  main.appendChild(reader);
   app.appendChild(head);
-  app.appendChild(tools);
-  app.appendChild(panes);
-  app.appendChild(credit);
+  app.appendChild(main);
 
   /* ---------- rendering ---------- */
 
@@ -242,56 +306,156 @@
     return state.favourites.indexOf(name) !== -1;
   }
 
-  function renderChips() {
-    chips.innerHTML = "";
-    var labels = ["All"].concat(state.families);
-    labels.forEach(function (label) {
-      var chip = el("button", "mcapp-chip" +
-        (!state.favouritesOnly && state.family === label ? " mcapp-on" : ""), label);
-      chip.type = "button";
-      chip.addEventListener("click", function () {
-        state.family = label;
-        state.favouritesOnly = false;
-        refresh(false);
-      });
-      chips.appendChild(chip);
-    });
-    var favChip = el("button", "mcapp-chip" + (state.favouritesOnly ? " mcapp-on" : ""),
-      "Favourites" + (state.favourites.length ? " (" + state.favourites.length + ")" : ""));
-    favChip.type = "button";
-    favChip.addEventListener("click", function () {
-      state.favouritesOnly = !state.favouritesOnly;
-      refresh(false);
-    });
-    chips.appendChild(favChip);
+  function toneFor(theory) {
+    var idx = state.families.indexOf(theory.family);
+    if (idx === -1) {
+      idx = 0;
+      var family = String(theory.family || "");
+      for (var i = 0; i < family.length; i++) idx += family.charCodeAt(i);
+    }
+    return TONES[idx % TONES.length];
   }
 
-  function renderList() {
-    listBox.innerHTML = "";
+  function computeResults() {
+    state.results = searchTheories(state.theories, state.query, state.family,
+      state.favouritesOnly, state.favourites);
+  }
+
+  function syncView() {
+    home.hidden = state.view !== "home";
+    reader.hidden = state.view !== "reader";
+  }
+
+  function renderTabs() {
+    tabs.innerHTML = "";
+    var labels = ["All"].concat(state.families);
+    labels.forEach(function (label) {
+      var active = !state.favouritesOnly && state.family === label;
+      var tab = el("button", "mcapp-tab" + (active ? " mcapp-on" : ""), label);
+      tab.type = "button";
+      tab.setAttribute("data-tab", label);
+      tab.setAttribute("aria-pressed", active ? "true" : "false");
+      tab.addEventListener("click", function () {
+        state.family = label;
+        state.favouritesOnly = false;
+        applyFilter();
+        focusTab(label);
+      });
+      tabs.appendChild(tab);
+    });
+    var favTab = el("button", "mcapp-tab" + (state.favouritesOnly ? " mcapp-on" : ""),
+      "Favourites (" + state.favourites.length + ")");
+    favTab.type = "button";
+    favTab.setAttribute("data-tab", "Favourites");
+    favTab.setAttribute("aria-pressed", state.favouritesOnly ? "true" : "false");
+    favTab.addEventListener("click", function () {
+      state.family = "All";
+      state.favouritesOnly = true;
+      applyFilter();
+      focusTab("Favourites");
+    });
+    tabs.appendChild(favTab);
+  }
+
+  function focusTab(label) {
+    var nodes = tabs.querySelectorAll(".mcapp-tab");
+    for (var i = 0; i < nodes.length; i++) {
+      if (nodes[i].getAttribute("data-tab") === label) {
+        safeFocus(nodes[i]);
+        main.scrollTop = 0;
+        return;
+      }
+    }
+  }
+
+  function renderBanner() {
     var total = state.theories.length;
-    count.textContent = state.results.length === total
-      ? total + " approaches"
+    var query = state.query.trim();
+    if (!state.ready) {
+      bannerTitle.textContent = "All approaches";
+      bannerSub.textContent =
+        "Approaches, thinkers, key terms and worked examples for students of literature";
+      return;
+    }
+    if (query) {
+      bannerTitle.textContent = "Search results";
+      bannerSub.textContent = "Approaches matching \"" + query + "\".";
+    } else if (state.favouritesOnly) {
+      bannerTitle.textContent = "Favourites";
+      bannerSub.textContent = state.favourites.length
+        ? "Approaches you have saved for quick return."
+        : "Approaches you save will wait for you here.";
+    } else if (state.family !== "All") {
+      bannerTitle.textContent = state.family;
+      bannerSub.textContent = "Thinkers, key terms and worked examples in this family.";
+    } else {
+      bannerTitle.textContent = "All approaches";
+      bannerSub.textContent =
+        "Approaches, thinkers, key terms and worked examples for students of literature";
+    }
+    status.textContent = state.results.length === total
+      ? total + (total === 1 ? " approach" : " approaches")
       : state.results.length + " of " + total + " approaches";
+  }
+
+  function renderGrid() {
+    grid.innerHTML = "";
     if (!state.results.length) {
       var empty = el("div", "mcapp-empty");
-      empty.textContent = state.favouritesOnly && !state.favourites.length
-        ? "No favourites yet. Open an approach and choose Save to favourites, and it will wait for you here."
-        : "No approaches match that search. Try a thinker such as Derrida, a key term such as hegemony, or clear the filters.";
-      listBox.appendChild(empty);
+      if (state.loadError) {
+        empty.textContent =
+          "The approaches could not be loaded. Check your connection and try again.";
+      } else if (!state.ready) {
+        empty.textContent = "Loading approaches...";
+      } else if (state.favouritesOnly && !state.favourites.length && !state.query.trim()) {
+        empty.textContent =
+          "No favourites yet. Open an approach and choose the star, and it will wait for you here.";
+      } else {
+        empty.textContent =
+          "No approaches match that search. Try a thinker such as Derrida, a key term such as hegemony, or clear the filters.";
+      }
+      grid.appendChild(empty);
       return;
     }
     state.results.forEach(function (theory) {
-      var item = el("button", "mcapp-item" + (theory === state.selected ? " mcapp-sel" : ""));
-      item.type = "button";
-      item.appendChild(el("strong", null,
-        (isFavourite(theory.name) ? "★ " : "") + theory.name));
-      item.appendChild(el("span", "mcapp-item-meta",
-        theory.family + " · " + theory.dates));
-      item.addEventListener("click", function () {
-        select(theory, true);
+      var favourite = isFavourite(theory.name);
+      var tile = el("button", "mcapp-tile");
+      tile.type = "button";
+      tile.setAttribute("data-name", theory.name);
+      tile.setAttribute("aria-label",
+        theory.name + (favourite ? ", favourite" : ""));
+
+      var visual = el("span", "mcapp-tile-visual");
+      visual.style.backgroundColor = toneFor(theory);
+      visual.setAttribute("aria-hidden", "true");
+      visual.appendChild(el("span", "mcapp-tile-initial",
+        String(theory.name || "?").charAt(0).toUpperCase()));
+      if (favourite) visual.appendChild(el("span", "mcapp-tile-fav", "★"));
+      tile.appendChild(visual);
+
+      var body = el("span", "mcapp-tile-body");
+      body.appendChild(el("strong", null, theory.name));
+      body.appendChild(el("span", "mcapp-tile-rule"));
+      var badges = el("span", "mcapp-badges");
+      badges.appendChild(el("span", "mcapp-badge", theory.family));
+      var thinkerCount = (theory.thinkers || []).length;
+      badges.appendChild(el("span", "mcapp-badge",
+        thinkerCount + (thinkerCount === 1 ? " thinker" : " thinkers")));
+      body.appendChild(badges);
+      body.appendChild(el("span", "mcapp-tile-foot", "CLASS WITH MASON"));
+      tile.appendChild(body);
+
+      tile.addEventListener("click", function () {
+        openReader(theory);
       });
-      listBox.appendChild(item);
+      grid.appendChild(tile);
     });
+  }
+
+  function renderHome() {
+    renderTabs();
+    renderBanner();
+    renderGrid();
   }
 
   function section(card, heading) {
@@ -306,40 +470,62 @@
     card.appendChild(ul);
   }
 
-  function renderDetail() {
-    detailPane.innerHTML = "";
-    var theory = state.selected;
-    if (!theory) {
-      var empty = el("div", "mcapp-empty",
-        "Choose an approach from the list to see its overview, key thinkers, strengths, limitations and a worked example.");
-      detailPane.appendChild(empty);
-      return;
+  var copyTimer = null;
+
+  function resetCopyBtn() {
+    if (copyTimer) {
+      window.clearTimeout(copyTimer);
+      copyTimer = null;
     }
+    copyBtn.textContent = "⧉";
+    copyBtn.setAttribute("aria-label", "Copy summary");
+    copyBtn.title = "Copy summary";
+  }
 
-    var back = el("button", "mcapp-back", "← All approaches");
-    back.type = "button";
-    back.addEventListener("click", function () {
-      state.showDetail = false;
-      syncPanes();
-    });
-    detailPane.appendChild(back);
+  function updateReaderHead() {
+    var theory = state.selected;
+    var favourite = theory && isFavourite(theory.name);
+    favBtn.textContent = favourite ? "★" : "☆";
+    favBtn.setAttribute("aria-label",
+      favourite ? "Remove from favourites" : "Save to favourites");
+    favBtn.title = favourite ? "Remove from favourites" : "Save to favourites";
+    favBtn.setAttribute("aria-pressed", favourite ? "true" : "false");
+    favBtn.disabled = !theory;
+    copyBtn.disabled = !theory;
+  }
 
-    var card = el("div", "mcapp-card");
-    card.appendChild(el("div", "mcapp-kicker", theory.family));
-    card.appendChild(el("h3", null, theory.name));
-    card.appendChild(el("p", "mcapp-dates", theory.dates));
-    card.appendChild(el("p", null, theory.overview));
+  function renderPager() {
+    var idx = state.selected ? state.readerList.indexOf(state.selected) : -1;
+    var total = state.readerList.length;
+    pagerCount.textContent = (idx >= 0 ? idx + 1 : 0) + " of " + total;
+    prevBtn.disabled = idx <= 0;
+    nextBtn.disabled = idx === -1 || idx >= total - 1;
+  }
 
-    var hook = el("div", "mcapp-hook");
-    var hookStrong = el("strong", null, "Exam tip: ");
-    hook.appendChild(hookStrong);
+  function renderReader() {
+    updateReaderHead();
+    renderPager();
+    readerBody.innerHTML = "";
+    var theory = state.selected;
+    if (!theory) return;
+
+    var badges = el("div", "mcapp-badges");
+    badges.appendChild(el("span", "mcapp-badge", theory.family));
+    if (theory.dates) badges.appendChild(el("span", "mcapp-badge", theory.dates));
+    readerBody.appendChild(badges);
+    readerBody.appendChild(el("h3", null, theory.name));
+    readerBody.appendChild(el("span", "mcapp-reader-rule"));
+    readerBody.appendChild(el("p", null, theory.overview));
+
+    var hook = el("div", "mcapp-hook mcapp-callout");
+    hook.appendChild(el("strong", null, "Exam tip: "));
     hook.appendChild(document.createTextNode(theory.examTip || ""));
-    card.appendChild(hook);
+    readerBody.appendChild(hook);
 
-    section(card, "Core questions");
-    bulletList(card, theory.coreQuestions);
+    section(readerBody, "Core questions");
+    bulletList(readerBody, theory.coreQuestions);
 
-    section(card, "Key thinkers and their terms");
+    section(readerBody, "Key thinkers and their terms");
     (theory.thinkers || []).forEach(function (thinker) {
       var thinkerBox = el("details", "mcapp-def mcapp-thinker");
       thinkerBox.appendChild(el("summary", null,
@@ -378,11 +564,11 @@
         appP.appendChild(document.createTextNode(thinker.application));
         thinkerBox.appendChild(appP);
       }
-      card.appendChild(thinkerBox);
+      readerBody.appendChild(thinkerBox);
     });
 
     if (theory.sharedTerms && theory.sharedTerms.length) {
-      section(card, "Shared key terms (" + theory.sharedTerms.length + ")");
+      section(readerBody, "Shared key terms (" + theory.sharedTerms.length + ")");
       var sharedGroups = [];
       var sharedIndex = {};
       theory.sharedTerms.forEach(function (term) {
@@ -392,7 +578,7 @@
       });
       sharedGroups.forEach(function (g) {
         if (sharedGroups.length > 1) {
-          card.appendChild(el("h5", "mcapp-term-group",
+          readerBody.appendChild(el("h5", "mcapp-term-group",
             g + " (" + sharedIndex[g].length + ")"));
         }
         var list = el("div", "mcapp-defs");
@@ -402,11 +588,11 @@
           row.appendChild(el("p", null, term.definition));
           list.appendChild(row);
         });
-        card.appendChild(list);
+        readerBody.appendChild(list);
       });
     }
 
-    section(card, "Key concepts");
+    section(readerBody, "Key concepts");
     var conceptList = el("div", "mcapp-defs");
     (theory.keyConcepts || []).forEach(function (concept) {
       var row = el("details", "mcapp-def");
@@ -414,33 +600,32 @@
       row.appendChild(el("p", null, concept.explanation));
       conceptList.appendChild(row);
     });
-    card.appendChild(conceptList);
+    readerBody.appendChild(conceptList);
 
-    section(card, "Strengths");
-    bulletList(card, theory.strengths);
+    section(readerBody, "Strengths");
+    bulletList(readerBody, theory.strengths);
 
-    section(card, "Limitations");
-    bulletList(card, theory.limitations);
+    section(readerBody, "Limitations");
+    bulletList(readerBody, theory.limitations);
 
-    section(card, "How to apply it");
+    section(readerBody, "How to apply it");
     var steps = el("ol");
     (theory.howToApply || []).forEach(function (step) {
       steps.appendChild(el("li", null, step));
     });
-    card.appendChild(steps);
+    readerBody.appendChild(steps);
 
     if (theory.workedExample) {
-      section(card, "Worked example");
+      section(readerBody, "Worked example");
       var ex = el("p");
-      var exTitle = el("strong", null,
-        theory.workedExample.work + " by " + theory.workedExample.author + ". ");
-      ex.appendChild(exTitle);
+      ex.appendChild(el("strong", null,
+        theory.workedExample.work + " by " + theory.workedExample.author + ". "));
       ex.appendChild(document.createTextNode(theory.workedExample.reading));
-      card.appendChild(ex);
+      readerBody.appendChild(ex);
     }
 
     if (theory.suggestedReadings && theory.suggestedReadings.length) {
-      section(card, "Suggested readings on this site");
+      section(readerBody, "Suggested readings on this site");
       var readList = el("ul", "mcapp-readings");
       theory.suggestedReadings.forEach(function (reading) {
         var li = el("li");
@@ -449,12 +634,12 @@
         li.appendChild(link);
         readList.appendChild(li);
       });
-      card.appendChild(readList);
+      readerBody.appendChild(readList);
     }
 
     if (theory.deepDives && theory.deepDives.length) {
-      section(card, "More articles coming to this site");
-      card.appendChild(el("p", "mcapp-planned-note",
+      section(readerBody, "More articles coming to this site");
+      readerBody.appendChild(el("p", "mcapp-planned-note",
         "Planned full articles expanding this entry. They will be linked here as each one is published."));
       var diveList = el("ul", "mcapp-planned-articles");
       theory.deepDives.forEach(function (dive) {
@@ -465,57 +650,74 @@
         }
         diveList.appendChild(li);
       });
-      card.appendChild(diveList);
+      readerBody.appendChild(diveList);
     }
-
-    var actions = el("div", "mcapp-actions");
-    var favBtn = el("button", "mcapp-btn" + (isFavourite(theory.name) ? " mcapp-on" : ""),
-      isFavourite(theory.name) ? "★ Saved to favourites" : "☆ Save to favourites");
-    favBtn.type = "button";
-    favBtn.addEventListener("click", function () {
-      toggleFavourite(theory.name);
-    });
-    var copyBtn = el("button", "mcapp-btn", "Copy summary");
-    copyBtn.type = "button";
-    copyBtn.addEventListener("click", function () {
-      copySummary(theory, copyBtn);
-    });
-    actions.appendChild(favBtn);
-    actions.appendChild(copyBtn);
-    card.appendChild(actions);
-
-    detailPane.appendChild(card);
   }
 
-  function syncPanes() {
-    panes.classList.toggle("mcapp-show-detail", !!state.showDetail);
-  }
+  /* ---------- navigation ---------- */
 
-  function refresh(keepSelection) {
-    state.results = searchTheories(state.theories, state.query, state.family,
-      state.favouritesOnly, state.favourites);
-    state.selected = pickSelection(state.results, state.selected, keepSelection);
-    renderChips();
-    renderList();
-    renderDetail();
-    syncPanes();
-  }
-
-  function select(theory, showOnMobile) {
+  function openReader(theory) {
+    if (!theory) return;
+    if (state.view === "home") state.savedHomeScroll = main.scrollTop;
+    state.originName = theory.name;
+    state.readerList = state.results.indexOf(theory) !== -1
+      ? state.results.slice()
+      : [theory];
     state.selected = theory;
-    if (showOnMobile) state.showDetail = true;
-    renderList();
-    renderDetail();
-    syncPanes();
-    detailPane.scrollTop = 0;
-    scrollSelectedIntoView();
+    state.view = "reader";
+    resetCopyBtn();
+    syncView();
+    renderReader();
+    main.scrollTop = 0;
+    safeFocus(backBtn);
+    main.scrollTop = 0;
   }
 
-  function scrollSelectedIntoView() {
-    var sel = listBox.querySelector(".mcapp-item.mcapp-sel");
-    if (sel && sel.scrollIntoView) {
-      sel.scrollIntoView({ block: "nearest" });
+  function returnHome(focusCard) {
+    computeResults();
+    renderHome();
+    state.view = "home";
+    syncView();
+    main.scrollTop = state.savedHomeScroll;
+    if (focusCard) {
+      var tiles = grid.querySelectorAll(".mcapp-tile");
+      var target = null;
+      var fallback = null;
+      for (var i = 0; i < tiles.length; i++) {
+        var name = tiles[i].getAttribute("data-name");
+        if (name === state.originName) target = tiles[i];
+        if (state.selected && name === state.selected.name) fallback = tiles[i];
+      }
+      safeFocus(target || fallback || search);
+      main.scrollTop = state.savedHomeScroll;
     }
+  }
+
+  /* A filter change always lands on the card grid, at the top. */
+  function applyFilter() {
+    state.view = "home";
+    state.selected = null;
+    state.readerList = [];
+    state.originName = null;
+    state.savedHomeScroll = 0;
+    computeResults();
+    renderHome();
+    syncView();
+    main.scrollTop = 0;
+  }
+
+  function moveReader(delta) {
+    var idx = state.readerList.indexOf(state.selected);
+    var next = idx + delta;
+    if (idx === -1 || next < 0 || next >= state.readerList.length) return;
+    var active = document.activeElement;
+    state.selected = state.readerList[next];
+    resetCopyBtn();
+    renderReader();
+    main.scrollTop = 0;
+    if (active === prevBtn && prevBtn.disabled) safeFocus(nextBtn);
+    if (active === nextBtn && nextBtn.disabled) safeFocus(prevBtn);
+    main.scrollTop = 0;
   }
 
   function toggleFavourite(name) {
@@ -526,7 +728,12 @@
       state.favourites.splice(idx, 1);
     }
     saveFavourites();
-    refresh(true);
+    /* The grid, tabs and banner catch up at once, but the reader and its
+       pager snapshot stay put, even when the open approach has just left
+       the favourites filter. */
+    computeResults();
+    renderHome();
+    updateReaderHead();
   }
 
   function summaryText(theory) {
@@ -542,9 +749,11 @@
   function copySummary(theory, btn) {
     var text = summaryText(theory);
     function done() {
-      var original = "Copy summary";
-      btn.textContent = "Copied";
-      window.setTimeout(function () { btn.textContent = original; }, 1600);
+      resetCopyBtn();
+      btn.textContent = "✓";
+      btn.setAttribute("aria-label", "Copied");
+      btn.title = "Copied";
+      copyTimer = window.setTimeout(resetCopyBtn, 1600);
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () {
@@ -585,7 +794,7 @@
     if (typeof window.__theorySetLaunchLoading === "function") {
       window.__theorySetLaunchLoading(false);
     }
-    /* Session preserved: query, filters, selection and favourites are
+    /* Session preserved: query, filters, view and favourites are
        left exactly as they were when the app was last closed. */
     search.focus();
   }
@@ -597,11 +806,20 @@
   }
 
   closeBtn.addEventListener("click", close);
+  backBtn.addEventListener("click", function () { returnHome(true); });
+  readerCloseBtn.addEventListener("click", function () { returnHome(true); });
+  favBtn.addEventListener("click", function () {
+    if (state.selected) toggleFavourite(state.selected.name);
+  });
+  copyBtn.addEventListener("click", function () {
+    if (state.selected) copySummary(state.selected, copyBtn);
+  });
+  prevBtn.addEventListener("click", function () { moveReader(-1); });
+  nextBtn.addEventListener("click", function () { moveReader(1); });
 
   search.addEventListener("input", function () {
     state.query = search.value;
-    state.showDetail = false;
-    refresh(false);
+    applyFilter();
   });
 
   document.addEventListener("keydown", function (event) {
@@ -611,37 +829,35 @@
       target.tagName === "TEXTAREA" || target.isContentEditable);
 
     if (event.key === "Escape") {
-      if (state.showDetail && window.innerWidth <= 760) {
-        state.showDetail = false;
-        syncPanes();
-      } else if (state.query) {
-        state.query = "";
-        search.value = "";
-        refresh(false);
+      event.preventDefault();
+      if (state.view === "reader") {
+        returnHome(true);
       } else {
         close();
       }
-      event.preventDefault();
+      return;
+    }
+
+    if (event.key === "Enter" && target === search) {
+      if (state.results.length) {
+        event.preventDefault();
+        openReader(state.results[0]);
+      }
       return;
     }
 
     if (event.key === "/" && !typing) {
       event.preventDefault();
+      if (state.view === "reader") returnHome(false);
       search.focus();
       search.select();
       return;
     }
 
-    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
-      if (!state.results.length) return;
-      var idx = state.results.indexOf(state.selected);
-      if (event.key === "ArrowDown") {
-        idx = idx < 0 ? 0 : Math.min(idx + 1, state.results.length - 1);
-      } else {
-        idx = idx < 0 ? state.results.length - 1 : Math.max(idx - 1, 0);
-      }
+    if (state.view === "reader" && !typing &&
+        (event.key === "ArrowLeft" || event.key === "ArrowRight")) {
       event.preventDefault();
-      select(state.results[idx], false);
+      moveReader(event.key === "ArrowLeft" ? -1 : 1);
     }
   });
 
@@ -654,6 +870,9 @@
   };
 
   status.textContent = "Loading approaches...";
+  computeResults();
+  renderHome();
+  syncView();
 
   fetch(BASE + "theory/data.json")
     .then(function (response) {
@@ -666,8 +885,9 @@
       state.theories = data.theories || [];
       state.ready = true;
       credit.textContent = state.meta.credit || FALLBACK_CREDIT;
-      status.textContent = "";
-      refresh(false);
+      computeResults();
+      renderHome();
+      syncView();
       if (typeof window.__theorySetLaunchLoading === "function") {
         window.__theorySetLaunchLoading(false);
       }
@@ -677,8 +897,10 @@
       }
     })
     .catch(function () {
+      state.loadError = true;
       status.textContent =
         "The approaches could not be loaded. Check your connection and try again.";
+      renderHome();
       if (typeof window.__theorySetLaunchLoading === "function") {
         window.__theorySetLaunchLoading(false);
       }

@@ -1,7 +1,9 @@
 /* History of English Literature: engine and interface.
    Data lives in data.json in the mason-carter-apps repo and loads lazily
    from jsDelivr, so the Blogger page stays a light shell. Scoped under
-   #history-app, using the shared mcapp design system.
+   #history-app, using the shared mcapp design system. The home view is a
+   card grid of periods with age tabs; opening a card replaces the grid
+   with a full-screen reader.
    History of English Literature by Mason Carter | Author (authormasoncarter.com). */
 (function () {
   "use strict";
@@ -15,6 +17,12 @@
     { label: "Critical Literary Theory", url: "https://www.authormasoncarter.com/p/critical-literary-theory.html" },
     { label: "Literary Movements", url: "https://www.authormasoncarter.com/p/literary-movements.html" },
     { label: "Class with Mason", url: "https://www.authormasoncarter.com/p/class-with-mason-school-of-literary.html" }
+  ];
+
+  /* Flat muted colours, one per age, in chronological order. */
+  var AGE_COLOURS = [
+    "#6b6350", "#5f705f", "#8a6d3f", "#52687c", "#7d5a6b",
+    "#52706a", "#66597d", "#8a5a4a", "#4f6d5a"
   ];
 
   /* ---------- pure helpers (also used by the Node tests) ---------- */
@@ -116,9 +124,11 @@
     ageFilter: "All",
     favouritesOnly: false,
     favourites: loadFavourites(),
-    expanded: {},
     results: [],
     selected: null,
+    readerList: [],
+    view: "home",
+    homeScroll: 0,
     launched: false
   };
 
@@ -133,128 +143,233 @@
       "History of English Literature by Mason Carter | Author (authormasoncarter.com)";
   }
 
+  function periodWord(n) {
+    return n + (n === 1 ? " period" : " periods");
+  }
+
+  /* First sentence of an age summary, for the banner subtitle. */
+  function firstSentence(text) {
+    var s = String(text || "").trim();
+    var i = s.indexOf(". ");
+    return i === -1 ? s : s.slice(0, i + 1);
+  }
+
   /* ---------- skeleton ---------- */
 
   app.classList.add("mcapp-scope", "mcapp-overlay");
   app.innerHTML =
     '<div class="mcapp-head">' +
-      "<div><h2>History of English Literature</h2>" +
-      '<p class="mcapp-sub">Nine ages, from Old English song to the present day</p></div>' +
-      '<button type="button" class="mcapp-close" id="history-close">Close</button>' +
+      '<div class="mcapp-brand">' +
+        '<span class="mcapp-brand-mark" aria-hidden="true">M</span>' +
+        "<span><strong>History of English Literature</strong>" +
+        "<small>Class with Mason</small></span>" +
+      "</div>" +
+      '<div class="mcapp-head-actions">' +
+        '<input type="search" class="mcapp-search" id="history-search" ' +
+          'placeholder="Search writers, works, periods or ages" aria-label="Search the history">' +
+        '<button type="button" class="mcapp-round-btn mcapp-close" id="history-close" ' +
+          'aria-label="Close" title="Close">×</button>' +
+      "</div>" +
     "</div>" +
-    '<div class="mcapp-timeline" id="history-timeline" aria-label="Timeline of ages"></div>' +
-    '<div class="mcapp-tools">' +
-      '<input type="search" class="mcapp-search" id="history-search" ' +
-        'placeholder="Search writers, works, periods or ages" aria-label="Search the history">' +
-      '<div class="mcapp-chips" id="history-chips"></div>' +
-      '<div class="mcapp-status" id="history-status" role="status"></div>' +
-      '<div class="mcapp-kbd-hint">Press / to search, arrow keys to move, Esc to go back or close.</div>' +
-    "</div>" +
-    '<div class="mcapp-panes" id="history-panes">' +
-      '<div class="mcapp-list" id="history-list"></div>' +
-      '<div class="mcapp-detail" id="history-detail"></div>' +
-    "</div>" +
-    '<div class="mcapp-credit" id="history-credit-footer"></div>';
+    '<div class="mcapp-main" id="history-main">' +
+      '<section class="mcapp-home" id="history-home">' +
+        '<div class="mcapp-tabs" id="history-tabs" aria-label="Filter periods by age"></div>' +
+        '<div class="mcapp-banner">' +
+          '<h3 id="history-banner-title">All ages</h3>' +
+          '<p class="mcapp-banner-sub" id="history-banner-sub"></p>' +
+          '<p class="mcapp-status" id="history-status" role="status"></p>' +
+        "</div>" +
+        '<div class="mcapp-grid" id="history-grid"></div>' +
+        '<div class="mcapp-empty" id="history-empty" hidden></div>' +
+        '<p class="mcapp-credit" id="history-credit-footer"></p>' +
+      "</section>" +
+      '<section class="mcapp-reader" id="history-reader" hidden>' +
+        '<div class="mcapp-reader-head">' +
+          '<span class="mcapp-reader-brand">History of English Literature</span>' +
+          '<div class="mcapp-reader-actions">' +
+            '<button type="button" class="mcapp-round-btn" id="history-back" ' +
+              'aria-label="Back to periods" title="Back to periods">←</button>' +
+            '<button type="button" class="mcapp-round-btn" id="history-fav" ' +
+              'aria-label="Add to favourites" title="Add to favourites" aria-pressed="false">☆</button>' +
+            '<button type="button" class="mcapp-round-btn" id="history-copy" ' +
+              'aria-label="Copy summary" title="Copy summary">⧉</button>' +
+            '<button type="button" class="mcapp-round-btn mcapp-close" id="history-reader-close" ' +
+              'aria-label="Close" title="Close">×</button>' +
+          "</div>" +
+        "</div>" +
+        '<article class="mcapp-card mcapp-reader-body" id="history-reader-article"></article>' +
+        '<footer class="mcapp-pager">' +
+          '<button type="button" class="mcapp-pager-btn" id="history-prev" ' +
+            'aria-label="Previous period">Previous</button>' +
+          '<span class="mcapp-pager-count" id="history-pager-count"></span>' +
+          '<button type="button" class="mcapp-pager-btn" id="history-next" ' +
+            'aria-label="Next period">Next</button>' +
+        "</footer>" +
+      "</section>" +
+    "</div>";
 
   var els = {
-    timeline: document.getElementById("history-timeline"),
-    search: document.getElementById("history-search"),
-    chips: document.getElementById("history-chips"),
+    main: document.getElementById("history-main"),
+    home: document.getElementById("history-home"),
+    reader: document.getElementById("history-reader"),
+    tabs: document.getElementById("history-tabs"),
+    bannerTitle: document.getElementById("history-banner-title"),
+    bannerSub: document.getElementById("history-banner-sub"),
     status: document.getElementById("history-status"),
-    panes: document.getElementById("history-panes"),
-    list: document.getElementById("history-list"),
-    detail: document.getElementById("history-detail"),
+    grid: document.getElementById("history-grid"),
+    empty: document.getElementById("history-empty"),
     credit: document.getElementById("history-credit-footer"),
-    close: document.getElementById("history-close")
+    search: document.getElementById("history-search"),
+    close: document.getElementById("history-close"),
+    article: document.getElementById("history-reader-article"),
+    back: document.getElementById("history-back"),
+    fav: document.getElementById("history-fav"),
+    copy: document.getElementById("history-copy"),
+    readerClose: document.getElementById("history-reader-close"),
+    prev: document.getElementById("history-prev"),
+    next: document.getElementById("history-next"),
+    pagerCount: document.getElementById("history-pager-count")
   };
 
-  /* ---------- rendering ---------- */
+  /* ---------- home rendering ---------- */
 
   function currentResults() {
     return searchPeriods(state.flat, state.query, state.ageFilter,
       state.favouritesOnly, state.favourites);
   }
 
-  function renderTimeline() {
-    els.timeline.innerHTML = state.ages.map(function (age) {
-      var on = state.selected && state.selected.ageName === age.name;
-      return '<button type="button" class="mcapp-tl-item' + (on ? " mcapp-on" : "") +
-        '" data-age="' + esc(age.name) + '"><strong>' + esc(age.name) + "</strong>" +
-        esc(age.dates) + "</button>";
-    }).join("");
-  }
-
-  function renderChips() {
-    var html = '<button type="button" class="mcapp-chip' +
-      (state.ageFilter === "All" ? " mcapp-on" : "") +
-      '" data-age-filter="All">All ages</button>';
+  function renderTabs() {
+    var html = '<button type="button" class="mcapp-tab' +
+      (!state.favouritesOnly && state.ageFilter === "All" ? " mcapp-on" : "") +
+      '" data-age-filter="All" aria-pressed="' +
+      (!state.favouritesOnly && state.ageFilter === "All" ? "true" : "false") +
+      '">All ages</button>';
     html += state.ages.map(function (age) {
-      return '<button type="button" class="mcapp-chip' +
-        (state.ageFilter === age.name ? " mcapp-on" : "") +
-        '" data-age-filter="' + esc(age.name) + '">' + esc(age.name) + "</button>";
+      var on = !state.favouritesOnly && state.ageFilter === age.name;
+      return '<button type="button" class="mcapp-tab' + (on ? " mcapp-on" : "") +
+        '" data-age-filter="' + esc(age.name) + '" aria-pressed="' +
+        (on ? "true" : "false") + '">' + esc(age.name) + "</button>";
     }).join("");
-    html += '<button type="button" class="mcapp-chip' +
+    html += '<button type="button" class="mcapp-tab' +
       (state.favouritesOnly ? " mcapp-on" : "") +
-      '" data-favourites="1">Favourites' +
-      (state.favourites.length ? " (" + state.favourites.length + ")" : "") + "</button>";
-    els.chips.innerHTML = html;
+      '" data-favourites="1" aria-pressed="' +
+      (state.favouritesOnly ? "true" : "false") + '">Favourites (' +
+      state.favourites.length + ")</button>";
+    els.tabs.innerHTML = html;
   }
 
-  function itemHtml(entry) {
-    var sel = state.selected === entry;
-    var fav = state.favourites.indexOf(entry.name) !== -1;
-    return '<button type="button" class="mcapp-item' + (sel ? " mcapp-sel" : "") +
-      '" data-period="' + esc(entry.name) + '"><strong>' + esc(entry.name) +
-      (fav ? " ★" : "") + '</strong><span class="mcapp-item-meta">' +
-      esc(entry.period.dates) + " · " + esc(entry.ageName) + "</span></button>";
-  }
-
-  function renderList() {
-    var results = state.results;
-    var count = '<p class="mcapp-count">' + results.length +
-      (results.length === 1 ? " period" : " periods") +
-      (state.query ? " matching your search" : "") + "</p>";
-    if (!results.length) {
-      els.list.innerHTML = count +
-        '<div class="mcapp-empty">Nothing matches. Try a writer such as Chaucer, ' +
-        "a work such as Frankenstein, or clear the search and filters.</div>";
-      return;
-    }
+  function renderBanner() {
+    var n = state.results.length;
     if (state.query) {
-      /* Search flattens matching sub-periods across all ages. */
-      els.list.innerHTML = count + results.map(itemHtml).join("");
+      els.bannerTitle.textContent = 'Search: "' + state.query + '"';
+      els.bannerSub.textContent =
+        "Periods from every age that match your search. Open a card to read it in full.";
+      if (state.ready) {
+        els.status.textContent = periodWord(n) + " matching your search.";
+      }
       return;
     }
-    var html = count;
-    state.ages.forEach(function (age) {
-      var inAge = results.filter(function (e) { return e.ageName === age.name; });
-      if (!inAge.length) return;
-      var open = !!state.expanded[age.name];
-      html += '<div class="mcapp-group">' +
-        '<button type="button" class="mcapp-group-head" data-group="' + esc(age.name) +
-        '" aria-expanded="' + (open ? "true" : "false") + '"><strong>' +
-        (open ? "▾ " : "▸ ") + esc(age.name) + '</strong>' +
-        '<span class="mcapp-item-meta">' + esc(age.dates) + " · " +
-        inAge.length + (inAge.length === 1 ? " period" : " periods") + "</span></button>";
-      if (open) {
-        html += '<div class="mcapp-group-body">' + inAge.map(itemHtml).join("") + "</div>";
+    if (state.favouritesOnly) {
+      els.bannerTitle.textContent = "Favourites";
+      els.bannerSub.textContent = "Your saved periods, in chronological order.";
+      if (state.ready) {
+        els.status.textContent = periodWord(n) + " saved as favourites.";
       }
-      html += "</div>";
-    });
-    els.list.innerHTML = html;
+      return;
+    }
+    if (state.ageFilter !== "All") {
+      var age = state.ages.filter(function (a) {
+        return a.name === state.ageFilter;
+      })[0];
+      els.bannerTitle.textContent = state.ageFilter;
+      els.bannerSub.textContent = age
+        ? age.dates + ". " + firstSentence(age.summary)
+        : "";
+      if (state.ready) {
+        els.status.textContent = periodWord(n) + " in this age.";
+      }
+      return;
+    }
+    els.bannerTitle.textContent = "All ages";
+    els.bannerSub.textContent =
+      "Nine ages, from Old English song to the present day. " +
+      "Open a card to read the full story of each period.";
+    if (state.ready) {
+      els.status.textContent =
+        state.flat.length + " periods across " + state.ages.length + " ages.";
+    }
   }
 
-  function renderDetail() {
-    var entry = state.selected;
-    if (!entry) {
-      els.detail.innerHTML =
-        '<div class="mcapp-empty">Choose a period from the list, tap an age on the ' +
-        "timeline, or search for a writer or work.</div>";
-      return;
+  function tileHtml(entry) {
+    var fav = state.favourites.indexOf(entry.name) !== -1;
+    var colour = AGE_COLOURS[entry.ageIndex % AGE_COLOURS.length];
+    var initial = entry.name.replace(/^[^A-Za-z0-9]+/, "").charAt(0).toUpperCase();
+    return '<button type="button" class="mcapp-tile" data-period="' + esc(entry.name) +
+      '" aria-label="Open ' + esc(entry.name) + ", " + esc(entry.ageName) + ", " +
+      esc(entry.period.dates) + (fav ? ", favourite" : "") + '">' +
+      '<span class="mcapp-tile-visual" style="background:' + colour + '">' +
+        '<span class="mcapp-tile-initial" aria-hidden="true">' + esc(initial) + "</span>" +
+        (fav ? '<span class="mcapp-tile-fav" aria-hidden="true">★</span>' : "") +
+      "</span>" +
+      '<span class="mcapp-tile-body">' +
+        "<strong>" + esc(entry.name) + "</strong>" +
+        '<span class="mcapp-tile-rule"></span>' +
+        '<span class="mcapp-badges">' +
+          '<span class="mcapp-badge">' + esc(entry.ageName) + "</span>" +
+          '<span class="mcapp-badge">' + esc(entry.period.dates) + "</span>" +
+        "</span>" +
+        '<span class="mcapp-tile-foot">CLASS WITH MASON</span>' +
+      "</span>" +
+    "</button>";
+  }
+
+  function renderGrid() {
+    els.grid.innerHTML = state.results.map(tileHtml).join("");
+    if (state.ready && !state.results.length) {
+      els.empty.textContent = state.favouritesOnly && !state.query
+        ? "No favourites yet. Open a period and tap the star to save it here."
+        : "Nothing matches. Try a writer such as Chaucer, a work such as " +
+          "Frankenstein, or clear the search and filters.";
+      els.empty.hidden = false;
+    } else {
+      els.empty.hidden = true;
     }
+  }
+
+  function renderHome() {
+    state.results = currentResults();
+    renderTabs();
+    renderBanner();
+    renderGrid();
+  }
+
+  /* ---------- reader rendering ---------- */
+
+  function updateFavButton() {
+    var fav = state.selected &&
+      state.favourites.indexOf(state.selected.name) !== -1;
+    els.fav.textContent = fav ? "★" : "☆";
+    els.fav.setAttribute("aria-label",
+      fav ? "Remove from favourites" : "Add to favourites");
+    els.fav.setAttribute("title",
+      fav ? "Remove from favourites" : "Add to favourites");
+    els.fav.setAttribute("aria-pressed", fav ? "true" : "false");
+    els.fav.classList.toggle("mcapp-on", !!fav);
+  }
+
+  function updatePager() {
+    var i = state.readerList.indexOf(state.selected);
+    var total = state.readerList.length;
+    els.pagerCount.textContent = total ? (i + 1) + " of " + total : "";
+    els.prev.disabled = i <= 0;
+    els.next.disabled = i === -1 || i >= total - 1;
+  }
+
+  function renderReader() {
+    var entry = state.selected;
+    if (!entry) return;
     var p = entry.period;
     var age = entry.age;
-    var fav = state.favourites.indexOf(entry.name) !== -1;
     var writers = (p.keyWriters || []).map(function (w) {
       return "<li><strong>" + esc(w.name) + "</strong>, <em>" + esc(w.work) +
         "</em> (" + esc(w.year) + ")</li>";
@@ -284,33 +399,26 @@
             (a.note ? ": " + esc(a.note) : "") + "</li>";
         }).join("") + "</ul>";
     }
-    els.detail.innerHTML =
-      '<button type="button" class="mcapp-back" id="history-back">Back to periods</button>' +
-      '<article class="mcapp-card">' +
-        '<div class="mcapp-kicker">' + esc(age.name) + " · " + esc(age.dates) + "</div>" +
-        "<h3>" + esc(p.name) + "</h3>" +
-        '<p class="mcapp-dates">' + esc(p.dates) + "</p>" +
-        "<p>" + esc(p.summary) + "</p>" +
-        "<h4>Key writers and works</h4><ul>" + writers + "</ul>" +
-        "<h4>Language and context</h4><p>" + esc(p.context) + "</p>" +
-        '<div class="mcapp-hook"><strong>Remember it:</strong> ' + esc(p.mnemonic) + "</div>" +
-        "<h4>Did you know?</h4><p>" + esc(p.didYouKnow) + "</p>" +
-        readHere + coming +
-        "<h4>The wider age: " + esc(age.name) + "</h4><p>" + esc(age.summary) + "</p>" +
-        "<h4>Keep exploring</h4>" +
-        '<div class="mcapp-tags">' + related + "</div>" +
-        '<div class="mcapp-actions">' +
-          '<button type="button" class="mcapp-btn' + (fav ? " mcapp-on" : "") +
-            '" id="history-fav">' + (fav ? "★ Favourited" : "☆ Add to favourites") + "</button>" +
-          '<button type="button" class="mcapp-btn" id="history-copy">Copy summary</button>' +
-        "</div>" +
-      "</article>";
-    var back = document.getElementById("history-back");
-    if (back) back.addEventListener("click", function () {
-      els.panes.classList.remove("mcapp-show-detail");
-    });
-    document.getElementById("history-fav").addEventListener("click", toggleFavourite);
-    document.getElementById("history-copy").addEventListener("click", copySummary);
+    els.article.innerHTML =
+      '<div class="mcapp-badges">' +
+        '<span class="mcapp-badge">' + esc(age.name) + "</span>" +
+        '<span class="mcapp-badge">' + esc(age.dates) + "</span>" +
+      "</div>" +
+      "<h3>" + esc(p.name) + "</h3>" +
+      '<p class="mcapp-dates">' + esc(p.dates) + "</p>" +
+      '<span class="mcapp-reader-rule"></span>' +
+      "<p>" + esc(p.summary) + "</p>" +
+      "<h4>Key writers and works</h4><ul>" + writers + "</ul>" +
+      "<h4>Language and context</h4><p>" + esc(p.context) + "</p>" +
+      '<div class="mcapp-hook mcapp-callout"><strong>Remember it:</strong> ' +
+        esc(p.mnemonic) + "</div>" +
+      "<h4>Did you know?</h4><p>" + esc(p.didYouKnow) + "</p>" +
+      readHere + coming +
+      "<h4>The wider age: " + esc(age.name) + "</h4><p>" + esc(age.summary) + "</p>" +
+      "<h4>Keep exploring</h4>" +
+      '<div class="mcapp-tags">' + related + "</div>";
+    updateFavButton();
+    updatePager();
   }
 
   function renderCredit() {
@@ -324,39 +432,55 @@
     }
   }
 
-  function refresh(keepSelection) {
-    state.results = currentResults();
-    state.selected = pickSelection(state.results, state.selected, keepSelection);
-    renderTimeline();
-    renderChips();
-    renderList();
-    renderDetail();
-    els.status.textContent = state.ready
-      ? state.flat.length + " periods across " + state.ages.length + " ages."
-      : "";
-  }
+  /* ---------- view changes ---------- */
 
-  function select(entry, showDetail) {
+  function openReader(entry, list) {
     if (!entry) return;
+    if (state.view === "home") state.homeScroll = els.main.scrollTop;
     state.selected = entry;
-    state.expanded[entry.ageName] = true;
-    refresh(true);
-    if (showDetail) els.panes.classList.add("mcapp-show-detail");
-    els.detail.scrollTop = 0;
-    var sel = els.list.querySelector(".mcapp-item.mcapp-sel");
-    if (sel && sel.scrollIntoView) sel.scrollIntoView({ block: "nearest" });
+    state.readerList = (list && list.indexOf(entry) !== -1)
+      ? list.slice()
+      : [entry];
+    state.view = "reader";
+    renderReader();
+    els.home.hidden = true;
+    els.reader.hidden = false;
+    els.main.scrollTop = 0;
+    els.back.focus();
   }
 
-  function jumpToAge(ageName) {
-    var age = state.ages.filter(function (a) { return a.name === ageName; })[0];
-    if (!age) return;
-    state.ageFilter = "All";
-    state.favouritesOnly = false;
-    state.query = "";
-    els.search.value = "";
-    state.expanded[ageName] = true;
-    var first = state.flat.filter(function (e) { return e.ageName === ageName; })[0];
-    select(first, true);
+  function showHome(restoreScroll, focusCard) {
+    state.view = "home";
+    els.reader.hidden = true;
+    els.home.hidden = false;
+    renderHome();
+    els.main.scrollTop = restoreScroll ? state.homeScroll : 0;
+    if (focusCard) {
+      var card = state.selected && els.grid.querySelector(
+        '[data-period="' + state.selected.name.replace(/"/g, '\\"') + '"]');
+      var target = card || els.tabs.querySelector(".mcapp-tab.mcapp-on") ||
+        els.grid.querySelector(".mcapp-tile");
+      if (target) {
+        try { target.focus({ preventScroll: true }); }
+        catch (e) { target.focus(); }
+      }
+    }
+  }
+
+  function goBack() {
+    showHome(true, true);
+  }
+
+  function moveReader(delta) {
+    var i = state.readerList.indexOf(state.selected);
+    var next = state.readerList[i + delta];
+    if (!next) return;
+    state.selected = next;
+    renderReader();
+    els.main.scrollTop = 0;
+    /* Keep focus usable when the pager button just used reaches an end. */
+    if (document.activeElement === els.prev && els.prev.disabled) els.next.focus();
+    else if (document.activeElement === els.next && els.next.disabled) els.prev.focus();
   }
 
   /* ---------- actions ---------- */
@@ -370,7 +494,24 @@
     try {
       window.localStorage.setItem(FAV_KEY, JSON.stringify(state.favourites));
     } catch (e) { /* storage unavailable; favourites last for this session */ }
-    refresh(true);
+    updateFavButton();
+    /* Refresh the home grid, tab count and banner behind the reader.
+       The reader list stays as it was when the card was opened. */
+    renderHome();
+  }
+
+  var copyTimer = null;
+  function copyFeedback(glyph, title, status) {
+    els.copy.textContent = glyph;
+    els.copy.setAttribute("title", title);
+    els.copy.setAttribute("aria-label", title);
+    els.status.textContent = status;
+    if (copyTimer) window.clearTimeout(copyTimer);
+    copyTimer = window.setTimeout(function () {
+      els.copy.textContent = "⧉";
+      els.copy.setAttribute("title", "Copy summary");
+      els.copy.setAttribute("aria-label", "Copy summary");
+    }, 1800);
   }
 
   function copySummary() {
@@ -388,7 +529,9 @@
       "Remember it: " + p.mnemonic + "\n\n" +
       (readHere ? "Read on this site:\n" + readHere + "\n\n" : "") +
       creditText();
-    function done() { els.status.textContent = "Summary copied, credit included."; }
+    function done() {
+      copyFeedback("✓", "Summary copied", "Summary copied, credit included.");
+    }
     function fallback() {
       var ta = document.createElement("textarea");
       ta.value = text;
@@ -397,7 +540,10 @@
       document.body.appendChild(ta);
       ta.select();
       try { document.execCommand("copy"); done(); }
-      catch (e) { els.status.textContent = "Copy failed in this browser."; }
+      catch (e) {
+        copyFeedback("!", "Copy failed in this browser",
+          "Copy failed in this browser.");
+      }
       document.body.removeChild(ta);
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -407,71 +553,89 @@
     }
   }
 
-  function moveSelection(delta) {
-    if (!state.results.length) return;
-    var i = state.results.indexOf(state.selected);
-    var next = i === -1 ? 0 : Math.min(state.results.length - 1, Math.max(0, i + delta));
-    select(state.results[next], false);
-  }
-
   /* ---------- events ---------- */
 
   els.close.addEventListener("click", function () { close(); });
+  els.readerClose.addEventListener("click", function () { close(); });
+  els.back.addEventListener("click", goBack);
+  els.fav.addEventListener("click", toggleFavourite);
+  els.copy.addEventListener("click", copySummary);
+  els.prev.addEventListener("click", function () { moveReader(-1); });
+  els.next.addEventListener("click", function () { moveReader(1); });
 
-  els.timeline.addEventListener("click", function (ev) {
-    var btn = ev.target.closest("[data-age]");
-    if (btn) jumpToAge(btn.getAttribute("data-age"));
-  });
-
-  els.chips.addEventListener("click", function (ev) {
+  els.tabs.addEventListener("click", function (ev) {
     var favBtn = ev.target.closest("[data-favourites]");
-    if (favBtn) {
-      state.favouritesOnly = !state.favouritesOnly;
-      refresh(false);
-      return;
-    }
     var btn = ev.target.closest("[data-age-filter]");
-    if (!btn) return;
-    state.ageFilter = btn.getAttribute("data-age-filter");
-    if (state.ageFilter !== "All") state.expanded[state.ageFilter] = true;
-    refresh(false);
+    if (!favBtn && !btn) return;
+    /* One filter at a time: choosing a tab clears any search. */
+    state.query = "";
+    els.search.value = "";
+    if (favBtn) {
+      state.favouritesOnly = true;
+    } else {
+      state.favouritesOnly = false;
+      state.ageFilter = btn.getAttribute("data-age-filter");
+    }
+    renderHome();
+    els.main.scrollTop = 0;
+    var selector = favBtn
+      ? "[data-favourites]"
+      : '[data-age-filter="' + state.ageFilter.replace(/"/g, '\\"') + '"]';
+    var tab = els.tabs.querySelector(selector);
+    if (tab) tab.focus();
   });
 
-  els.list.addEventListener("click", function (ev) {
-    var head = ev.target.closest("[data-group]");
-    if (head) {
-      var name = head.getAttribute("data-group");
-      state.expanded[name] = !state.expanded[name];
-      renderList();
-      return;
-    }
-    var item = ev.target.closest("[data-period]");
-    if (item) select(state.byName[item.getAttribute("data-period")], true);
+  els.grid.addEventListener("click", function (ev) {
+    var tile = ev.target.closest("[data-period]");
+    if (tile) openReader(state.byName[tile.getAttribute("data-period")], state.results);
   });
 
   els.search.addEventListener("input", function () {
     state.query = els.search.value;
-    refresh(false);
+    if (state.query) {
+      /* Search looks across every age, whatever tab was open. */
+      state.ageFilter = "All";
+      state.favouritesOnly = false;
+    }
+    if (state.view === "reader") {
+      showHome(false, false);
+    } else {
+      renderHome();
+      els.main.scrollTop = 0;
+    }
+  });
+
+  els.search.addEventListener("keydown", function (ev) {
+    if (ev.key === "Enter") {
+      ev.preventDefault();
+      if (state.results.length) openReader(state.results[0], state.results);
+    }
   });
 
   document.addEventListener("keydown", function (ev) {
     if (!app.classList.contains("mcapp-open")) return;
-    var typing = document.activeElement === els.search;
-    if (ev.key === "/" && !typing) {
+    if (ev.key === "Escape") {
       ev.preventDefault();
+      if (state.view === "reader") goBack();
+      else close();
+      return;
+    }
+    if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    var active = document.activeElement;
+    var typing = active === els.search || (active &&
+      (active.tagName === "INPUT" || active.tagName === "TEXTAREA" ||
+       active.tagName === "SELECT" || active.isContentEditable));
+    if (typing) return;
+    if (ev.key === "/") {
+      ev.preventDefault();
+      if (state.view === "reader") showHome(true, false);
       els.search.focus();
-    } else if (ev.key === "ArrowDown") {
+    } else if (state.view === "reader" && ev.key === "ArrowLeft") {
       ev.preventDefault();
-      moveSelection(1);
-    } else if (ev.key === "ArrowUp") {
+      moveReader(-1);
+    } else if (state.view === "reader" && ev.key === "ArrowRight") {
       ev.preventDefault();
-      moveSelection(-1);
-    } else if (ev.key === "Escape") {
-      if (els.panes.classList.contains("mcapp-show-detail")) {
-        els.panes.classList.remove("mcapp-show-detail");
-      } else {
-        close();
-      }
+      moveReader(1);
     }
   });
 
@@ -498,6 +662,8 @@
 
   /* ---------- load data ---------- */
 
+  renderHome();
+  renderCredit();
   els.status.textContent = "Loading the history timeline...";
   fetch(BASE + "history/data.json")
     .then(function (res) {
@@ -509,10 +675,9 @@
       state.ages = data.ages || [];
       state.flat = flattenPeriods(state.ages);
       state.flat.forEach(function (e) { state.byName[e.name] = e; });
-      if (state.ages.length) state.expanded[state.ages[0].name] = true;
       state.ready = true;
       renderCredit();
-      refresh(false);
+      renderHome();
       if (window.__historyLaunchQueued) {
         window.__historyLaunchQueued = false;
         launch();
@@ -523,6 +688,9 @@
     .catch(function () {
       els.status.textContent =
         "The history data could not be loaded. Check your connection and reopen the app.";
+      els.empty.textContent =
+        "The history data could not be loaded. Check your connection and reopen the app.";
+      els.empty.hidden = false;
       if (window.__historySetLaunchLoading) window.__historySetLaunchLoading(false);
       window.__historyLaunchQueued = false;
     });
