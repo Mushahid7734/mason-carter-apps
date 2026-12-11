@@ -8,6 +8,906 @@
   },
   "ages": [
     {
+      "name": "Classical Age",
+      "dates": "c. 750 BCE to 750 CE",
+      "startYear": -750,
+      "endYear": 750,
+      "summary": "The Classical Age is the foundation of Western literature. It begins with the Greek epics of Homer, composed as the Greek alphabet returned writing to the Aegean world, and it ends fifteen hundred years later with the Church Fathers, who carried classical learning into a Christian Europe. Between those points lie the lyric poets and tragedians of Athens, the historians and philosophers who invented prose as an art, the poets and orators of Rome, and the theologians who argued, in Greek and Latin, about the nature of God and the soul. No later age in English literature escapes this inheritance: its genres, its myths, its rhetoric and its ideas return in every period that follows, from Chaucer to the present day.",
+      "plannedArticles": [
+        {
+          "title": "The Iliad and the Odyssey: A Simple Guide",
+          "note": "Homer's two epics, their stories, their heroes and why they still matter."
+        },
+        {
+          "title": "Sappho and the Women Poets of Ancient Greece",
+          "note": "The lyric voices the anthologies left out, and the fragments that survive."
+        },
+        {
+          "title": "Augustine's Confessions: A Simple Guide",
+          "note": "The first autobiography in the West, and the book that shaped Christian writing."
+        }
+      ],
+      "subPeriods": [
+        {
+          "name": "Homeric Period",
+          "dates": "c. 750 to 700 BCE",
+          "startYear": -750,
+          "summary": "The Homeric Period opens Western literature with two epics, the Iliad and the Odyssey, composed in Greek hexameter verse and attributed to a poet called Homer. They were sung long before they were written, carried in the memory of professional singers through the Greek world, and they were written down only when the Greek alphabet arrived in the eighth century BCE. Beside them stands Hesiod, who turned the same verse to gods, farming and justice. Together these poems fixed the stories, the gods and the heroic values that Greek and Roman writers would return to for a thousand years.",
+          "context": "The poems are composed in an artificial poetic dialect of Greek, mixing Ionic and Aeolic forms that no one spoke in daily life. They use repeated formulae, stock epithets and long similes, the tools of singers who composed as they performed. The Greek alphabet, adapted from the Phoenician script around 800 BCE, made it possible to record these songs at last, and the earliest Greek inscriptions date from about 750 BCE.",
+          "economy": "The Greek world of the eighth century BCE lived by farming, herding and seafaring trade. Small farming communities were giving way to towns, and Greek settlers were founding colonies from Italy to the Black Sea, carrying their songs with them. Wealth came from land, flocks and the sea, and the epics value all three: the heroes fight over cattle and armour, sail for trade and plunder, and measure a man's worth by what he owns and gives. The poems were performed at festivals and in the halls of local lords, where a singer's keep depended on the favour of his audience.",
+          "politics": "There was no single Greek state, only independent city states and small kingdoms ruled by local lords, later by councils of aristocrats. The Iliad is set in the world of Bronze Age kings, but it was composed for an audience living under aristocratic rule, and its quarrels between Achilles and Agamemnon spoke to the politics of honour and authority in that world. The Odyssey ends with a settlement between Odysseus and the families of the suitors, a picture of the negotiated peace that held small communities together.",
+          "religion": "The gods of the Homeric poems are powerful, quarrelsome and deeply involved in human affairs, and they answer prayer, take sides in battle and demand sacrifice. Religion in this period was a matter of ritual and custom rather than doctrine: there were no scriptures and no priesthood that taught belief. The poems treat the gods with a freedom that later writers found shocking, and the philosopher Xenophanes was already complaining, within a century, that Homer made the gods steal, lie and commit adultery.",
+          "technology": "The technology of the period was bronze and iron: swords, spears, shields and armour, ships built of timber and rowed by oar, and the horse-drawn chariot of the battlefield. Writing had only just returned to Greece with the alphabet, so the epics themselves were a triumph of memory rather than of the pen. The singer's technology was the formula: a stock phrase fitted to the metre, which let him compose thousands of lines as he sang.",
+          "inventions": [
+            {
+              "name": "The Greek alphabet",
+              "year": "c. 800 BCE"
+            },
+            {
+              "name": "Iron working in general use",
+              "year": "c. 800 BCE"
+            },
+            {
+              "name": "The trireme warship",
+              "year": "c. 700 BCE"
+            }
+          ],
+          "philosophy": "There was no philosophy yet in the modern sense, but the epics already ask the questions philosophy would take up: what is honour, what do the gods owe men, and what makes a life worth living. Hesiod's Works and Days gives the first moral argument in Greek literature, that justice is better than violence even when violence seems to pay. The poems assume a world ruled by fate, and their heroes are great precisely because they act knowing they cannot escape it.",
+          "authors": [
+            {
+              "name": "Homer",
+              "dates": "c. 8th century BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Homer_British_Museum.jpg",
+              "profileUrl": null,
+              "note": "The poet to whom the Iliad and the Odyssey are attributed; his epics open Western literature."
+            },
+            {
+              "name": "Hesiod",
+              "dates": "c. 700 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ubekendt%2C_Pseudo-Seneca%2C_portr%C3%A6t_af_Hesiod_8_%C3%A5rh_fKr_%2C_%2C_KAS94%2C_Statens_Museum_for_Kunst.jpg",
+              "profileUrl": null,
+              "note": "Poet of the Theogony and Works and Days; he turned epic verse to gods, farming and justice."
+            },
+            {
+              "name": "Anonymous (Homeric Hymns)",
+              "dates": "c. 7th to 6th century BCE",
+              "portrait": null,
+              "profileUrl": null,
+              "note": "The unnamed singers of the Homeric Hymns, praise songs to the gods in Homer's manner."
+            }
+          ],
+          "works": [
+            {
+              "title": "Iliad",
+              "author": "Homer",
+              "guideUrl": null
+            },
+            {
+              "title": "Odyssey",
+              "author": "Homer",
+              "guideUrl": null
+            },
+            {
+              "title": "Theogony",
+              "author": "Hesiod",
+              "guideUrl": null
+            },
+            {
+              "title": "Works and Days",
+              "author": "Hesiod",
+              "guideUrl": null
+            },
+            {
+              "title": "Homeric Hymns",
+              "author": "Anonymous",
+              "guideUrl": null
+            }
+          ],
+          "readMore": null,
+          "themesArticle": null,
+          "styleArticle": null,
+          "keyWriters": [
+            {
+              "name": "Homer",
+              "work": "Iliad",
+              "year": -750
+            },
+            {
+              "name": "Hesiod",
+              "work": "Theogony",
+              "year": -700
+            },
+            {
+              "name": "Anonymous (Homeric Hymns)",
+              "work": "Homeric Hymns",
+              "year": -650
+            }
+          ],
+          "mnemonic": "Homer sang of war and wandering; Hesiod sang of gods and work.",
+          "didYouKnow": "The Iliad covers only a few weeks in the tenth year of the Trojan War, and the Odyssey covers the last six weeks of Odysseus's ten years of wandering. Neither poem tells the whole story, yet both became the foundation of Greek education.",
+          "links": []
+        },
+        {
+          "name": "Greek Period",
+          "dates": "c. 700 to 146 BCE",
+          "startYear": -700,
+          "summary": "The Greek Period runs from the lyric poets of the seventh century BCE to the fall of Corinth in 146 BCE, and it covers the Archaic, Classical and Hellenistic ages of Greece. In these five and a half centuries the Greeks invented lyric poetry, tragedy, comedy, history, philosophy and literary criticism, and they did so in the city states of Athens, Sparta, Corinth and Alexandria. Sappho sang of love on Lesbos, the tragedians filled the theatre of Dionysus, Herodotus and Thucydides wrote the first histories, and Plato and Aristotle set the questions that Western thought still argues about. Women wrote in this period too, though their work survives mostly in fragments, and the names of Sappho, Corinna, Erinna, Praxilla and Anyte belong beside the men in any honest account.",
+          "context": "Greek was the language of the whole eastern Mediterranean by the end of the period, carried by trade, colonisation and Alexander's conquests. The dialects mattered: lyric poets wrote in Aeolic and Doric, tragedians in Attic with Doric choruses, and the prose of history and philosophy in Ionic and then Attic. The koine, the common Greek of the Hellenistic world, grew out of Attic and became the language of the New Testament.",
+          "economy": "Greece was a world of small farms, olive groves and vineyards, but its wealth came increasingly from the sea: trade in grain, wine, oil and pottery, and the silver of Laurium that paid for Athens' fleet. Slavery underpinned the economy, freeing citizens for politics, war and the theatre, and the wealth of empire paid for the Parthenon and the festivals where plays were performed. Literature reflected this economy directly: Hesiod's farming calendar, the merchant adventurers of the Odyssey tradition, and the chorus of citizens who watched tragedy in a theatre built with public money.",
+          "politics": "The period is defined by the polis, the independent city state, and by the long contest between oligarchy and democracy. Athens' democracy gave ordinary citizens a voice in the assembly and the law courts, and the law court and the assembly trained the rhetoric that fills Thucydides and the orators. Tragedy put political questions on stage: Antigone asks whether the law of the city can override the law of the gods, and the Oresteia ends with a trial that replaces blood vengeance with a court. The period ends with politics on a larger scale, as Philip of Macedon and then Alexander swallowed the city states, and Rome finished the work in 146 BCE.",
+          "religion": "Greek religion was public and civic: festivals, sacrifices and temples, with no creed and no church. The mysteries at Eleusis promised initiates a better fate after death, and the oracle at Delphi spoke for Apollo across the Greek world. Tragedy grew out of the worship of Dionysus, and its choruses sang to the god even as its plots questioned the justice of the gods. By the Hellenistic age, philosophy offered what religion did not: Epicurus taught that the gods do not intervene, and the Stoics taught that the divine is the reason that orders the world.",
+          "technology": "The Greeks built in stone on a scale no one had attempted, raised theatres that held thousands, and worked out the mathematics of proportion that shaped their temples. The trireme gave Athens command of the sea, and the crane and the mechane let gods fly onto the tragic stage. Writing spread from stone and pottery to papyrus rolls, and the library at Alexandria, founded in the third century BCE, gathered the books of the whole Greek world in one place.",
+          "inventions": [
+            {
+              "name": "Coinage",
+              "year": "c. 600 BCE"
+            },
+            {
+              "name": "The theatre crane (mechane)",
+              "year": "c. 5th century BCE"
+            },
+            {
+              "name": "The water clock, improved by Ctesibius",
+              "year": "c. 270 BCE"
+            },
+            {
+              "name": "The Archimedes screw",
+              "year": "c. 234 BCE"
+            },
+            {
+              "name": "The Antikythera mechanism",
+              "year": "c. 150 BCE"
+            }
+          ],
+          "philosophy": "Greek philosophy begins with the pre-Socratics, who asked what the world is made of, and reaches its height with Socrates, Plato and Aristotle. Plato wrote dialogues that made philosophy a literary art, and his Republic asks what justice is and what kind of city makes just men. Aristotle's Poetics is the first work of literary criticism, defining tragedy by its plot, its character and its power to purge pity and fear. The Hellenistic schools that followed, Stoic, Epicurean and Sceptic, turned philosophy into a guide for living, and their ideas passed into Roman and then into Christian thought.",
+          "authors": [
+            {
+              "name": "Sappho",
+              "dates": "c. 630 to c. 570 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fresco_showing_a_woman_so-called_Sappho_holding_writing_implements%2C_from_Pompeii%2C_Naples_National_Archaeological_Museum_%2814842101892%29_restored.jpg",
+              "profileUrl": null,
+              "note": "The great lyric poet of Lesbos; only one of her poems survives complete, the Ode to Aphrodite."
+            },
+            {
+              "name": "Corinna",
+              "dates": "c. 5th century BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Leighton_corinna.jpg",
+              "profileUrl": null,
+              "note": "Boeotian lyric poet who, tradition says, beat Pindar five times in competition."
+            },
+            {
+              "name": "Pindar",
+              "dates": "c. 518 to 438 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/69/Pindar_Musei_Capitolini_MC586.jpg",
+              "profileUrl": null,
+              "note": "Master of the victory ode, the most honoured lyric poet of Greece."
+            },
+            {
+              "name": "Aeschylus",
+              "dates": "c. 525 to 456 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Aeschylus_bust._.jpg",
+              "profileUrl": null,
+              "note": "The first great tragedian; his Oresteia is the only complete tragic trilogy to survive."
+            },
+            {
+              "name": "Sophocles",
+              "dates": "c. 496 to 406 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/10/Sophocles%2C_PA03668.jpg",
+              "profileUrl": null,
+              "note": "Author of Oedipus Rex and Antigone; he won eighteen victories at the Athenian festivals."
+            },
+            {
+              "name": "Euripides",
+              "dates": "c. 480 to 406 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/3/39/Euripides-bust-plate.jpg",
+              "profileUrl": null,
+              "note": "The most modern of the tragedians; his Medea gives a wronged wife a voice of her own."
+            },
+            {
+              "name": "Aristophanes",
+              "dates": "c. 446 to 386 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/45/Aristophanes.png",
+              "profileUrl": null,
+              "note": "The great comic playwright; his plays mock politicians, philosophers and the Athenian public."
+            },
+            {
+              "name": "Menander",
+              "dates": "c. 342 to 291 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Antico_-_Bust_of_Menander_-_Walters_27419.jpg",
+              "profileUrl": null,
+              "note": "The leading playwright of New Comedy; his Dyskolos is the only complete play of its kind to survive."
+            },
+            {
+              "name": "Herodotus",
+              "dates": "c. 484 to c. 425 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/01/Herodotus-bust-noBG.png",
+              "profileUrl": null,
+              "note": "The father of history; his Histories ask why Greeks and Persians went to war."
+            },
+            {
+              "name": "Thucydides",
+              "dates": "c. 460 to c. 400 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/10/Thucydides-bust-cutout_ROM.jpg",
+              "profileUrl": null,
+              "note": "Historian of the Peloponnesian War; the first to write history as a study of power."
+            },
+            {
+              "name": "Plato",
+              "dates": "c. 428 to 348 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/21/Plato_Silanion_Musei_Capitolini_MC1377.png",
+              "profileUrl": null,
+              "note": "Philosopher and writer of dialogues; his Republic asks what justice is."
+            },
+            {
+              "name": "Aristotle",
+              "dates": "384 to 322 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg",
+              "profileUrl": null,
+              "note": "Plato's pupil and the author of the Poetics, the first work of literary criticism."
+            },
+            {
+              "name": "Erinna",
+              "dates": "c. 4th century BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Erinna_L%C3%A9vy-Dhurmer.jpg",
+              "profileUrl": null,
+              "note": "Poet of the Distaff, a lament for her childhood friend Baucis; she died at nineteen, tradition says."
+            },
+            {
+              "name": "Praxilla",
+              "dates": "c. 5th century BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/86/Praxilla_L%C3%A9vy-Dhurmer.jpg",
+              "profileUrl": null,
+              "note": "Lyric poet of Sicyon, praised by the ancients and quoted by the comic playwrights."
+            },
+            {
+              "name": "Anyte",
+              "dates": "fl. c. 300 BCE",
+              "portrait": null,
+              "profileUrl": null,
+              "note": "Epigrammatist of Tegea; her epitaphs for animals and girls opened a new voice in Greek poetry."
+            }
+          ],
+          "works": [
+            {
+              "title": "Ode to Aphrodite",
+              "author": "Sappho",
+              "guideUrl": null
+            },
+            {
+              "title": "Odes",
+              "author": "Pindar",
+              "guideUrl": null
+            },
+            {
+              "title": "Oresteia",
+              "author": "Aeschylus",
+              "guideUrl": null
+            },
+            {
+              "title": "Prometheus Bound",
+              "author": "Aeschylus",
+              "guideUrl": "https://www.authormasoncarter.com/2026/08/prometheus-bound-by-aeschylus-summary.html"
+            },
+            {
+              "title": "Oedipus Rex",
+              "author": "Sophocles",
+              "guideUrl": null
+            },
+            {
+              "title": "Antigone",
+              "author": "Sophocles",
+              "guideUrl": null
+            },
+            {
+              "title": "Medea",
+              "author": "Euripides",
+              "guideUrl": null
+            },
+            {
+              "title": "The Birds",
+              "author": "Aristophanes",
+              "guideUrl": null
+            },
+            {
+              "title": "Histories",
+              "author": "Herodotus",
+              "guideUrl": null
+            },
+            {
+              "title": "History of the Peloponnesian War",
+              "author": "Thucydides",
+              "guideUrl": null
+            },
+            {
+              "title": "The Republic",
+              "author": "Plato",
+              "guideUrl": null
+            },
+            {
+              "title": "Poetics",
+              "author": "Aristotle",
+              "guideUrl": null
+            },
+            {
+              "title": "The Distaff",
+              "author": "Erinna",
+              "guideUrl": null
+            }
+          ],
+          "readMore": null,
+          "themesArticle": null,
+          "styleArticle": null,
+          "keyWriters": [
+            {
+              "name": "Sappho",
+              "work": "Ode to Aphrodite",
+              "year": -600
+            },
+            {
+              "name": "Aeschylus",
+              "work": "Oresteia",
+              "year": -458
+            },
+            {
+              "name": "Sophocles",
+              "work": "Oedipus Rex",
+              "year": -429
+            },
+            {
+              "name": "Plato",
+              "work": "The Republic",
+              "year": -375
+            }
+          ],
+          "mnemonic": "Sappho sang, the tragedians staged, the historians recorded, the philosophers questioned.",
+          "didYouKnow": "Sappho's Ode to Aphrodite is the only complete poem of hers to survive, preserved because a later writer quoted it in full to show how a poem should be built. Of the roughly 10,000 lines she is said to have written, only one complete poem and a handful of fragments remain.",
+          "links": [
+            {
+              "title": "Sappho of Lesbos: The Famous Lesbian Poet of Ancient Greece",
+              "url": "https://www.authormasoncarter.com/2026/09/sappho-of-lesbos-famous-lesbian-poet-of.html"
+            },
+            {
+              "title": "Oedipus Rex as a Tragedy of Fate and Tragedy of Character",
+              "url": "https://www.authormasoncarter.com/2026/07/oedipus-rex-as-tragedy-of-fate-and.html"
+            },
+            {
+              "title": "Plato's Critique on Poetry in The Republic",
+              "url": "https://www.authormasoncarter.com/2026/08/plato-critique-on-poetry-in-republic.html"
+            },
+            {
+              "title": "Glossary of Key Terms from The Republic by Plato",
+              "url": "https://www.authormasoncarter.com/2026/07/glossary-of-key-terms-from-republic-by.html"
+            }
+          ]
+        },
+        {
+          "name": "Roman Period",
+          "dates": "c. 240 BCE to 476 CE",
+          "startYear": -240,
+          "summary": "The Roman Period begins in 240 BCE, when Livius Andronicus staged the first Latin play at the Ludi Romani, and ends with the fall of the Western Empire in 476 CE. In those seven centuries Rome took Greek literature, translated it, imitated it and made it its own: Plautus and Terence remade Greek comedy, Catullus and Horace remade Greek lyric, Virgil remade Homer, and Ovid remade myth itself. Roman prose matched its poetry: Cicero's oratory, Livy's history, Seneca's letters and Tacitus's annals. The period also holds the only Roman woman poet whose work survives in her own voice, Sulpicia, writing love elegies in the age of Augustus. Latin became the language of law, government and the Church, and it would remain the language of learning in Europe for another thousand years.",
+          "context": "Latin began as the language of a small city on the Tiber and ended as the language of an empire from Britain to Syria. The Romans borrowed the Greek alphabet and adapted it, and they borrowed Greek metres and genres and bent them to Latin rhythms. By the age of Augustus, Latin had two registers that every educated reader knew: the polished verse of Virgil and Horace, and the plain prose of Caesar and Cicero. Latin survived the empire itself, becoming the language of the Western Church and of medieval learning.",
+          "economy": "Rome's economy rested on conquest: the spoils of war, the taxes of provinces, and the labour of enslaved people, who worked the great estates, the mines and the households of the rich. Grain from Sicily, Egypt and North Africa fed the city, and the annona, the free grain dole, kept a million people quiet. Literature was shaped by this economy at every level: patrons paid poets, booksellers sold rolls in the streets, and a poet like Horace could live on a farm given by Maecenas, the emperor's minister. Satire, from Lucilius to Juvenal, is a literature of the city, full of landlords, clients, legacy hunters and the price of bread.",
+          "politics": "Roman politics ran from republic to empire, and literature tracked the change. The republic gave Rome its oratory: Cicero defending clients and denouncing Catiline in the Senate. The civil wars destroyed the republic, and Augustus rebuilt the state as a monarchy dressed in republican forms, paying poets to celebrate the new order. Virgil's Aeneid gives Rome a founding myth that ends in Augustus, and Horace's Odes praise the peace he brought, but under the emperors politics became dangerous: Ovid was exiled to the Black Sea, Seneca was ordered to kill himself by Nero, and Tacitus wrote his histories under emperors who punished frank speech.",
+          "religion": "Roman religion began with the gods of the household and the city, and it absorbed the gods of every people Rome conquered, including the Greek gods under Roman names. The emperors themselves became gods after death, and the imperial cult bound the provinces to Rome. The great religious change of the period was the rise of Christianity, a small Jewish sect that spread through the empire's roads and cities, survived three centuries of intermittent persecution, and became the state religion under Theodosius in 380 CE. The last Roman writers of the period, including Augustine, wrote as Christians, and their work belongs to the Patristic age that follows.",
+          "technology": "Roman engineering was the most practical the ancient world knew: roads that still run straight across Europe, aqueducts that carried water for miles, concrete that set underwater, and the arch and the dome raised to a monumental scale. The book changed form in this period, as the codex, pages bound together, began to replace the papyrus roll, a change that made the Bible and the law codes easier to carry and to consult. Roman surveying, law and record keeping depended on writing, and the empire ran on documents.",
+          "inventions": [
+            {
+              "name": "Roman concrete",
+              "year": "c. 200 BCE"
+            },
+            {
+              "name": "The Julian calendar",
+              "year": "45 BCE"
+            },
+            {
+              "name": "The hypocaust (underfloor heating)",
+              "year": "c. 1st century BCE"
+            },
+            {
+              "name": "The water mill in general use",
+              "year": "c. 1st century BCE"
+            },
+            {
+              "name": "The codex (bound book)",
+              "year": "c. 1st century CE"
+            }
+          ],
+          "philosophy": "Roman philosophy was Greek philosophy in Latin dress, and the Romans valued it as a guide to life rather than as a system. Cicero translated the Greek schools into Latin and made their vocabulary, and Seneca's letters made Stoicism a daily practice for busy men. Lucretius put the atomism of Epicurus into Latin verse, arguing that the gods do not punish us and death is nothing to fear. Marcus Aurelius, writing his Meditations in Greek while camped on the Danube, shows Stoicism at its most personal: an emperor reminding himself to do his duty and accept what he cannot change.",
+          "authors": [
+            {
+              "name": "Plautus",
+              "dates": "c. 254 to 184 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/88/Plautus_18th_century_engraving.jpg",
+              "profileUrl": null,
+              "note": "The great comic playwright; his farces of slaves, soldiers and mistaken identity filled Roman theatres."
+            },
+            {
+              "name": "Terence",
+              "dates": "c. 195 to 159 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Portrait_of_Terence_from_Vaticana%2C_Vat._lat.jpg",
+              "profileUrl": null,
+              "note": "Playwright of polished comedies; his portrait survives in a ninth century Vatican manuscript."
+            },
+            {
+              "name": "Catullus",
+              "dates": "c. 84 to 54 BCE",
+              "portrait": null,
+              "profileUrl": null,
+              "note": "Lyric poet of love and hate; his poems to Lesbia made the personal lyric a Roman art."
+            },
+            {
+              "name": "Lucretius",
+              "dates": "c. 99 to 55 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lucretius_pointing_to_the_casus.jpg",
+              "profileUrl": null,
+              "note": "Poet of On the Nature of Things, the great Latin poem of Epicurean philosophy."
+            },
+            {
+              "name": "Cicero",
+              "dates": "106 to 43 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/ea/M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg",
+              "profileUrl": null,
+              "note": "Orator, statesman and letter writer; his prose set the standard for Latin for two thousand years."
+            },
+            {
+              "name": "Virgil",
+              "dates": "70 to 19 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Vergilius.jpg",
+              "profileUrl": null,
+              "note": "Author of the Aeneid, the national epic of Rome, and of the Eclogues and Georgics."
+            },
+            {
+              "name": "Horace",
+              "dates": "65 to 8 BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/77/%28contorniate_M%C3%A9daillon_Horace_Rome_%28...%29Horace_%280065-0008_btv1b11343890r_1_%28cropped%29.jpg",
+              "profileUrl": null,
+              "note": "Poet of the Odes, Satires and Epistles; his advice to writers shaped criticism for centuries."
+            },
+            {
+              "name": "Ovid",
+              "dates": "43 BCE to 17 CE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Luca_Signorelli_-_Ovid_-_WGA21240.jpg",
+              "profileUrl": null,
+              "note": "Poet of the Metamorphoses; exiled by Augustus to the Black Sea, where he died."
+            },
+            {
+              "name": "Livy",
+              "dates": "59 BCE to 17 CE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Medal_with_Portrait_of_Livy_MET_DP829017.jpg",
+              "profileUrl": null,
+              "note": "Historian of Rome from its founding; his History shaped how Romans understood themselves."
+            },
+            {
+              "name": "Seneca",
+              "dates": "c. 4 BCE to 65 CE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/58/Pseudo-Seneca_Louvre_Ma921.jpg",
+              "profileUrl": null,
+              "note": "Stoic philosopher and tragedian; Nero ordered him to kill himself in 65 CE."
+            },
+            {
+              "name": "Tacitus",
+              "dates": "c. 56 to 120 CE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Cornelius_Tacitus_bearded_bust.jpg",
+              "profileUrl": null,
+              "note": "Historian of the early empire; his Annals record the reigns from Tiberius to Nero."
+            },
+            {
+              "name": "Sulpicia",
+              "dates": "c. 1st century BCE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/ff/De_mulieribus_claris_%28BnF_Fran%C3%A7ais_599%29_72r_-_Sulpitia.jpg",
+              "profileUrl": null,
+              "note": "The only Roman woman poet whose work survives in her own voice; her elegies speak of love openly."
+            },
+            {
+              "name": "Juvenal",
+              "dates": "c. 55 to c. 130 CE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Juvenalcrowned.gif",
+              "profileUrl": null,
+              "note": "Satirist of imperial Rome; his angry verse attacked corruption, greed and the life of the city."
+            },
+            {
+              "name": "Marcus Aurelius",
+              "dates": "121 to 180 CE",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Marcus_Aurelius%2C_aureus%2C_AD_174%2C_RIC_III_295_%28cropped%29.jpg",
+              "profileUrl": null,
+              "note": "Emperor and Stoic; his Meditations are a private notebook on duty and self-command."
+            },
+            {
+              "name": "Apuleius",
+              "dates": "c. 124 to c. 170 CE",
+              "portrait": null,
+              "profileUrl": null,
+              "note": "Author of The Golden Ass, the only Latin novel to survive complete."
+            }
+          ],
+          "works": [
+            {
+              "title": "Amphitryon",
+              "author": "Plautus",
+              "guideUrl": null
+            },
+            {
+              "title": "The Girl from Andros",
+              "author": "Terence",
+              "guideUrl": null
+            },
+            {
+              "title": "Poems",
+              "author": "Catullus",
+              "guideUrl": null
+            },
+            {
+              "title": "On the Nature of Things",
+              "author": "Lucretius",
+              "guideUrl": null
+            },
+            {
+              "title": "On Duties",
+              "author": "Cicero",
+              "guideUrl": null
+            },
+            {
+              "title": "Aeneid",
+              "author": "Virgil",
+              "guideUrl": null
+            },
+            {
+              "title": "Odes",
+              "author": "Horace",
+              "guideUrl": null
+            },
+            {
+              "title": "Metamorphoses",
+              "author": "Ovid",
+              "guideUrl": null
+            },
+            {
+              "title": "History of Rome",
+              "author": "Livy",
+              "guideUrl": null
+            },
+            {
+              "title": "Letters to Lucilius",
+              "author": "Seneca",
+              "guideUrl": null
+            },
+            {
+              "title": "Annals",
+              "author": "Tacitus",
+              "guideUrl": null
+            },
+            {
+              "title": "Elegies",
+              "author": "Sulpicia",
+              "guideUrl": null
+            },
+            {
+              "title": "Satires",
+              "author": "Juvenal",
+              "guideUrl": null
+            },
+            {
+              "title": "Meditations",
+              "author": "Marcus Aurelius",
+              "guideUrl": null
+            },
+            {
+              "title": "The Golden Ass",
+              "author": "Apuleius",
+              "guideUrl": null
+            }
+          ],
+          "readMore": null,
+          "themesArticle": null,
+          "styleArticle": null,
+          "keyWriters": [
+            {
+              "name": "Virgil",
+              "work": "Aeneid",
+              "year": -19
+            },
+            {
+              "name": "Horace",
+              "work": "Odes",
+              "year": -23
+            },
+            {
+              "name": "Ovid",
+              "work": "Metamorphoses",
+              "year": 8
+            },
+            {
+              "name": "Tacitus",
+              "work": "Annals",
+              "year": 116
+            }
+          ],
+          "mnemonic": "Rome took Greece, translated it, and made it Latin.",
+          "didYouKnow": "Horace's line 'Graecia capta ferum victorem cepit', Greece, once captured, captured her savage conqueror, is the shortest history of Roman literature ever written. The Romans conquered Greece with armies and were conquered in return by Greek books.",
+          "links": [
+            {
+              "title": "Seneca: Philosophical Realism, Pessimism, Anger and the Happy Life",
+              "url": "https://www.authormasoncarter.com/2026/08/seneca-philosophical-realism-pessimism.html"
+            },
+            {
+              "title": "Seneca: The Philosopher Ordered to Kill Himself",
+              "url": "https://www.authormasoncarter.com/2026/08/seneca-philosopher-ordered-to-kill.html"
+            }
+          ]
+        },
+        {
+          "name": "Patristic Period",
+          "dates": "c. 100 to 750",
+          "startYear": 100,
+          "summary": "The Patristic Period is the age of the Church Fathers, the writers who built Christian doctrine, literature and worship between about 100 and 750 CE. It opens with the generation after the apostles, who defended a small and persecuted faith against the Roman state and against rival teachers, and it closes with John of Damascus, who summed up Greek theology as the Byzantine world took shape. In between, Tertullian gave Latin Christianity its voice, Origen built the first great system of biblical scholarship, Athanasius and the Cappadocians defined the Trinity, and Augustine wrote the Confessions, the first autobiography in the West. Women wrote here too: Perpetua left a prison diary that is the earliest surviving writing by a Christian woman, Egeria described a pilgrimage to the Holy Land, and Proba retold the Bible in Virgil's verse. Their work survives because the Church preserved it, and it shaped the literature of the Middle Ages.",
+          "context": "The Fathers wrote in Greek and in Latin, and their Greek was the koine of the eastern empire while their Latin was the plain, legal Latin of the West. They took the language of the law courts, the schools and the Bible, and they made a new literary language for theology: the sermon, the commentary, the letter and the confession. Their books were copied in monasteries, and the codex, the bound book, replaced the roll because it suited a religion of the book.",
+          "economy": "The early Church grew among the poor of the empire's cities, and its first writers were outsiders: lawyers, teachers and converts with no stake in the old order. As the empire Christianised, wealth flowed into the Church: bishops became great landowners, monasteries became estates, and the copying of books became an industry of its own. The Fathers wrote against wealth as often as they used it: John Chrysostom preached against the rich of Constantinople, and Augustine reminded his congregation that their money was not their own. The monastic movement, which began in the Egyptian desert, turned poverty into a way of life and the monastery into the library of the Middle Ages.",
+          "politics": "Christianity began as a religion the Roman state distrusted, and the Fathers wrote under persecution: Perpetua died in the arena at Carthage in 203, and Tertullian answered the charge that Christians were enemies of the state. Constantine's conversion in 312 changed everything, and within a century Christianity was the state religion, with bishops sitting beside emperors at councils. The great councils, Nicaea in 325 and Chalcedon in 451, were political events as much as theological ones, and the Fathers who attended them argued about the nature of Christ while emperors watched. As the Western Empire fell, bishops like Ambrose and Gregory the Great became the rulers of their cities in all but name, and the Church outlived the empire that had persecuted it.",
+          "religion": "Religion is the subject of this period, and its conflicts are its literature. The Fathers argued against Gnostics who denied the goodness of the material world, against Arians who denied that Christ was God, and against Donatists who denied that a compromised priesthood could give valid sacraments. These were not academic disputes: they divided cities, filled the streets with riots, and sent bishops into exile. The same period produced the monastic literature of the desert, the pilgrim accounts of Egeria, and the hymns of Ambrose, and it fixed the canon of Scripture, the creeds and the liturgy that the medieval Church inherited.",
+          "technology": "The technology that mattered most was the book itself. The codex, pages of parchment bound between covers, overtook the roll in the second and third centuries, and Christians adopted it early because it made the Scriptures easier to carry, to search and to read aloud. Monasteries became workshops of the book: monks copied, corrected and illuminated manuscripts, and the scriptorium preserved the classical authors alongside the Fathers. The stirrup reached Europe in the sixth and seventh centuries and changed warfare, and the water mill spread across the countryside, grinding the grain that fed the monasteries.",
+          "inventions": [
+            {
+              "name": "The codex as the standard book",
+              "year": "c. 300"
+            },
+            {
+              "name": "The water mill in general use",
+              "year": "c. 500"
+            },
+            {
+              "name": "The monastic scriptorium",
+              "year": "c. 530"
+            },
+            {
+              "name": "The dome on pendentives (Hagia Sophia)",
+              "year": "537"
+            },
+            {
+              "name": "The stirrup in Europe",
+              "year": "c. 600"
+            }
+          ],
+          "philosophy": "Patristic philosophy is Greek philosophy turned to Christian ends. The Fathers took Plato's idea of a world beyond the senses and used it to speak of God, and they took the Stoic idea of a rational order and used it to speak of providence. Augustine, the greatest of them, read the Platonists and found in them the ladder by which the mind climbs to God, and his Confessions turns philosophy into a story of one man's life. Boethius, writing in prison while waiting for execution, summed up the whole tradition in the Consolation of Philosophy, the book that carried classical philosophy into the Middle Ages.",
+          "authors": [
+            {
+              "name": "Tertullian",
+              "dates": "c. 155 to c. 220",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tertullian.jpg",
+              "profileUrl": null,
+              "note": "The first great Latin Christian writer; his Apology defended the faith before the Roman state."
+            },
+            {
+              "name": "Origen",
+              "dates": "c. 185 to 253",
+              "portrait": null,
+              "profileUrl": null,
+              "note": "The most learned scholar of the early Church; his biblical commentaries shaped exegesis for centuries."
+            },
+            {
+              "name": "Eusebius of Caesarea",
+              "dates": "c. 260 to 339",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/70/Eusebius_of_Caesarea_Rabbula_Gospels_Icon.jpg",
+              "profileUrl": null,
+              "note": "The father of church history; his Ecclesiastical History is our main source for the early Church."
+            },
+            {
+              "name": "Athanasius",
+              "dates": "c. 296 to 373",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/ee/S._Athanasius.png",
+              "profileUrl": null,
+              "note": "Bishop of Alexandria; his defence of the Trinity defined orthodoxy at Nicaea and after."
+            },
+            {
+              "name": "Basil the Great",
+              "dates": "c. 329 to 379",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/04/Basil_of_Caesarea.jpg",
+              "profileUrl": null,
+              "note": "One of the Cappadocian Fathers; his Hexaemeron preached creation, and his monastic rule shaped Eastern monasticism."
+            },
+            {
+              "name": "Gregory of Nazianzus",
+              "dates": "c. 329 to 390",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/4d/S._Gregorio_Nazianzeno%2C_PA01105.jpg",
+              "profileUrl": null,
+              "note": "The Theologian; his five orations on God are the classic statement of Trinitarian doctrine."
+            },
+            {
+              "name": "Ambrose",
+              "dates": "c. 339 to 397",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/9a/AmbroseOfMilan.jpg",
+              "profileUrl": null,
+              "note": "Bishop of Milan who faced down an emperor; his hymns shaped Western worship."
+            },
+            {
+              "name": "Jerome",
+              "dates": "c. 342 to 420",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Caravaggio_-_Saint_Jerome_-_Galleria_Borghese.jpg",
+              "profileUrl": null,
+              "note": "Translator of the Vulgate, the Latin Bible that the West used for a thousand years."
+            },
+            {
+              "name": "Augustine",
+              "dates": "354 to 430",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sandro_Botticelli_050.jpg",
+              "profileUrl": null,
+              "note": "Bishop of Hippo; his Confessions is the first autobiography in the West."
+            },
+            {
+              "name": "John Chrysostom",
+              "dates": "c. 349 to 407",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/98/Hosios_Loukas_%28nave%2C_south_east_conch%29_-_John_Chrysostom.jpg",
+              "profileUrl": null,
+              "note": "Golden Mouth, the great preacher of Constantinople; his sermons attacked the rich and the court."
+            },
+            {
+              "name": "Gregory the Great",
+              "dates": "c. 540 to 604",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/da/Gregory_I_cropped.jpg",
+              "profileUrl": null,
+              "note": "Pope and reformer; his Moralia in Job and his mission to England shaped the medieval Church."
+            },
+            {
+              "name": "Boethius",
+              "dates": "c. 480 to 524",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Boethius%2C_detail_from_a_medieval_miniature.jpg",
+              "profileUrl": null,
+              "note": "Philosopher and statesman; his Consolation of Philosophy carried classical thought into the Middle Ages."
+            },
+            {
+              "name": "Bede",
+              "dates": "c. 672 to 735",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/20/B%C3%A8de_le_V%C3%A9n%C3%A9rable_-_btv1b8415597x.jpg",
+              "profileUrl": null,
+              "note": "Monk of Jarrow; his Ecclesiastical History is the foundation of English history writing."
+            },
+            {
+              "name": "John of Damascus",
+              "dates": "c. 675 to 749",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Athonite_Fresco_Icon_of_Saint_John_of_Damascus_2.jpg",
+              "profileUrl": null,
+              "note": "The last of the Greek Fathers; his Exact Exposition summed up patristic theology."
+            },
+            {
+              "name": "Perpetua",
+              "dates": "d. 203",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sancta_Perpetua_Ravenna.jpg",
+              "profileUrl": null,
+              "note": "Martyr of Carthage; her prison diary is the earliest surviving writing by a Christian woman."
+            },
+            {
+              "name": "Egeria",
+              "dates": "fl. c. 381 to 384",
+              "portrait": null,
+              "profileUrl": null,
+              "note": "Pilgrim to the Holy Land; her travel account is a vivid picture of fourth century worship."
+            },
+            {
+              "name": "Proba",
+              "dates": "c. 4th century",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/50/Boccaccio_-_Faltonia_Betizia_Proba_-_De_mulieribus_claris.jpg",
+              "profileUrl": null,
+              "note": "Poet who retold the Bible in lines borrowed from Virgil; her cento was read for centuries."
+            }
+          ],
+          "works": [
+            {
+              "title": "Apology",
+              "author": "Tertullian",
+              "guideUrl": null
+            },
+            {
+              "title": "On First Principles",
+              "author": "Origen",
+              "guideUrl": null
+            },
+            {
+              "title": "Ecclesiastical History",
+              "author": "Eusebius of Caesarea",
+              "guideUrl": null
+            },
+            {
+              "title": "On the Incarnation",
+              "author": "Athanasius",
+              "guideUrl": null
+            },
+            {
+              "title": "Hexaemeron",
+              "author": "Basil the Great",
+              "guideUrl": null
+            },
+            {
+              "title": "Theological Orations",
+              "author": "Gregory of Nazianzus",
+              "guideUrl": null
+            },
+            {
+              "title": "On the Duties of the Clergy",
+              "author": "Ambrose",
+              "guideUrl": null
+            },
+            {
+              "title": "The Vulgate",
+              "author": "Jerome",
+              "guideUrl": null
+            },
+            {
+              "title": "Confessions",
+              "author": "Augustine",
+              "guideUrl": null
+            },
+            {
+              "title": "On the Priesthood",
+              "author": "John Chrysostom",
+              "guideUrl": null
+            },
+            {
+              "title": "Moralia in Job",
+              "author": "Gregory the Great",
+              "guideUrl": null
+            },
+            {
+              "title": "The Consolation of Philosophy",
+              "author": "Boethius",
+              "guideUrl": null
+            },
+            {
+              "title": "Ecclesiastical History of the English People",
+              "author": "Bede",
+              "guideUrl": null
+            },
+            {
+              "title": "An Exact Exposition of the Orthodox Faith",
+              "author": "John of Damascus",
+              "guideUrl": null
+            },
+            {
+              "title": "The Passion of Saints Perpetua and Felicity",
+              "author": "Perpetua",
+              "guideUrl": null
+            },
+            {
+              "title": "Pilgrimage to the Holy Land",
+              "author": "Egeria",
+              "guideUrl": null
+            },
+            {
+              "title": "Cento",
+              "author": "Proba",
+              "guideUrl": null
+            }
+          ],
+          "readMore": null,
+          "themesArticle": null,
+          "styleArticle": null,
+          "keyWriters": [
+            {
+              "name": "Augustine",
+              "work": "Confessions",
+              "year": 397
+            },
+            {
+              "name": "Jerome",
+              "work": "The Vulgate",
+              "year": 405
+            },
+            {
+              "name": "Boethius",
+              "work": "The Consolation of Philosophy",
+              "year": 524
+            },
+            {
+              "name": "Bede",
+              "work": "Ecclesiastical History of the English People",
+              "year": 731
+            }
+          ],
+          "mnemonic": "The Fathers argued, the monks copied, and the Church outlived the empire.",
+          "didYouKnow": "Perpetua's prison diary, written in Carthage in 203 CE while she waited to die in the arena, is the earliest surviving piece of writing by a Christian woman, and one of the earliest autobiographies in Latin. She was twenty-two, a new mother, and she wrote it herself.",
+          "links": []
+        }
+      ]
+    },
+    {
       "name": "Pre-Classical (Old English)",
       "dates": "c. 450 to 1066",
       "startYear": 450,
@@ -30,9 +930,21 @@
           "startYear": 450,
           "summary": "Angles, Saxons and Jutes settled in Britain and carried with them a heroic culture remembered in song. Poets, called scops, performed in the mead hall, praising lords, recalling battles and lamenting exile. Almost nothing from these two centuries survives in contemporary writing, so the period is known through later manuscripts and archaeology. Its values, loyalty to a lord, courage and fame after death, shaped everything that followed.",
           "keyWriters": [
-            { "name": "Anonymous (Widsith poet)", "work": "Widsith", "year": 650 },
-            { "name": "Anonymous (Deor poet)", "work": "Deor", "year": 650 },
-            { "name": "Anonymous (rune and charm tradition)", "work": "The Nine Herbs Charm", "year": 650 }
+            {
+              "name": "Anonymous (Widsith poet)",
+              "work": "Widsith",
+              "year": 650
+            },
+            {
+              "name": "Anonymous (Deor poet)",
+              "work": "Deor",
+              "year": 650
+            },
+            {
+              "name": "Anonymous (rune and charm tradition)",
+              "work": "The Nine Herbs Charm",
+              "year": 650
+            }
           ],
           "context": "Old English was a Germanic language with strong stress, alliteration and compound words called kennings. Writing, when it came, used runes first and then the Latin alphabet brought by missionaries.",
           "mnemonic": "Settlers sang of heroes before they wrote a line.",
@@ -50,10 +962,26 @@
           "startYear": 650,
           "summary": "Northumbria became a centre of learning where Irish and Roman Christianity met. Caedmon, a cowherd at Whitby, was said to receive the gift of song in a dream and turned biblical stories into English verse. Bede wrote history and science in Latin that were read across Europe. The great heroic epic Beowulf was probably composed in this broad period, though it survives in a much later manuscript.",
           "keyWriters": [
-            { "name": "Caedmon", "work": "Caedmon's Hymn", "year": 670 },
-            { "name": "Bede", "work": "Ecclesiastical History of the English People", "year": 731 },
-            { "name": "Anonymous (Beowulf poet)", "work": "Beowulf", "year": 750 },
-            { "name": "Cynewulf", "work": "The Fates of the Apostles", "year": 800 }
+            {
+              "name": "Caedmon",
+              "work": "Caedmon's Hymn",
+              "year": 670
+            },
+            {
+              "name": "Bede",
+              "work": "Ecclesiastical History of the English People",
+              "year": 731
+            },
+            {
+              "name": "Anonymous (Beowulf poet)",
+              "work": "Beowulf",
+              "year": 750
+            },
+            {
+              "name": "Cynewulf",
+              "work": "The Fates of the Apostles",
+              "year": 800
+            }
           ],
           "context": "Monasteries such as Wearmouth, Jarrow and Lindisfarne produced superb manuscripts in Latin and English. Christian teaching was retold in the heroic language of the hall, so Christ could be pictured as a lord and his apostles as loyal thanes.",
           "mnemonic": "Caedmon sang, Bede recorded, Beowulf fought.",
@@ -71,9 +999,21 @@
           "startYear": 871,
           "summary": "Viking invasions destroyed many monasteries and nearly ended English learning. King Alfred of Wessex defended his kingdom and then rebuilt education, learning Latin himself and translating key works into English. He promoted the Anglo-Saxon Chronicle, a year by year record kept for centuries. For the first time, English prose was used deliberately for history, philosophy and instruction.",
           "keyWriters": [
-            { "name": "King Alfred", "work": "Translation of Boethius, The Consolation of Philosophy", "year": 890 },
-            { "name": "Asser", "work": "Life of King Alfred", "year": 893 },
-            { "name": "Anonymous chroniclers", "work": "The Anglo-Saxon Chronicle", "year": 890 }
+            {
+              "name": "King Alfred",
+              "work": "Translation of Boethius, The Consolation of Philosophy",
+              "year": 890
+            },
+            {
+              "name": "Asser",
+              "work": "Life of King Alfred",
+              "year": 893
+            },
+            {
+              "name": "Anonymous chroniclers",
+              "work": "The Anglo-Saxon Chronicle",
+              "year": 890
+            }
           ],
           "context": "Alfred chose the West Saxon dialect for his translations, giving written English a standard form. His programme assumed that learning should be available in the language people spoke, not Latin alone.",
           "mnemonic": "Alfred fought the Vikings, then translated the books.",
@@ -86,10 +1026,26 @@
           "startYear": 950,
           "summary": "A monastic reform movement produced the most polished Old English prose. Aelfric wrote clear sermons and saints' lives for ordinary clergy, while Archbishop Wulfstan preached with urgency about sin and invasion. Heroic verse still lived: The Battle of Maldon honoured men who died beside their lord in 991. The Norman victory at Hastings in 1066 ended this world and its literary standard.",
           "keyWriters": [
-            { "name": "Aelfric of Eynsham", "work": "Catholic Homilies", "year": 990 },
-            { "name": "Wulfstan", "work": "Sermon of the Wolf to the English", "year": 1014 },
-            { "name": "Anonymous (Maldon poet)", "work": "The Battle of Maldon", "year": 991 },
-            { "name": "Byrhtferth", "work": "Enchiridion", "year": 1011 }
+            {
+              "name": "Aelfric of Eynsham",
+              "work": "Catholic Homilies",
+              "year": 990
+            },
+            {
+              "name": "Wulfstan",
+              "work": "Sermon of the Wolf to the English",
+              "year": 1014
+            },
+            {
+              "name": "Anonymous (Maldon poet)",
+              "work": "The Battle of Maldon",
+              "year": 991
+            },
+            {
+              "name": "Byrhtferth",
+              "work": "Enchiridion",
+              "year": 1011
+            }
           ],
           "context": "Late West Saxon became a remarkably consistent written standard, understood across England. After 1066 French took over the court, law and much administration, and that standard collapsed.",
           "mnemonic": "Aelfric taught clearly, Wulfstan warned loudly, Maldon fell bravely.",
@@ -125,9 +1081,21 @@
           "startYear": 1066,
           "summary": "Norman rule made French the language of court and much literature, while Latin served church and scholarship. Geoffrey of Monmouth gave Britain a legendary past centred on King Arthur, a story Europe seized upon. English writing continued in chronicles and religious prose, but with little patronage. The ground was being laid for Arthurian romance in several languages.",
           "keyWriters": [
-            { "name": "Geoffrey of Monmouth", "work": "Historia Regum Britanniae", "year": 1136 },
-            { "name": "Wace", "work": "Roman de Brut", "year": 1155 },
-            { "name": "Layamon", "work": "Brut", "year": 1200 }
+            {
+              "name": "Geoffrey of Monmouth",
+              "work": "Historia Regum Britanniae",
+              "year": 1136
+            },
+            {
+              "name": "Wace",
+              "work": "Roman de Brut",
+              "year": 1155
+            },
+            {
+              "name": "Layamon",
+              "work": "Brut",
+              "year": 1200
+            }
           ],
           "context": "Three languages shared the island: Latin for learning, French for power and polite literature, English for most people's daily speech. Middle English emerged as Old English grammar simplified under this contact.",
           "mnemonic": "French ruled the court while Arthur ruled the imagination.",
@@ -140,9 +1108,21 @@
           "startYear": 1200,
           "summary": "English slowly returned to writing in sermons, saints' lives, lyrics and romances of knights and adventure. Works for women religious, such as Ancrene Wisse, show a refined devotional prose. Popular romances like Havelok the Dane and King Horn entertained audiences beyond the court. Regional dialects differed so much that writers apologised for their local speech.",
           "keyWriters": [
-            { "name": "Anonymous", "work": "Ancrene Wisse", "year": 1225 },
-            { "name": "Anonymous", "work": "Havelok the Dane", "year": 1285 },
-            { "name": "Robert Mannyng", "work": "Handlyng Synne", "year": 1303 }
+            {
+              "name": "Anonymous",
+              "work": "Ancrene Wisse",
+              "year": 1225
+            },
+            {
+              "name": "Anonymous",
+              "work": "Havelok the Dane",
+              "year": 1285
+            },
+            {
+              "name": "Robert Mannyng",
+              "work": "Handlyng Synne",
+              "year": 1303
+            }
           ],
           "context": "With no single written standard, spelling followed local pronunciation. French loanwords for law, food, fashion and government poured into English during these centuries.",
           "mnemonic": "Romance and sermon brought English back to the page.",
@@ -155,9 +1135,21 @@
           "startYear": 1350,
           "summary": "In the west and north, poets revived the old alliterative line for dream visions, romance and social protest. Langland's Piers Plowman attacked corruption through allegory, while the Gawain poet combined courtesy, temptation and exquisite description. These works prove that Chaucer's London was not the only literary centre. Their dense vocabulary can still challenge modern readers.",
           "keyWriters": [
-            { "name": "William Langland", "work": "Piers Plowman", "year": 1377 },
-            { "name": "The Pearl Poet", "work": "Sir Gawain and the Green Knight", "year": 1380 },
-            { "name": "Anonymous", "work": "Winner and Waster", "year": 1352 }
+            {
+              "name": "William Langland",
+              "work": "Piers Plowman",
+              "year": 1377
+            },
+            {
+              "name": "The Pearl Poet",
+              "work": "Sir Gawain and the Green Knight",
+              "year": 1380
+            },
+            {
+              "name": "Anonymous",
+              "work": "Winner and Waster",
+              "year": 1352
+            }
           ],
           "context": "Alliterative verse linked back to Old English practice, though its language was now Middle English. It flourished away from the court, in great households and religious communities.",
           "mnemonic": "Alliteration thundered again in the west and north.",
@@ -170,9 +1162,21 @@
           "startYear": 1370,
           "summary": "Geoffrey Chaucer brought French and Italian forms, rhyme royal and the heroic couplet, into a supple London English. The Canterbury Tales framed stories from pilgrims of many estates, mixing comedy, romance, sermon and fabliau. John Gower wrote in English, French and Latin, and served as a moral counterweight to Chaucer. Together they established English as a language fit for major poetry.",
           "keyWriters": [
-            { "name": "Geoffrey Chaucer", "work": "The Canterbury Tales", "year": 1400 },
-            { "name": "John Gower", "work": "Confessio Amantis", "year": 1390 },
-            { "name": "Geoffrey Chaucer", "work": "Troilus and Criseyde", "year": 1385 }
+            {
+              "name": "Geoffrey Chaucer",
+              "work": "The Canterbury Tales",
+              "year": 1400
+            },
+            {
+              "name": "John Gower",
+              "work": "Confessio Amantis",
+              "year": 1390
+            },
+            {
+              "name": "Geoffrey Chaucer",
+              "work": "Troilus and Criseyde",
+              "year": 1385
+            }
           ],
           "context": "London English, shaped by court, trade and migration, began its long rise towards a standard. Chaucer's wide reading in French and Italian connected English writing to European literature.",
           "mnemonic": "Chaucer put all England on the road to Canterbury.",
@@ -194,10 +1198,26 @@
           "startYear": 1400,
           "summary": "Poets such as Lydgate and Hoccleve imitated Chaucer while mystery plays filled town streets with biblical drama. Margery Kempe dictated an account of her religious life, among the earliest autobiographies in English. Malory gathered Arthurian tales into prose that still defines the legend. Caxton set up a printing press at Westminster in 1476 and chose Malory as an early book.",
           "keyWriters": [
-            { "name": "John Lydgate", "work": "The Fall of Princes", "year": 1438 },
-            { "name": "Margery Kempe", "work": "The Book of Margery Kempe", "year": 1436 },
-            { "name": "Thomas Malory", "work": "Le Morte d'Arthur", "year": 1485 },
-            { "name": "William Caxton", "work": "The Dictes or Sayengis of the Philosophres", "year": 1477 }
+            {
+              "name": "John Lydgate",
+              "work": "The Fall of Princes",
+              "year": 1438
+            },
+            {
+              "name": "Margery Kempe",
+              "work": "The Book of Margery Kempe",
+              "year": 1436
+            },
+            {
+              "name": "Thomas Malory",
+              "work": "Le Morte d'Arthur",
+              "year": 1485
+            },
+            {
+              "name": "William Caxton",
+              "work": "The Dictes or Sayengis of the Philosophres",
+              "year": 1477
+            }
           ],
           "context": "Chancery clerks helped standardise spelling, and print would soon fix choices that scribes had left fluid. English was now used for law, letters, devotion and entertainment alike.",
           "mnemonic": "Plays in the streets, Malory in prose, Caxton in print.",
@@ -233,10 +1253,26 @@
           "startYear": 1485,
           "summary": "Scholars recovered Greek and Latin texts and applied them to education, politics and religion. Thomas More imagined an ideal commonwealth in Utopia, written in Latin and read across Europe. Tyndale translated the New Testament into vigorous English, at the cost of his life. Court poets Wyatt and Surrey adapted the Italian sonnet and introduced blank verse.",
           "keyWriters": [
-            { "name": "Thomas More", "work": "Utopia", "year": 1516 },
-            { "name": "William Tyndale", "work": "The New Testament in English", "year": 1526 },
-            { "name": "Thomas Wyatt", "work": "Poems in Tottel's Miscellany", "year": 1557 },
-            { "name": "Henry Howard, Earl of Surrey", "work": "Translation of Virgil's Aeneid, Books 2 and 4", "year": 1557 }
+            {
+              "name": "Thomas More",
+              "work": "Utopia",
+              "year": 1516
+            },
+            {
+              "name": "William Tyndale",
+              "work": "The New Testament in English",
+              "year": 1526
+            },
+            {
+              "name": "Thomas Wyatt",
+              "work": "Poems in Tottel's Miscellany",
+              "year": 1557
+            },
+            {
+              "name": "Henry Howard, Earl of Surrey",
+              "work": "Translation of Virgil's Aeneid, Books 2 and 4",
+              "year": 1557
+            }
           ],
           "context": "Print spread texts far beyond manuscript circles, and the break with Rome made English scripture and prayer a national project. The language gained thousands of Latin and Greek based words.",
           "mnemonic": "More dreamed, Tyndale translated, Wyatt tuned the sonnet.",
@@ -254,10 +1290,26 @@
           "startYear": 1558,
           "summary": "Under Elizabeth I, England produced epic, sonnet sequences, pastoral and richly patterned prose. Spenser's Faerie Queene celebrated the queen through allegorical knights, while Sidney's Astrophil and Stella made the sonnet sequence fashionable. Marlowe gave blank verse its mighty line and created overreaching heroes. Playhouses, patronage and print together created a literary marketplace.",
           "keyWriters": [
-            { "name": "Edmund Spenser", "work": "The Faerie Queene", "year": 1590 },
-            { "name": "Philip Sidney", "work": "Astrophil and Stella", "year": 1591 },
-            { "name": "Christopher Marlowe", "work": "Doctor Faustus", "year": 1604 },
-            { "name": "Thomas Kyd", "work": "The Spanish Tragedy", "year": 1592 }
+            {
+              "name": "Edmund Spenser",
+              "work": "The Faerie Queene",
+              "year": 1590
+            },
+            {
+              "name": "Philip Sidney",
+              "work": "Astrophil and Stella",
+              "year": 1591
+            },
+            {
+              "name": "Christopher Marlowe",
+              "work": "Doctor Faustus",
+              "year": 1604
+            },
+            {
+              "name": "Thomas Kyd",
+              "work": "The Spanish Tragedy",
+              "year": 1592
+            }
           ],
           "context": "Writers experimented with spelling, metre and classical forms to prove English could match Latin and Italian. The King James Bible project, begun in 1604, drew on this confidence.",
           "mnemonic": "Spenser allegorised, Sidney longed, Marlowe soared.",
@@ -283,10 +1335,26 @@
           "startYear": 1590,
           "summary": "Shakespeare moved from history plays and comedies to the great tragedies and late romances, expanding what drama and the English language could do. Jonson answered with learned comedy and masques, Webster with dark revenge tragedy. Companies of actors, indoor and outdoor theatres, and a hungry London audience sustained the boom. The First Folio of 1623 preserved Shakespeare's plays for posterity.",
           "keyWriters": [
-            { "name": "William Shakespeare", "work": "Hamlet", "year": 1603 },
-            { "name": "Ben Jonson", "work": "Volpone", "year": 1606 },
-            { "name": "John Webster", "work": "The Duchess of Malfi", "year": 1614 },
-            { "name": "William Shakespeare", "work": "The Tempest", "year": 1611 }
+            {
+              "name": "William Shakespeare",
+              "work": "Hamlet",
+              "year": 1603
+            },
+            {
+              "name": "Ben Jonson",
+              "work": "Volpone",
+              "year": 1606
+            },
+            {
+              "name": "John Webster",
+              "work": "The Duchess of Malfi",
+              "year": 1614
+            },
+            {
+              "name": "William Shakespeare",
+              "work": "The Tempest",
+              "year": 1611
+            }
           ],
           "context": "Early Modern English still used thou and thee, flexible verb endings and a rapidly growing vocabulary. Shakespeare alone is credited with coining or first recording well over a thousand words and phrases.",
           "mnemonic": "Shakespeare deepened, Jonson sharpened, Webster darkened.",
@@ -316,10 +1384,26 @@
           "startYear": 1603,
           "summary": "Donne and Herbert turned wit, argument and startling comparisons, called conceits, to love and devotion. Cavalier poets such as Herrick, Carew and Lovelace wrote polished lyrics of pleasure and loyalty. Milton's early poems, including Comus and Lycidas, showed a young poet mastering classical forms. Court culture glittered even as political conflict deepened.",
           "keyWriters": [
-            { "name": "John Donne", "work": "Songs and Sonnets", "year": 1633 },
-            { "name": "George Herbert", "work": "The Temple", "year": 1633 },
-            { "name": "Robert Herrick", "work": "Hesperides", "year": 1648 },
-            { "name": "John Milton", "work": "Lycidas", "year": 1638 }
+            {
+              "name": "John Donne",
+              "work": "Songs and Sonnets",
+              "year": 1633
+            },
+            {
+              "name": "George Herbert",
+              "work": "The Temple",
+              "year": 1633
+            },
+            {
+              "name": "Robert Herrick",
+              "work": "Hesperides",
+              "year": 1648
+            },
+            {
+              "name": "John Milton",
+              "work": "Lycidas",
+              "year": 1638
+            }
           ],
           "context": "Sermons, devotional manuals and lyric poems shared a language of intense inward examination. Manuscript circulation among friends remained important alongside print.",
           "mnemonic": "Donne argued with love, Herbert built a temple of verse.",
@@ -341,10 +1425,26 @@
           "startYear": 1642,
           "summary": "Civil war split the nation, Parliament closed the theatres, and pamphlets flooded London arguing politics and religion. Milton defended free printing in Areopagitica and later justified the Commonwealth to Europe. Marvell wrote poised poems balancing admiration and doubt about Cromwell. Hobbes, writing from exile, produced Leviathan, a founding work of political philosophy.",
           "keyWriters": [
-            { "name": "John Milton", "work": "Areopagitica", "year": 1644 },
-            { "name": "Andrew Marvell", "work": "An Horatian Ode upon Cromwell's Return from Ireland", "year": 1650 },
-            { "name": "Thomas Hobbes", "work": "Leviathan", "year": 1651 },
-            { "name": "John Milton", "work": "Defensio pro Populo Anglicano", "year": 1651 }
+            {
+              "name": "John Milton",
+              "work": "Areopagitica",
+              "year": 1644
+            },
+            {
+              "name": "Andrew Marvell",
+              "work": "An Horatian Ode upon Cromwell's Return from Ireland",
+              "year": 1650
+            },
+            {
+              "name": "Thomas Hobbes",
+              "work": "Leviathan",
+              "year": 1651
+            },
+            {
+              "name": "John Milton",
+              "work": "Defensio pro Populo Anglicano",
+              "year": 1651
+            }
           ],
           "context": "The collapse of censorship in the early 1640s unleashed an explosion of cheap print. Prose became a weapon, and plain, forceful argument gained prestige.",
           "mnemonic": "Pamphlets argued while the theatres stood dark.",
@@ -361,8 +1461,7 @@
           ]
         }
       ]
-    }
-    ,
+    },
     {
       "name": "Neoclassical",
       "dates": "1660 to 1785",
@@ -390,10 +1489,26 @@
           "startYear": 1660,
           "summary": "The monarchy returned, theatres reopened with women acting on stage for the first time, and comedy of manners mocked fashionable London. Dryden became the age's arbiter as poet, dramatist and critic. Milton, out of favour, published Paradise Lost, and Bunyan wrote The Pilgrim's Progress from a dissenting viewpoint. Aphra Behn became one of the first English women to earn a living by writing.",
           "keyWriters": [
-            { "name": "John Milton", "work": "Paradise Lost", "year": 1667 },
-            { "name": "John Dryden", "work": "Absalom and Achitophel", "year": 1681 },
-            { "name": "John Bunyan", "work": "The Pilgrim's Progress", "year": 1678 },
-            { "name": "Aphra Behn", "work": "The Rover", "year": 1677 }
+            {
+              "name": "John Milton",
+              "work": "Paradise Lost",
+              "year": 1667
+            },
+            {
+              "name": "John Dryden",
+              "work": "Absalom and Achitophel",
+              "year": 1681
+            },
+            {
+              "name": "John Bunyan",
+              "work": "The Pilgrim's Progress",
+              "year": 1678
+            },
+            {
+              "name": "Aphra Behn",
+              "work": "The Rover",
+              "year": 1677
+            }
           ],
           "context": "The Royal Society promoted a plain prose style for science, reacting against ornate writing. Standard spelling and grammar were increasingly fixed by printers and grammarians.",
           "mnemonic": "The king returned, the theatres lit up, Dryden ruled.",
@@ -419,10 +1534,26 @@
           "startYear": 1700,
           "summary": "Writers named their age after the Rome of Augustus and aimed for polish, balance and public virtue. Pope perfected the heroic couplet, Swift weaponised irony, and Addison and Steele taught manners through daily essays. Defoe's Robinson Crusoe showed how a plain first person narrative could grip readers. Coffee houses, parties and journals made literature part of public debate.",
           "keyWriters": [
-            { "name": "Alexander Pope", "work": "The Rape of the Lock", "year": 1714 },
-            { "name": "Jonathan Swift", "work": "Gulliver's Travels", "year": 1726 },
-            { "name": "Daniel Defoe", "work": "Robinson Crusoe", "year": 1719 },
-            { "name": "Joseph Addison and Richard Steele", "work": "The Spectator", "year": 1711 }
+            {
+              "name": "Alexander Pope",
+              "work": "The Rape of the Lock",
+              "year": 1714
+            },
+            {
+              "name": "Jonathan Swift",
+              "work": "Gulliver's Travels",
+              "year": 1726
+            },
+            {
+              "name": "Daniel Defoe",
+              "work": "Robinson Crusoe",
+              "year": 1719
+            },
+            {
+              "name": "Joseph Addison and Richard Steele",
+              "work": "The Spectator",
+              "year": 1711
+            }
           ],
           "context": "A growing middle class read newspapers, magazines and novels in large numbers. Copyright law in 1710 began to treat authors as owners of their work.",
           "mnemonic": "Pope polished couplets while Swift sharpened irony.",
@@ -452,10 +1583,26 @@
           "startYear": 1740,
           "summary": "The novel came of age with Richardson's letters, Fielding's comic epic of ordinary life and Sterne's playful experiments. Samuel Johnson fixed English usage in his Dictionary and became the age's great critic and conversationalist. Circulating libraries spread fiction to new readers, especially women. Poetry turned towards graveyards, ruins and melancholy meditation.",
           "keyWriters": [
-            { "name": "Samuel Richardson", "work": "Pamela", "year": 1740 },
-            { "name": "Henry Fielding", "work": "Tom Jones", "year": 1749 },
-            { "name": "Samuel Johnson", "work": "A Dictionary of the English Language", "year": 1755 },
-            { "name": "Laurence Sterne", "work": "The Life and Opinions of Tristram Shandy", "year": 1767 }
+            {
+              "name": "Samuel Richardson",
+              "work": "Pamela",
+              "year": 1740
+            },
+            {
+              "name": "Henry Fielding",
+              "work": "Tom Jones",
+              "year": 1749
+            },
+            {
+              "name": "Samuel Johnson",
+              "work": "A Dictionary of the English Language",
+              "year": 1755
+            },
+            {
+              "name": "Laurence Sterne",
+              "work": "The Life and Opinions of Tristram Shandy",
+              "year": 1767
+            }
           ],
           "context": "Johnson's Dictionary, with over forty thousand entries illustrated by quotations, anchored spelling and meaning. Novelists claimed to show real life rather than romance marvels.",
           "mnemonic": "Richardson wrote letters, Fielding told stories, Johnson defined words.",
@@ -481,10 +1628,26 @@
           "startYear": 1760,
           "summary": "Feeling began to rival reason as a literary value. Goldsmith and Sterne mixed humour with tenderness, Cowper wrote of domestic life and nature, and Macpherson's Ossian poems fed a taste for wild, ancient melancholy. Walpole invented the Gothic novel with The Castle of Otranto, full of castles and supernatural dread. Women novelists such as Frances Burney captured society with sharp observation.",
           "keyWriters": [
-            { "name": "Oliver Goldsmith", "work": "The Vicar of Wakefield", "year": 1766 },
-            { "name": "Horace Walpole", "work": "The Castle of Otranto", "year": 1764 },
-            { "name": "Frances Burney", "work": "Evelina", "year": 1778 },
-            { "name": "William Cowper", "work": "The Task", "year": 1785 }
+            {
+              "name": "Oliver Goldsmith",
+              "work": "The Vicar of Wakefield",
+              "year": 1766
+            },
+            {
+              "name": "Horace Walpole",
+              "work": "The Castle of Otranto",
+              "year": 1764
+            },
+            {
+              "name": "Frances Burney",
+              "work": "Evelina",
+              "year": 1778
+            },
+            {
+              "name": "William Cowper",
+              "work": "The Task",
+              "year": 1785
+            }
           ],
           "context": "Interest in ballads, folklore and medieval remains challenged classical taste. The language of feeling, tears and sympathy became a mark of moral worth.",
           "mnemonic": "Hearts softened, castles darkened, Romanticism knocked.",
@@ -529,10 +1692,26 @@
           "startYear": 1789,
           "summary": "The French Revolution inspired hopes of liberty and fierce debate in Britain. Blake engraved Songs of Innocence and of Experience, pairing childlike vision with social anger. Mary Wollstonecraft argued for women's education and rights in A Vindication of the Rights of Woman. Radical and conservative pamphleteers fought over the meaning of revolution, shaping a generation of poets.",
           "keyWriters": [
-            { "name": "William Blake", "work": "Songs of Innocence", "year": 1789 },
-            { "name": "Mary Wollstonecraft", "work": "A Vindication of the Rights of Woman", "year": 1792 },
-            { "name": "William Godwin", "work": "Caleb Williams", "year": 1794 },
-            { "name": "Ann Radcliffe", "work": "The Mysteries of Udolpho", "year": 1794 }
+            {
+              "name": "William Blake",
+              "work": "Songs of Innocence",
+              "year": 1789
+            },
+            {
+              "name": "Mary Wollstonecraft",
+              "work": "A Vindication of the Rights of Woman",
+              "year": 1792
+            },
+            {
+              "name": "William Godwin",
+              "work": "Caleb Williams",
+              "year": 1794
+            },
+            {
+              "name": "Ann Radcliffe",
+              "work": "The Mysteries of Udolpho",
+              "year": 1794
+            }
           ],
           "context": "Cheap print, debating societies and political unions carried new ideas to artisans and women readers. Gothic fiction turned anxiety about power and the past into popular entertainment.",
           "mnemonic": "Revolution abroad, Blake at his press, rights on the table.",
@@ -562,10 +1741,26 @@
           "startYear": 1798,
           "summary": "Lyrical Ballads announced a new poetry of common life, plain language and deep feeling recollected in tranquillity. Wordsworth made memory, nature and childhood central subjects, while Coleridge explored imagination, dreams and the supernatural. Their collaboration, and later estrangement, defines early Romanticism. Southey, the third Lake Poet, became Poet Laureate in 1813.",
           "keyWriters": [
-            { "name": "William Wordsworth and Samuel Taylor Coleridge", "work": "Lyrical Ballads", "year": 1798 },
-            { "name": "Samuel Taylor Coleridge", "work": "The Rime of the Ancient Mariner", "year": 1798 },
-            { "name": "William Wordsworth", "work": "Poems, in Two Volumes", "year": 1807 },
-            { "name": "Robert Southey", "work": "The Curse of Kehama", "year": 1810 }
+            {
+              "name": "William Wordsworth and Samuel Taylor Coleridge",
+              "work": "Lyrical Ballads",
+              "year": 1798
+            },
+            {
+              "name": "Samuel Taylor Coleridge",
+              "work": "The Rime of the Ancient Mariner",
+              "year": 1798
+            },
+            {
+              "name": "William Wordsworth",
+              "work": "Poems, in Two Volumes",
+              "year": 1807
+            },
+            {
+              "name": "Robert Southey",
+              "work": "The Curse of Kehama",
+              "year": 1810
+            }
           ],
           "context": "Wordsworth argued that poetry should use language really used by people, challenging poetic diction. Periodicals and reviews became powerful makers and breakers of reputation.",
           "mnemonic": "Two friends walked the Lakes and changed poetry.",
@@ -595,10 +1790,26 @@
           "startYear": 1812,
           "summary": "The second Romantic generation wrote with brilliance, rebellion and early death. Byron became a European celebrity and created the brooding Byronic hero. Shelley pursued political and philosophical liberation in lyrics and verse drama. Keats, mocked by reviewers and dying at twenty five, produced odes of unmatched sensuous richness in a single year, 1819.",
           "keyWriters": [
-            { "name": "Lord Byron", "work": "Childe Harold's Pilgrimage", "year": 1818 },
-            { "name": "Percy Bysshe Shelley", "work": "Prometheus Unbound", "year": 1820 },
-            { "name": "John Keats", "work": "Lamia, Isabella, The Eve of St Agnes, and Other Poems", "year": 1820 },
-            { "name": "Lord Byron", "work": "Don Juan", "year": 1824 }
+            {
+              "name": "Lord Byron",
+              "work": "Childe Harold's Pilgrimage",
+              "year": 1818
+            },
+            {
+              "name": "Percy Bysshe Shelley",
+              "work": "Prometheus Unbound",
+              "year": 1820
+            },
+            {
+              "name": "John Keats",
+              "work": "Lamia, Isabella, The Eve of St Agnes, and Other Poems",
+              "year": 1820
+            },
+            {
+              "name": "Lord Byron",
+              "work": "Don Juan",
+              "year": 1824
+            }
           ],
           "context": "Exile in Italy and Switzerland freed these poets from some English constraints while scandal followed them. Their work spread Romanticism across Europe and America.",
           "mnemonic": "Byron blazed, Shelley soared, Keats ripened fast.",
@@ -632,10 +1843,26 @@
           "startYear": 1813,
           "summary": "Jane Austen perfected the novel of manners with irony, free indirect style and exact moral judgement. Walter Scott invented the modern historical novel and made Scotland's past vivid to the world. Mary Shelley created a new myth in Frankenstein, part Gothic tale and part philosophical warning. Essayists Hazlitt and Lamb made personal prose an art.",
           "keyWriters": [
-            { "name": "Jane Austen", "work": "Pride and Prejudice", "year": 1813 },
-            { "name": "Walter Scott", "work": "Waverley", "year": 1814 },
-            { "name": "Mary Shelley", "work": "Frankenstein", "year": 1818 },
-            { "name": "William Hazlitt", "work": "Table-Talk", "year": 1822 }
+            {
+              "name": "Jane Austen",
+              "work": "Pride and Prejudice",
+              "year": 1813
+            },
+            {
+              "name": "Walter Scott",
+              "work": "Waverley",
+              "year": 1814
+            },
+            {
+              "name": "Mary Shelley",
+              "work": "Frankenstein",
+              "year": 1818
+            },
+            {
+              "name": "William Hazlitt",
+              "work": "Table-Talk",
+              "year": 1822
+            }
           ],
           "context": "The three volume novel and circulating libraries shaped how fiction was written and read. Austen published anonymously, credited only as the author of earlier works.",
           "mnemonic": "Austen judged manners, Scott rebuilt history, Shelley made a monster.",
@@ -688,10 +1915,26 @@
           "startYear": 1837,
           "summary": "Dickens burst onto the scene with The Pickwick Papers and made the social novel a national institution. The Bronte sisters published under male pseudonyms, producing Jane Eyre and Wuthering Heights in the same year, 1847. Tennyson and Browning began the poetic careers that would dominate the reign. Writers confronted factory conditions, poverty and the condition of England question.",
           "keyWriters": [
-            { "name": "Charles Dickens", "work": "The Pickwick Papers", "year": 1837 },
-            { "name": "Charlotte Bronte", "work": "Jane Eyre", "year": 1847 },
-            { "name": "Emily Bronte", "work": "Wuthering Heights", "year": 1847 },
-            { "name": "William Makepeace Thackeray", "work": "Vanity Fair", "year": 1848 }
+            {
+              "name": "Charles Dickens",
+              "work": "The Pickwick Papers",
+              "year": 1837
+            },
+            {
+              "name": "Charlotte Bronte",
+              "work": "Jane Eyre",
+              "year": 1847
+            },
+            {
+              "name": "Emily Bronte",
+              "work": "Wuthering Heights",
+              "year": 1847
+            },
+            {
+              "name": "William Makepeace Thackeray",
+              "work": "Vanity Fair",
+              "year": 1848
+            }
           ],
           "context": "Serial publication in monthly parts let readers follow novels for a shilling at a time. Railways carried books and magazines quickly to a national audience.",
           "mnemonic": "Dickens entertained, the Brontes blazed, serials ruled.",
@@ -717,10 +1960,26 @@
           "startYear": 1850,
           "summary": "Realist novelists mapped whole societies, from Dickens's London fog to George Eliot's provincial web of lives. Elizabeth Gaskell wrote of industrial conflict with sympathy for masters and workers alike. Tennyson, as Poet Laureate, voiced national grief and doubt, while Browning perfected the dramatic monologue. Darwin's On the Origin of Species in 1859 unsettled faith and imagination alike.",
           "keyWriters": [
-            { "name": "Charles Dickens", "work": "Bleak House", "year": 1853 },
-            { "name": "Elizabeth Gaskell", "work": "North and South", "year": 1855 },
-            { "name": "Robert Browning", "work": "Men and Women", "year": 1855 },
-            { "name": "Alfred, Lord Tennyson", "work": "In Memoriam A.H.H.", "year": 1850 }
+            {
+              "name": "Charles Dickens",
+              "work": "Bleak House",
+              "year": 1853
+            },
+            {
+              "name": "Elizabeth Gaskell",
+              "work": "North and South",
+              "year": 1855
+            },
+            {
+              "name": "Robert Browning",
+              "work": "Men and Women",
+              "year": 1855
+            },
+            {
+              "name": "Alfred, Lord Tennyson",
+              "work": "In Memoriam A.H.H.",
+              "year": 1850
+            }
           ],
           "context": "Cheap editions, public libraries and rising literacy created a mass reading public. Review journals shaped opinion on science, religion and art.",
           "mnemonic": "Realists mapped society while poets questioned heaven.",
@@ -750,10 +2009,26 @@
           "startYear": 1848,
           "summary": "A brotherhood of painters and poets rebelled against academic convention with vivid detail and medieval subjects. Christina Rossetti wrote lyrics of renunciation and desire, including Goblin Market. Her brother Dante Gabriel Rossetti and William Morris linked poetry with design and craft. Swinburne pushed musical, sensuous verse to daring extremes.",
           "keyWriters": [
-            { "name": "Christina Rossetti", "work": "Goblin Market and Other Poems", "year": 1862 },
-            { "name": "Dante Gabriel Rossetti", "work": "Poems", "year": 1870 },
-            { "name": "William Morris", "work": "The Earthly Paradise", "year": 1870 },
-            { "name": "Algernon Charles Swinburne", "work": "Poems and Ballads", "year": 1866 }
+            {
+              "name": "Christina Rossetti",
+              "work": "Goblin Market and Other Poems",
+              "year": 1862
+            },
+            {
+              "name": "Dante Gabriel Rossetti",
+              "work": "Poems",
+              "year": 1870
+            },
+            {
+              "name": "William Morris",
+              "work": "The Earthly Paradise",
+              "year": 1870
+            },
+            {
+              "name": "Algernon Charles Swinburne",
+              "work": "Poems and Ballads",
+              "year": 1866
+            }
           ],
           "context": "Poetry and visual art influenced each other closely, with illustrated editions and decorative book design. Medievalism offered an alternative to industrial ugliness.",
           "mnemonic": "Painters who wrote, poets who designed.",
@@ -771,10 +2046,26 @@
           "startYear": 1870,
           "summary": "George Eliot's Middlemarch crowned the realist novel, while Hardy exposed the cruelty of convention and chance in rural Wessex. Stevenson, Kipling and Haggard fed a vast appetite for adventure across the empire. New genres crystallised: detective fiction with Sherlock Holmes, science fiction with H. G. Wells, horror with Dracula. The novel was now a global industry.",
           "keyWriters": [
-            { "name": "George Eliot", "work": "Middlemarch", "year": 1872 },
-            { "name": "Thomas Hardy", "work": "Tess of the d'Urbervilles", "year": 1891 },
-            { "name": "Robert Louis Stevenson", "work": "Treasure Island", "year": 1883 },
-            { "name": "Arthur Conan Doyle", "work": "The Adventures of Sherlock Holmes", "year": 1892 }
+            {
+              "name": "George Eliot",
+              "work": "Middlemarch",
+              "year": 1872
+            },
+            {
+              "name": "Thomas Hardy",
+              "work": "Tess of the d'Urbervilles",
+              "year": 1891
+            },
+            {
+              "name": "Robert Louis Stevenson",
+              "work": "Treasure Island",
+              "year": 1883
+            },
+            {
+              "name": "Arthur Conan Doyle",
+              "work": "The Adventures of Sherlock Holmes",
+              "year": 1892
+            }
           ],
           "context": "The end of the three volume novel in the 1890s favoured shorter, single volume fiction. Literacy Acts and cheap reprints made reading a habit of all classes.",
           "mnemonic": "Eliot summed up, Hardy grieved, Holmes deduced.",
@@ -804,10 +2095,26 @@
           "startYear": 1880,
           "summary": "Aesthetic writers declared art for art's sake against Victorian moralising. Oscar Wilde glittered in plays, essays and The Picture of Dorian Gray before his trial and imprisonment destroyed him. Poets of the Rhymers' Club cultivated brief, intense lyrics of weariness and beauty. The movement opened the door to modernism's concern with form.",
           "keyWriters": [
-            { "name": "Walter Pater", "work": "Studies in the History of the Renaissance", "year": 1873 },
-            { "name": "Oscar Wilde", "work": "The Picture of Dorian Gray", "year": 1890 },
-            { "name": "Oscar Wilde", "work": "The Importance of Being Earnest", "year": 1895 },
-            { "name": "Ernest Dowson", "work": "Verses", "year": 1896 }
+            {
+              "name": "Walter Pater",
+              "work": "Studies in the History of the Renaissance",
+              "year": 1873
+            },
+            {
+              "name": "Oscar Wilde",
+              "work": "The Picture of Dorian Gray",
+              "year": 1890
+            },
+            {
+              "name": "Oscar Wilde",
+              "work": "The Importance of Being Earnest",
+              "year": 1895
+            },
+            {
+              "name": "Ernest Dowson",
+              "work": "Verses",
+              "year": 1896
+            }
           ],
           "context": "Little magazines such as The Yellow Book showcased new art and writing. Public scandal around Wilde chilled the movement but could not erase its influence.",
           "mnemonic": "Beauty first, morals later, Wilde wittiest of all.",
@@ -828,8 +2135,7 @@
           ]
         }
       ]
-    }
-    ,
+    },
     {
       "name": "Modern",
       "dates": "1901 to 1945",
@@ -857,10 +2163,26 @@
           "startYear": 1901,
           "summary": "Edwardian novelists examined empire, class and the clash between old and new England. Conrad probed colonial darkness, Forster asked who shall inherit England, and Bennett chronicled provincial life in detail. Georgian poets favoured clear, lyrical verse about nature and rural life. Beneath the calm, suffrage campaigns and industrial unrest signalled change.",
           "keyWriters": [
-            { "name": "Joseph Conrad", "work": "Heart of Darkness", "year": 1902 },
-            { "name": "E. M. Forster", "work": "Howards End", "year": 1910 },
-            { "name": "Arnold Bennett", "work": "The Old Wives' Tale", "year": 1908 },
-            { "name": "H. G. Wells", "work": "Tono-Bungay", "year": 1909 }
+            {
+              "name": "Joseph Conrad",
+              "work": "Heart of Darkness",
+              "year": 1902
+            },
+            {
+              "name": "E. M. Forster",
+              "work": "Howards End",
+              "year": 1910
+            },
+            {
+              "name": "Arnold Bennett",
+              "work": "The Old Wives' Tale",
+              "year": 1908
+            },
+            {
+              "name": "H. G. Wells",
+              "work": "Tono-Bungay",
+              "year": 1909
+            }
           ],
           "context": "Paperback reprints and public libraries widened readership further. Writers debated whether the novel should document society or explore inner life, a quarrel Virginia Woolf later named.",
           "mnemonic": "Empire questioned, England examined, calm before war.",
@@ -886,10 +2208,26 @@
           "startYear": 1914,
           "summary": "The First World War produced poetry of pity and protest from Owen, Sassoon and Rosenberg, who wrote from the trenches. At home, imagist and vorticist experiments stripped poetry to hard, clear images. In 1922, the annus mirabilis of modernism, Joyce's Ulysses and Eliot's The Waste Land appeared. Literature could no longer pretend the old order held.",
           "keyWriters": [
-            { "name": "Wilfred Owen", "work": "Poems", "year": 1920 },
-            { "name": "Siegfried Sassoon", "work": "Counter-Attack and Other Poems", "year": 1918 },
-            { "name": "T. S. Eliot", "work": "The Waste Land", "year": 1922 },
-            { "name": "James Joyce", "work": "Ulysses", "year": 1922 }
+            {
+              "name": "Wilfred Owen",
+              "work": "Poems",
+              "year": 1920
+            },
+            {
+              "name": "Siegfried Sassoon",
+              "work": "Counter-Attack and Other Poems",
+              "year": 1918
+            },
+            {
+              "name": "T. S. Eliot",
+              "work": "The Waste Land",
+              "year": 1922
+            },
+            {
+              "name": "James Joyce",
+              "work": "Ulysses",
+              "year": 1922
+            }
           ],
           "context": "Little magazines and small presses published experimental work that commercial houses avoided. Censorship battles over Ulysses and other books tested the limits of print.",
           "mnemonic": "Trenches taught pity, 1922 broke the mould.",
@@ -923,10 +2261,26 @@
           "startYear": 1922,
           "summary": "Woolf refined stream of consciousness to follow a single day through many minds. Lawrence challenged industrial England and sexual taboos, while Yeats, in old age, wrote his greatest poems of history and symbol. Ford Madox Ford and Wyndham Lewis pushed narrative technique in new directions. Modernism became the prestige style of the decade.",
           "keyWriters": [
-            { "name": "Virginia Woolf", "work": "Mrs Dalloway", "year": 1925 },
-            { "name": "D. H. Lawrence", "work": "Lady Chatterley's Lover", "year": 1928 },
-            { "name": "W. B. Yeats", "work": "The Tower", "year": 1928 },
-            { "name": "Ford Madox Ford", "work": "Parade's End", "year": 1928 }
+            {
+              "name": "Virginia Woolf",
+              "work": "Mrs Dalloway",
+              "year": 1925
+            },
+            {
+              "name": "D. H. Lawrence",
+              "work": "Lady Chatterley's Lover",
+              "year": 1928
+            },
+            {
+              "name": "W. B. Yeats",
+              "work": "The Tower",
+              "year": 1928
+            },
+            {
+              "name": "Ford Madox Ford",
+              "work": "Parade's End",
+              "year": 1928
+            }
           ],
           "context": "The Hogarth Press, run by Leonard and Virginia Woolf, published modernist writing from a hand press. Psychoanalytic ideas about the unconscious influenced narrative form.",
           "mnemonic": "Woolf flowed inward, Yeats towered, Lawrence burned.",
@@ -956,10 +2310,26 @@
           "startYear": 1930,
           "summary": "Depression, fascism and approaching war made writers political. Auden, Spender, Day Lewis and MacNeice mixed modernist technique with social commitment. Orwell reported on poverty and fought in Spain, Waugh satirised bright young things, and Greene created the literary thriller. Dylan Thomas brought a bardic, musical intensity to lyric poetry.",
           "keyWriters": [
-            { "name": "W. H. Auden", "work": "Poems", "year": 1930 },
-            { "name": "George Orwell", "work": "Homage to Catalonia", "year": 1938 },
-            { "name": "Evelyn Waugh", "work": "Vile Bodies", "year": 1930 },
-            { "name": "Graham Greene", "work": "Brighton Rock", "year": 1938 }
+            {
+              "name": "W. H. Auden",
+              "work": "Poems",
+              "year": 1930
+            },
+            {
+              "name": "George Orwell",
+              "work": "Homage to Catalonia",
+              "year": 1938
+            },
+            {
+              "name": "Evelyn Waugh",
+              "work": "Vile Bodies",
+              "year": 1930
+            },
+            {
+              "name": "Graham Greene",
+              "work": "Brighton Rock",
+              "year": 1938
+            }
           ],
           "context": "Penguin paperbacks, launched in 1935, put serious books within everyone's reach for sixpence. Radio, film and documentary writing created new audiences and styles.",
           "mnemonic": "Auden warned, Orwell witnessed, Waugh mocked.",
@@ -995,10 +2365,26 @@
           "startYear": 1945,
           "summary": "Orwell's Animal Farm and Nineteen Eighty-Four warned against totalitarianism with fable and dystopia. Dylan Thomas's Under Milk Wood celebrated Welsh village voices for radio. Beckett's Waiting for Godot stripped drama to two tramps, a tree and unanswered questions. Austerity Britain read hungrily, and the paperback boom continued.",
           "keyWriters": [
-            { "name": "George Orwell", "work": "Animal Farm", "year": 1945 },
-            { "name": "George Orwell", "work": "Nineteen Eighty-Four", "year": 1949 },
-            { "name": "Dylan Thomas", "work": "Under Milk Wood", "year": 1954 },
-            { "name": "Samuel Beckett", "work": "Waiting for Godot", "year": 1955 }
+            {
+              "name": "George Orwell",
+              "work": "Animal Farm",
+              "year": 1945
+            },
+            {
+              "name": "George Orwell",
+              "work": "Nineteen Eighty-Four",
+              "year": 1949
+            },
+            {
+              "name": "Dylan Thomas",
+              "work": "Under Milk Wood",
+              "year": 1954
+            },
+            {
+              "name": "Samuel Beckett",
+              "work": "Waiting for Godot",
+              "year": 1955
+            }
           ],
           "context": "The Arts Council and the BBC Third Programme supported serious writing. Decolonisation began to bring writers from former colonies to London publishing.",
           "mnemonic": "Orwell warned, Thomas sang, Godot never came.",
@@ -1028,10 +2414,26 @@
           "startYear": 1956,
           "summary": "John Osborne's Look Back in Anger put a working class antihero on the London stage and changed British theatre. Kingsley Amis and John Wain wrote comic novels of provincial ambition, while Movement poets such as Larkin favoured clarity, irony and ordinary experience. Alan Sillitoe gave factory life a fierce, unsentimental voice. The old deference was cracking.",
           "keyWriters": [
-            { "name": "John Osborne", "work": "Look Back in Anger", "year": 1956 },
-            { "name": "Kingsley Amis", "work": "Lucky Jim", "year": 1954 },
-            { "name": "Philip Larkin", "work": "The Whitsun Weddings", "year": 1964 },
-            { "name": "Alan Sillitoe", "work": "Saturday Night and Sunday Morning", "year": 1958 }
+            {
+              "name": "John Osborne",
+              "work": "Look Back in Anger",
+              "year": 1956
+            },
+            {
+              "name": "Kingsley Amis",
+              "work": "Lucky Jim",
+              "year": 1954
+            },
+            {
+              "name": "Philip Larkin",
+              "work": "The Whitsun Weddings",
+              "year": 1964
+            },
+            {
+              "name": "Alan Sillitoe",
+              "work": "Saturday Night and Sunday Morning",
+              "year": 1958
+            }
           ],
           "context": "Grammar school and university expansion created new writers and readers. Kitchen sink realism brought working class homes to stage and screen.",
           "mnemonic": "Osborne shouted, Larkin shrugged, Amis laughed.",
@@ -1044,10 +2446,26 @@
           "startYear": 1960,
           "summary": "Pinter made menace out of pauses, and playwrights tested censorship until it was abolished in 1968. Jean Rhys rewrote Jane Eyre from the attic in Wide Sargasso Sea, and V. S. Naipaul chronicled Trinidad and displacement. John Fowles offered alternative endings in The French Lieutenant's Woman, a postmodern game in Victorian dress. Doris Lessing explored politics, sex and breakdown in The Golden Notebook.",
           "keyWriters": [
-            { "name": "Harold Pinter", "work": "The Caretaker", "year": 1960 },
-            { "name": "Doris Lessing", "work": "The Golden Notebook", "year": 1962 },
-            { "name": "Jean Rhys", "work": "Wide Sargasso Sea", "year": 1966 },
-            { "name": "John Fowles", "work": "The French Lieutenant's Woman", "year": 1969 }
+            {
+              "name": "Harold Pinter",
+              "work": "The Caretaker",
+              "year": 1960
+            },
+            {
+              "name": "Doris Lessing",
+              "work": "The Golden Notebook",
+              "year": 1962
+            },
+            {
+              "name": "Jean Rhys",
+              "work": "Wide Sargasso Sea",
+              "year": 1966
+            },
+            {
+              "name": "John Fowles",
+              "work": "The French Lieutenant's Woman",
+              "year": 1969
+            }
           ],
           "context": "The Lady Chatterley trial of 1960 ended in acquittal and loosened publishing censorship. Commonwealth literature emerged as a field as new nations produced major writers.",
           "mnemonic": "Pauses threatened, Rhys answered back, endings multiplied.",
@@ -1065,10 +2483,26 @@
           "startYear": 1970,
           "summary": "Seamus Heaney dug into Irish ground, history and the Troubles with poems of earth and bog bodies. Tom Stoppard made philosophy into dazzling comedy, and Angela Carter retold fairy tales with feminist, gothic energy. Ian McEwan's early stories announced a cool, unsettling talent. Ted Hughes and Sylvia Plath's shadow still lay across British poetry.",
           "keyWriters": [
-            { "name": "Seamus Heaney", "work": "North", "year": 1975 },
-            { "name": "Tom Stoppard", "work": "Travesties", "year": 1974 },
-            { "name": "Angela Carter", "work": "The Bloody Chamber", "year": 1979 },
-            { "name": "Ian McEwan", "work": "First Love, Last Rites", "year": 1975 }
+            {
+              "name": "Seamus Heaney",
+              "work": "North",
+              "year": 1975
+            },
+            {
+              "name": "Tom Stoppard",
+              "work": "Travesties",
+              "year": 1974
+            },
+            {
+              "name": "Angela Carter",
+              "work": "The Bloody Chamber",
+              "year": 1979
+            },
+            {
+              "name": "Ian McEwan",
+              "work": "First Love, Last Rites",
+              "year": 1975
+            }
           ],
           "context": "Feminist presses and magazines, including Virago founded in 1973, recovered neglected women writers. Poetry readings and festivals built live audiences beyond the page.",
           "mnemonic": "Heaney dug, Stoppard juggled ideas, Carter bit back.",
@@ -1104,10 +2538,26 @@
           "startYear": 1980,
           "summary": "Salman Rushdie's Midnight's Children fused India's history with magic, myth and a narrator born at the moment of independence. Julian Barnes and Peter Ackroyd played with history, biography and London's layered past. Martin Amis brought American energy and verbal display to the London novel. The fatwa against Rushdie in 1989 made free expression a global literary issue.",
           "keyWriters": [
-            { "name": "Salman Rushdie", "work": "Midnight's Children", "year": 1981 },
-            { "name": "Julian Barnes", "work": "Flaubert's Parrot", "year": 1984 },
-            { "name": "Peter Ackroyd", "work": "Hawksmoor", "year": 1985 },
-            { "name": "Kazuo Ishiguro", "work": "The Remains of the Day", "year": 1989 }
+            {
+              "name": "Salman Rushdie",
+              "work": "Midnight's Children",
+              "year": 1981
+            },
+            {
+              "name": "Julian Barnes",
+              "work": "Flaubert's Parrot",
+              "year": 1984
+            },
+            {
+              "name": "Peter Ackroyd",
+              "work": "Hawksmoor",
+              "year": 1985
+            },
+            {
+              "name": "Kazuo Ishiguro",
+              "work": "The Remains of the Day",
+              "year": 1989
+            }
           ],
           "context": "The Booker Prize and newspaper book pages made literary fiction a public event. Postcolonial writing moved from the margins to the centre of the canon.",
           "mnemonic": "Midnight's children rewrote the map of the novel.",
@@ -1120,10 +2570,26 @@
           "startYear": 1990,
           "summary": "Irvine Welsh wrote Edinburgh drug culture in Scots dialect, and Arundhati Roy won the Booker with a lyrical family tragedy set in Kerala. Zadie Smith's White Teeth, published as the decade ended, captured multicultural London with comic sweep. Carol Ann Duffy and other poets brought demotic speech and women's experience to the centre. Granta's lists of young novelists became a ritual of literary London.",
           "keyWriters": [
-            { "name": "Irvine Welsh", "work": "Trainspotting", "year": 1993 },
-            { "name": "Arundhati Roy", "work": "The God of Small Things", "year": 1997 },
-            { "name": "Carol Ann Duffy", "work": "Mean Time", "year": 1993 },
-            { "name": "Zadie Smith", "work": "White Teeth", "year": 2000 }
+            {
+              "name": "Irvine Welsh",
+              "work": "Trainspotting",
+              "year": 1993
+            },
+            {
+              "name": "Arundhati Roy",
+              "work": "The God of Small Things",
+              "year": 1997
+            },
+            {
+              "name": "Carol Ann Duffy",
+              "work": "Mean Time",
+              "year": 1993
+            },
+            {
+              "name": "Zadie Smith",
+              "work": "White Teeth",
+              "year": 2000
+            }
           ],
           "context": "Dialect, code switching and multilingual texture became marks of authenticity rather than barriers. Bookshops, festivals and reading groups multiplied.",
           "mnemonic": "Dialects spoke up and London changed its accent.",
@@ -1136,10 +2602,26 @@
           "startYear": 2000,
           "summary": "Ian McEwan's Atonement examined storytelling, guilt and war, and became a successful film. Andrea Levy told the Windrush story in Small Island, and David Mitchell nested genres across centuries in Cloud Atlas. Hilary Mantel reinvented the historical novel with Wolf Hall, bringing Thomas Cromwell to breathing life. Fantasy and young adult fiction, led by Harry Potter, reshaped the book trade.",
           "keyWriters": [
-            { "name": "Ian McEwan", "work": "Atonement", "year": 2001 },
-            { "name": "Andrea Levy", "work": "Small Island", "year": 2004 },
-            { "name": "David Mitchell", "work": "Cloud Atlas", "year": 2004 },
-            { "name": "Hilary Mantel", "work": "Wolf Hall", "year": 2009 }
+            {
+              "name": "Ian McEwan",
+              "work": "Atonement",
+              "year": 2001
+            },
+            {
+              "name": "Andrea Levy",
+              "work": "Small Island",
+              "year": 2004
+            },
+            {
+              "name": "David Mitchell",
+              "work": "Cloud Atlas",
+              "year": 2004
+            },
+            {
+              "name": "Hilary Mantel",
+              "work": "Wolf Hall",
+              "year": 2009
+            }
           ],
           "context": "Ebooks and online retail began to change how books were bought and read. Creative writing courses produced many new novelists and poets.",
           "mnemonic": "Mantel resurrected Cromwell, Mitchell nested worlds.",
@@ -1152,10 +2634,26 @@
           "startYear": 2010,
           "summary": "Contemporary writing ranges from Ali Smith's seasonal quartet, written and published almost in real time, to Bernardine Evaristo's verse novel of Black British women. Douglas Stuart's Shuggie Bain won the Booker with a Glasgow childhood of love and addiction. Poetry thrives on stage and social media as well as the page. Questions of identity, climate, migration and technology dominate new work.",
           "keyWriters": [
-            { "name": "Hilary Mantel", "work": "Bring Up the Bodies", "year": 2012 },
-            { "name": "Ali Smith", "work": "Autumn", "year": 2016 },
-            { "name": "Bernardine Evaristo", "work": "Girl, Woman, Other", "year": 2019 },
-            { "name": "Douglas Stuart", "work": "Shuggie Bain", "year": 2020 }
+            {
+              "name": "Hilary Mantel",
+              "work": "Bring Up the Bodies",
+              "year": 2012
+            },
+            {
+              "name": "Ali Smith",
+              "work": "Autumn",
+              "year": 2016
+            },
+            {
+              "name": "Bernardine Evaristo",
+              "work": "Girl, Woman, Other",
+              "year": 2019
+            },
+            {
+              "name": "Douglas Stuart",
+              "work": "Shuggie Bain",
+              "year": 2020
+            }
           ],
           "context": "Audiobooks, podcasts and social media carry literature to listeners everywhere. Self publishing and small presses sit beside major houses, widening who can be heard.",
           "mnemonic": "Many voices, many forms, one living literature.",
