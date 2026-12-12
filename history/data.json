@@ -5825,6 +5825,10 @@
       {
        "point": "Trade Makes the Economic Hero",
        "text": "A trading nation needed stories about money, so the early novel made its hero an accountant of himself: Crusoe lists his stores and profits like a ledger, and Moll Flanders counts her marriages and thefts in pounds. Defoe turned buying, selling, insuring and risking into plot, and the counting house replaced the battlefield as the place where character was proved. Capitalism did not just surround the novel; it gave the novel its subject."
+      },
+      {
+       "point": "Twelve Million Embarked in Chains",
+       "text": "The Trans-Atlantic Slave Trade Database records about 12.5 million Africans embarked on slave ships between the sixteenth and nineteenth centuries, of whom about 10.7 million survived the Middle Passage to be sold in the Americas. Behind those figures stand the plantation economies that sweetened British tea and built British ports, and writers began to answer them. Olaudah Equiano, kidnapped as a child and later freed, published his Interesting Narrative in 1789 and made the hold of a slave ship impossible to unsee. Abolition poetry and testimony, from Cowper to Hannah More, turned statistics into conscience and helped end the British trade in 1807."
       }
      ]
     },
@@ -7365,6 +7369,14 @@
       {
        "point": "The Bells hide the Brontes",
        "text": "Charlotte, Emily and Anne Bronte published Jane Eyre, Wuthering Heights and Agnes Grey as Currer, Ellis and Acton Bell, because, as Charlotte later explained, they did not like to declare themselves women, knowing authoresses were liable to be looked on with prejudice. Reviewers praised the force of the books while they believed the authors were men, and some turned sharply once the sex was known. The male pen name was not vanity but armour, and the double standard it exposed became part of what Jane Eyre is about."
+      },
+      {
+       "point": "Removal Empties a Continent",
+       "text": "In 1838 the United States forced the Cherokee from their Georgia homeland on the Trail of Tears, and about 4,000 of roughly 16,000 people removed died on the march west. That was one episode in a longer collapse: Native American populations, estimated in the millions before European contact, had fallen to about 250,000 within the United States by 1900 through disease, war and dispossession. Nineteenth century literature mostly romanticised the vanishing Indian, as in Cooper's Leatherstocking tales. Later Native writers, from Zitkala-Sa to N. Scott Momaday, reclaimed the story and wrote survival where the canon had written elegy."
+      },
+      {
+       "point": "A Million Starve, a Million Sail",
+       "text": "When potato blight struck Ireland between 1845 and 1852, about one million people died of hunger and fever and about another million emigrated, most of them to America, in a country that continued to export food. The famine emptied villages and left the Irish language itself wounded, since the poorest Irish speakers died or left in the greatest numbers. William Carleton and Anthony Trollope wrote famine into the novel, while emigration songs carried the grief across the Atlantic. That double inheritance of hunger and departure still shapes Irish writing, from Yeats to Heaney."
       }
      ]
     },
@@ -7628,6 +7640,10 @@
       {
        "point": "George Eliot, Mrs Gaskell",
        "text": "Mary Ann Evans took the name George Eliot so her fiction would be taken seriously and not dismissed as a lady's romance, and in her essay on silly novels by lady novelists she attacked the very category she was escaping. Elizabeth Gaskell published as Mrs Gaskell, the married title itself a certificate of respectability, and was still attacked for writing about factory girls and a fallen woman in Mary Barton and Ruth. Respectability was the price of print, and both writers paid it in the name on the title page."
+      },
+      {
+       "point": "Famine Under the Raj Begins",
+       "text": "The Indian famine of 1876 to 1878, under Viceroy Lord Lytton, killed an estimated 5.5 to 10 million people while grain continued to be exported and relief was kept deliberately meagre. Indian critics named the system behind the deaths: Dadabhai Naoroji's drain theory argued that British rule steadily transferred India's wealth to Britain. Such arguments entered Indian writing in English and in the vernaculars, where the starving peasant became a figure of national accusation. The famine thus stands behind the early literature of Indian nationalism as much as any battle or act of parliament."
       }
      ]
     },
@@ -8017,6 +8033,13 @@
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Joseph_Conrad-remastered_to_black_and_white.png",
        "profileUrl": null,
        "note": "Polish born seaman novelist of Heart of Darkness and Lord Jim."
+      },
+      {
+       "name": "Dadabhai Naoroji",
+       "dates": "1825 to 1917",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Indian nationalist and first Asian MP at Westminster, whose drain theory indicted British rule in India with statistics."
       }
      ],
      "works": [
@@ -8089,6 +8112,11 @@
        "title": "New Grub Street",
        "author": "George Gissing",
        "guideUrl": null
+      },
+      {
+       "title": "Poverty and Un-British Rule in India",
+       "author": "Dadabhai Naoroji",
+       "guideUrl": null
       }
      ],
      "contextualCriticism": [
@@ -8119,6 +8147,14 @@
       {
        "point": "Morris Imagines London Without Capital",
        "text": "William Morris answered capitalist London by imagining it gone: in News from Nowhere (1890) the Thames runs clean, work is pleasure, money has vanished and the Houses of Parliament have become a dung market. The book is the period's great counter-symbol, the garden city set against the factory city, and it shows socialism entering literature not as a pamphlet but as a dream of how daily life might feel. Morris the designer and Morris the storyteller make the same point, that beauty and use belong together."
+      },
+      {
+       "point": "The White Man's Burden Costs",
+       "text": "Kipling's poem The White Man's Burden in 1899 gave empire its most famous excuse, urging America to take up the thankless task of ruling peoples he called half devil and half child. The idea drew strength from Spencerian social Darwinism, which ranked nations and races as fit and unfit and made conquest sound like nature. In the same years India suffered repeated famine between 1896 and 1902, with deaths across the period estimated by historians in a wide range, from about 6 million to as many as 19 million, under administrations including Lord Curzon's. Indian and anti-imperial writers quoted Kipling back at the empire, turning his burden into evidence."
+      },
+      {
+       "point": "Camps Behind the Imperial Map",
+       "text": "During the Boer War of 1899 to 1902, British concentration camps in South Africa held Boer families and Black Africans swept from the land, and about 28,000 Boer women and children and about 20,000 Black Africans died in them, mostly of disease and hunger. The war was fought in the shadow of Cecil Rhodes and the diamond and gold wealth his empire had seized. Olive Schreiner answered with anti-imperial writing such as Trooper Peter Halket of Mashonaland, refusing the romance of conquest. Conrad's Heart of Darkness, published in 1899, likewise stripped the imperial map of its colours and showed the skulls beneath."
       }
      ]
     },
@@ -8546,6 +8582,13 @@
        "portrait": null,
        "profileUrl": null,
        "note": "Prose writer turned poet, recording rural England on the edge of war."
+      },
+      {
+       "name": "Rabindranath Tagore",
+       "dates": "1861 to 1941",
+       "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Rabindranath_Tagore.jpg",
+       "profileUrl": null,
+       "note": "Bengali poet, novelist and composer, first non-European Nobel laureate in literature, writing against empire and narrow nationalism."
       }
      ],
      "works": [
@@ -8608,6 +8651,11 @@
        "title": "Adlestrop",
        "author": "Edward Thomas",
        "guideUrl": null
+      },
+      {
+       "title": "Gitanjali",
+       "author": "Rabindranath Tagore",
+       "guideUrl": null
       }
      ],
      "contextualCriticism": [
@@ -8634,6 +8682,10 @@
       {
        "point": "Kropotkin Answers Darwin with Cooperation",
        "text": "Against Spencer's gospel of competition, the Russian anarchist Peter Kropotkin argued in Mutual Aid (1902) that cooperation, not struggle, is the deeper law of nature, from animal societies to medieval guilds and village communes. The book gave Edwardian radicals an alternative worldview with science on its side, feeding the Morris tradition and the Tolstoyan colonies, and it still stands behind ecological and anarchist writing today. In literary terms it offered a different plot for society: not the survival of the fittest, but the survival of those who help each other."
+      },
+      {
+       "point": "Jallianwala Bagh Enters Literature",
+       "text": "On 13 April 1919, troops under General Dyer fired on an unarmed crowd trapped in the Jallianwala Bagh at Amritsar; the official British figure was 379 killed, while Indian estimates run to 1,000 or more. The massacre broke faith in British justice for a generation of Indians. Rabindranath Tagore renounced his knighthood in protest, and poems, plays and novels of protest followed across India's languages. E. M. Forster's A Passage to India in 1924, written in the massacre's shadow, asked whether an Englishman and an Indian could ever be friends under empire, and answered not yet."
       }
      ]
     },
@@ -8892,6 +8944,10 @@
       {
        "point": "Total War Makes the State Author",
        "text": "The world wars turned the state into the largest employer, censor and publisher in the land, and literature registered the change: official war books, rationed paper, and writers in uniform or in ministries, from the trench poets to the novelists who later looked back, such as Ford Madox Ford in Parade's End. The Second World War added the Blitz, evacuation and the atomic bomb, and the writing that followed, from Greene to Orwell's Nineteen Eighty-Four, imagines a world where the wartime state never quite goes home. Bureaucracy, the queue and the file became symbols as potent as the poppy."
+      },
+      {
+       "point": "Mass Death Breaks the Pastoral",
+       "text": "The First World War killed an estimated 16 to 20 million people, soldiers and civilians together, and the influenza pandemic of 1918 to 1920 then killed about 50 million more worldwide. Death on that scale could not be carried by the old consolations of glory and sacrifice, so the literature turned to mud, wire and the unburied body as its central images. Owen's gas casualty, Sassoon's raging satire and Rosenberg's rat in the trenches record a generation for whom the pastoral fields of Georgian poetry had become a lie. The broken forms of early Modernism, fragmentary and discontinuous, grew directly out of this arithmetic of loss."
       }
      ]
     },
@@ -9054,6 +9110,62 @@
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wyndham_Lewis_photo_by_George_Charles_Beresford_1913.jpg",
        "profileUrl": null,
        "note": "Satirist of the literary world in The Apes of God."
+      },
+      {
+       "name": "Langston Hughes",
+       "dates": "1901 to 1967",
+       "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Langston_Hughes_1936.jpg",
+       "profileUrl": null,
+       "note": "Leading poet of the Harlem Renaissance, bringing jazz and blues rhythms and Black vernacular speech into American verse."
+      },
+      {
+       "name": "Zora Neale Hurston",
+       "dates": "1891 to 1960",
+       "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hurston-Zora-Neale-LOC.jpg",
+       "profileUrl": null,
+       "note": "Harlem Renaissance novelist and folklorist who recorded Black Southern speech and story on their own terms."
+      },
+      {
+       "name": "Claude McKay",
+       "dates": "1889 to 1948",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Jamaican poet of the Harlem Renaissance whose sonnets joined classical form to protest against racism."
+      },
+      {
+       "name": "Countee Cullen",
+       "dates": "1903 to 1946",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Harlem Renaissance poet who claimed the English lyric tradition for Black American experience."
+      },
+      {
+       "name": "Jean Toomer",
+       "dates": "1894 to 1967",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Author of Cane, a modernist collage of prose, poetry and drama rooted in Black Southern life."
+      },
+      {
+       "name": "Nella Larsen",
+       "dates": "1891 to 1964",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Harlem Renaissance novelist of passing, race and women's constrained choices, long neglected and now central."
+      },
+      {
+       "name": "Zitkala-Sa",
+       "dates": "1876 to 1938",
+       "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/78/Zitkala-Sa.jpg",
+       "profileUrl": null,
+       "note": "Yankton Dakota writer and activist whose stories exposed the boarding school system that tried to erase Native identity."
+      },
+      {
+       "name": "Mourning Dove",
+       "dates": "1884 to 1936",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Okanogan writer whose Cogewea was among the first novels by a Native American woman."
       }
      ],
      "works": [
@@ -9116,6 +9228,46 @@
        "title": "A Room of One's Own",
        "author": "Virginia Woolf",
        "guideUrl": null
+      },
+      {
+       "title": "The Weary Blues",
+       "author": "Langston Hughes",
+       "guideUrl": null
+      },
+      {
+       "title": "Their Eyes Were Watching God",
+       "author": "Zora Neale Hurston",
+       "guideUrl": null
+      },
+      {
+       "title": "Home to Harlem",
+       "author": "Claude McKay",
+       "guideUrl": null
+      },
+      {
+       "title": "Color",
+       "author": "Countee Cullen",
+       "guideUrl": null
+      },
+      {
+       "title": "Cane",
+       "author": "Jean Toomer",
+       "guideUrl": null
+      },
+      {
+       "title": "Passing",
+       "author": "Nella Larsen",
+       "guideUrl": null
+      },
+      {
+       "title": "American Indian Stories",
+       "author": "Zitkala-Sa",
+       "guideUrl": null
+      },
+      {
+       "title": "Cogewea, the Half-Blood",
+       "author": "Mourning Dove",
+       "guideUrl": null
       }
      ],
      "contextualCriticism": [
@@ -9146,6 +9298,14 @@
       {
        "point": "Whose experience counted as universal",
        "text": "T. S. Eliot's idea of tradition, set out in Tradition and the Individual Talent, built a canon of great men handing the flame to great men, and white male experience was taken as the guarantee of universality while women's experience was filed as domestic and minor. H.D. and Mina Loy wrote some of the most original poetry of the period and were pushed to the margin of its history for decades. What counted as universal was a decision, not a fact, and Modernism's own women writers knew it."
+      },
+      {
+       "point": "Great Migration Makes Harlem Sing",
+       "text": "Between about 1910 and 1970 roughly 6 million Black Americans left the segregated South for northern and western cities, and Harlem became the capital of a cultural flowering. Langston Hughes built poems on blues and jazz rhythms, Zora Neale Hurston recorded Black folk speech in Their Eyes Were Watching God, and Claude McKay, Countee Cullen, Jean Toomer and Nella Larsen argued in verse and fiction over what Alain Locke called the New Negro. The migration did not end racism, but it gave Black writers publishers, audiences and a city of their own to write from. American literature after Harlem could no longer pretend its music was only European."
+      },
+      {
+       "point": "Boarding Schools, Stolen Tongues",
+       "text": "From the late nineteenth century the United States removed Native children to federal boarding schools, an estimated 150,000 children in all, where they were punished for speaking their own languages in the name of forced assimilation. Zitkala-Sa, who had been taken from her Dakota home as a child, answered in American Indian Stories (1921), writing back in the coloniser's English about the school that tried to silence her. Mourning Dove's Cogewea (1927) is generally counted the first novel by a Native American woman, though editors altered her text before publication. These early books matter because they show Native literature in English beginning as an act of recovery, not surrender."
       }
      ]
     },
@@ -9375,6 +9535,10 @@
       {
        "point": "Faith, party and the thriller",
        "text": "Conversions to Catholicism and to communism competed as answers to crisis, and genre fiction absorbed the argument. Graham Greene's Brighton Rock turns a gangster story into a contest between good and evil, while Evelyn Waugh's Vile Bodies satirises a society amusing itself on the edge of collapse."
+      },
+      {
+       "point": "Bengal Starves in Wartime",
+       "text": "The Bengal famine of 1943 killed an estimated 2 to 3 million people while India was a base for the war against Japan. Historians still debate how far Churchill's government and its grain policy, including refusal of imports and diversion of shipping, deepened a disaster begun by cyclone, crop disease and inflation. Bengali writers recorded what official reports softened: Manik Bandopadhyay's stories and Bhabani Bhattacharya's novel So Many Hungers in 1947 put starving families at the centre of the page. Famine literature became one of the moral indictments on which the case against empire rested."
       }
      ]
     }
@@ -9560,6 +9724,13 @@
        "portrait": null,
        "profileUrl": null,
        "note": "Satirical novelist of postwar manners and moral change."
+      },
+      {
+       "name": "Richard Wright",
+       "dates": "1908 to 1960",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Black American novelist whose protest fiction exposed American racism to a world audience."
       }
      ],
      "works": [
@@ -9622,6 +9793,11 @@
        "title": "The Less Deceived",
        "author": "Philip Larkin",
        "guideUrl": null
+      },
+      {
+       "title": "Native Son",
+       "author": "Richard Wright",
+       "guideUrl": null
       }
      ],
      "contextualCriticism": [
@@ -9644,6 +9820,14 @@
       {
        "point": "Faith in a secular age",
        "text": "Churchgoing declined while the hunger for meaning grew, so Catholic novelists kept belief at the centre of fiction as a dramatic force. Greene's The Heart of the Matter and Waugh's Brideshead Revisited use grace and guilt to judge a tired empire, and Muriel Spark's The Comforters makes a novelist hear her own story being typed, a witty image of providence."
+      },
+      {
+       "point": "Partition Writes the Refugee",
+       "text": "The Partition of India in 1947 divided a subcontinent in weeks, and the violence that followed killed an estimated 200,000 to 2 million people while 10 to 20 million were displaced across the new borders. Trains arrived full of corpses, and whole cities changed population, leaving migration as the defining memory of a generation. Saadat Hasan Manto's story Toba Tek Singh made the madness of the border into literature within a few years. Later writers such as Bapsi Sidhwa in Cracking India and Salman Rushdie in Midnight's Children returned to Partition to ask what nations cost the people divided by them."
+      },
+      {
+       "point": "Seventy Million Dead, Then Words",
+       "text": "The Second World War killed an estimated 70 to 85 million people, among them 6 million Jews murdered in the Holocaust, and the atomic bombs on Hiroshima and Nagasaki had killed about 200,000 people by the end of 1945, many from burns and radiation after the blasts. Theodor Adorno's remark that poetry after Auschwitz was barbaric named the crisis every postwar writer inherited: whether language itself had been ruined by propaganda and mass murder. The answers differed, from Paul Celan's fractured German lyrics to Primo Levi's plain, exact testimony in If This Is a Man. Postwar literature begins with that question of how, and whether, the dead can be written at all."
       }
      ]
     },
@@ -9789,6 +9973,27 @@
        "portrait": null,
        "profileUrl": null,
        "note": "Room at the Top anatomised ambition and class betrayal."
+      },
+      {
+       "name": "James Baldwin",
+       "dates": "1924 to 1987",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Essayist and novelist who wrote America, race and sexuality with prophetic moral clarity."
+      },
+      {
+       "name": "Ralph Ellison",
+       "dates": "1913 to 1994",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Novelist of Invisible Man, joining modernist experiment to Black American identity."
+      },
+      {
+       "name": "Chinua Achebe",
+       "dates": "1930 to 2013",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Nigerian novelist who answered colonial fiction by telling Igbo life from inside."
       }
      ],
      "works": [
@@ -9851,6 +10056,21 @@
        "title": "Room at the Top",
        "author": "John Braine",
        "guideUrl": null
+      },
+      {
+       "title": "Go Tell It on the Mountain",
+       "author": "James Baldwin",
+       "guideUrl": null
+      },
+      {
+       "title": "Invisible Man",
+       "author": "Ralph Ellison",
+       "guideUrl": null
+      },
+      {
+       "title": "Things Fall Apart",
+       "author": "Chinua Achebe",
+       "guideUrl": null
       }
      ],
      "contextualCriticism": [
@@ -9873,6 +10093,14 @@
       {
        "point": "Censorship falls, candour rises",
        "text": "The Lady Chatterley trial at the decade's end showed official morality lagging behind readers, and candour about sex and class became a mark of honesty. Doris Lessing's Martha Quest follows a young woman through colonial Rhodesia and marriage with a frankness earlier fiction had avoided."
+      },
+      {
+       "point": "Korea, the Forgotten War",
+       "text": "The Korean War of 1950 to 1953 killed an estimated 2 to 3 million people, the majority of them Korean civilians, in a conflict where American bombing flattened cities across the North. In Britain and America it became the forgotten war, crowded out of memory by the Second World War before it and Vietnam after, and English-language literature about it stayed thin for decades. Korean writing carried the memory instead, in stories of divided families and villages erased between two armies. The silence in the Western canon is itself a literary fact, showing whose deaths get novels and whose get footnotes."
+      },
+      {
+       "point": "Kenya's Camps Enter the Novel",
+       "text": "During the Mau Mau emergency in Kenya from 1952 to 1960, British authorities detained Kikuyu people in camps on a mass scale, with official figures recording tens of thousands detained and historian estimates of deaths in detention and the wider emergency running far higher, from thousands to tens of thousands. For years the official story called it a tribal disturbance, and the records were hidden. Ngugi wa Thiong'o wrote the emergency back into literature in Weep Not, Child and A Grain of Wheat, where detention, torture and betrayal structure every family. Kenyan writing since has treated those years as the wound independence had to heal."
       }
      ]
     },
@@ -10023,6 +10251,34 @@
        "portrait": null,
        "profileUrl": null,
        "note": "Early novels already showed her gothic, feminist imagination."
+      },
+      {
+       "name": "N. Scott Momaday",
+       "dates": "born 1934",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Kiowa writer whose House Made of Dawn opened the Native American Renaissance and won the Pulitzer Prize."
+      },
+      {
+       "name": "Leslie Marmon Silko",
+       "dates": "born 1948",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Laguna Pueblo novelist weaving oral story, land and healing against colonial violence."
+      },
+      {
+       "name": "Ngugi wa Thiong'o",
+       "dates": "1938 to 2025",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Kenyan novelist and theorist who abandoned English for Gikuyu to decolonise the mind."
+      },
+      {
+       "name": "Derek Walcott",
+       "dates": "1930 to 2017",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Saint Lucian poet and Nobel laureate remaking epic and lyric from Caribbean history."
       }
      ],
      "works": [
@@ -10085,6 +10341,26 @@
        "title": "The Magic Toyshop",
        "author": "Angela Carter",
        "guideUrl": null
+      },
+      {
+       "title": "House Made of Dawn",
+       "author": "N. Scott Momaday",
+       "guideUrl": null
+      },
+      {
+       "title": "Ceremony",
+       "author": "Leslie Marmon Silko",
+       "guideUrl": null
+      },
+      {
+       "title": "A Grain of Wheat",
+       "author": "Ngugi wa Thiong'o",
+       "guideUrl": null
+      },
+      {
+       "title": "Omeros",
+       "author": "Derek Walcott",
+       "guideUrl": null
       }
      ],
      "contextualCriticism": [
@@ -10103,6 +10379,14 @@
       {
        "point": "Youth culture, colour television",
        "text": "Pop music, fashion and colour television created a youth market and a new speed of reference, and Angela Carter's The Magic Toyshop and Iris Murdoch's The Bell show the decade's range, from gothic fairytale to moral philosophy. Heaney's Death of a Naturalist, meanwhile, roots experiment in the bog and the farmyard, a reminder that new voices also came from the rural margins."
+      },
+      {
+       "point": "Vietnam Counted in Millions",
+       "text": "American deaths in the Vietnam War are documented at 58,220, while Vietnamese deaths are estimated by various studies at between about 1.5 and 3.5 million, most of them civilians, under bombing heavier in tonnage than the Second World War. The gap between those two numbers shaped the war's literature: Tim O'Brien's The Things They Carried circles American guilt and storytelling, while Vietnamese writers such as Bao Ninh, in The Sorrow of War, wrote from inside the far larger loss. A generation later Ocean Vuong, whose family fled as refugees, turned that inheritance into poetry and the novel On Earth We're Briefly Gorgeous. Who counts the dead decides whose story the war becomes."
+      },
+      {
+       "point": "Native Renaissance Finds Print",
+       "text": "N. Scott Momaday's House Made of Dawn won the Pulitzer Prize in 1968, and critics named what followed the Native American Renaissance. Leslie Marmon Silko's Ceremony, Louise Erdrich's Love Medicine, Sherman Alexie's stories and Joy Harjo's poetry brought oral tradition, tribal history and reservation life into print on Native terms, after a century in which boarding schools had punished children for their languages. The forms are mixed on purpose: chant, story, letter and lyric sit inside the novel because that is how the cultures remember. For the first time the oldest literature of the continent held a recognised place in the newest."
       }
      ]
     },
@@ -10248,6 +10532,20 @@
        "portrait": null,
        "profileUrl": null,
        "note": "Feminist novelist of women's revenge and reinvention."
+      },
+      {
+       "name": "Alice Walker",
+       "dates": "born 1944",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Black feminist novelist and poet who recovered Hurston and named womanism."
+      },
+      {
+       "name": "Maya Angelou",
+       "dates": "1928 to 2014",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Poet and memoirist whose autobiographies carried Black women's survival into the canon."
       }
      ],
      "works": [
@@ -10309,6 +10607,16 @@
       {
        "title": "Praxis",
        "author": "Fay Weldon",
+       "guideUrl": null
+      },
+      {
+       "title": "The Color Purple",
+       "author": "Alice Walker",
+       "guideUrl": null
+      },
+      {
+       "title": "I Know Why the Caged Bird Sings",
+       "author": "Maya Angelou",
        "guideUrl": null
       }
      ],
@@ -10500,6 +10808,20 @@
        "portrait": null,
        "profileUrl": null,
        "note": "Moon Tiger won the Booker with a life retold in fragments."
+      },
+      {
+       "name": "Louise Erdrich",
+       "dates": "born 1954",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Ojibwe novelist building a multi-generational Native world across linked novels."
+      },
+      {
+       "name": "Joy Harjo",
+       "dates": "born 1951",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Muscogee poet and former US Poet Laureate joining Native memory, music and survival."
       }
      ],
      "works": [
@@ -10562,6 +10884,16 @@
        "title": "Moon Tiger",
        "author": "Penelope Lively",
        "guideUrl": null
+      },
+      {
+       "title": "Love Medicine",
+       "author": "Louise Erdrich",
+       "guideUrl": null
+      },
+      {
+       "title": "She Had Some Horses",
+       "author": "Joy Harjo",
+       "guideUrl": null
       }
      ],
      "contextualCriticism": [
@@ -10588,6 +10920,10 @@
       {
        "point": "The madwoman answers back",
        "text": "Sandra Gilbert and Susan Gubar's The Madwoman in the Attic showed how nineteenth century women writers had hidden anger and ambition inside obedient plots, reading Bertha Mason in Jane Eyre as Jane's own silenced double. Toni Morrison in Beloved and Margaret Atwood in The Handmaid's Tale then rewrote the centre of the story itself, asking whose experience gets to count as universal. The canon stopped being a fixed inheritance and became an argument, and the silenced voices moved from the attic to the syllabus."
+      },
+      {
+       "point": "Sanctions and the Disputed Numbers",
+       "text": "After the Gulf War of 1991, Iraq lived under United Nations sanctions for over a decade, and how many Iraqi children died from malnutrition and collapsed healthcare became one of the most contested statistics of the age. A 1999 UNICEF survey suggested a sharp rise in under-five mortality in the south and centre, implying hundreds of thousands of excess deaths, while later studies disputed the survey data and put the toll far lower. The dispute itself entered literature and journalism, where the numbers were fought over as fiercely as the policy. Iraqi writers of the period, many in exile, wrote witness literature about a country squeezed between dictatorship and embargo, where even counting the dead was political."
       }
      ]
     },
@@ -10733,6 +11069,20 @@
        "portrait": null,
        "profileUrl": null,
        "note": "The Unconsoled and When We Were Orphans extended his range."
+      },
+      {
+       "name": "Sherman Alexie",
+       "dates": "born 1966",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Spokane-Coeur d'Alene writer whose humour and anger remade the reservation story."
+      },
+      {
+       "name": "Jhumpa Lahiri",
+       "dates": "born 1967",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Bengali American writer of migration, translation and the distances inside families."
       }
      ],
      "works": [
@@ -10794,6 +11144,16 @@
       {
        "title": "When We Were Orphans",
        "author": "Kazuo Ishiguro",
+       "guideUrl": null
+      },
+      {
+       "title": "The Lone Ranger and Tonto Fistfight in Heaven",
+       "author": "Sherman Alexie",
+       "guideUrl": null
+      },
+      {
+       "title": "Interpreter of Maladies",
+       "author": "Jhumpa Lahiri",
        "guideUrl": null
       }
      ],
@@ -10958,6 +11318,27 @@
        "portrait": null,
        "profileUrl": null,
        "note": "Arthur and George and later work deepened his meditations on loss."
+      },
+      {
+       "name": "Viet Thanh Nguyen",
+       "dates": "born 1971",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Vietnamese American novelist and critic writing war memory against the American story of Vietnam."
+      },
+      {
+       "name": "Khaled Hosseini",
+       "dates": "born 1965",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Afghan American novelist bringing Afghanistan's wars and exiles to world readers."
+      },
+      {
+       "name": "Mohsin Hamid",
+       "dates": "born 1971",
+       "portrait": null,
+       "profileUrl": null,
+       "note": "Pakistani novelist of migration, money and borders in formally daring short novels."
       }
      ],
      "works": [
@@ -11020,6 +11401,21 @@
        "title": "Arthur and George",
        "author": "Julian Barnes",
        "guideUrl": null
+      },
+      {
+       "title": "The Sympathizer",
+       "author": "Viet Thanh Nguyen",
+       "guideUrl": null
+      },
+      {
+       "title": "The Kite Runner",
+       "author": "Khaled Hosseini",
+       "guideUrl": null
+      },
+      {
+       "title": "The Reluctant Fundamentalist",
+       "author": "Mohsin Hamid",
+       "guideUrl": null
       }
      ],
      "contextualCriticism": [
@@ -11042,6 +11438,10 @@
       {
        "point": "Children's books move the market",
        "text": "Harry Potter made children's publishing the industry's engine and trained a generation of readers who expected long, serial, world building fiction. That expectation fed back into adult writing, from fantasy's new respectability to the multi volume sagas and fan communities that now sustain many careers."
+      },
+      {
+       "point": "Iraq and Afghanistan, Counted Carefully",
+       "text": "Iraq Body Count has documented over 200,000 violent civilian deaths in Iraq since the American-led invasion of 2003, while household survey estimates published in medical journals suggested far higher excess deaths and remain contested by governments and statisticians. In Afghanistan, two decades of war after 2001 killed well over 150,000 people by documented counts, again mostly Afghan. The literature that followed is split between soldiers' memoirs, such as Phil Klay's Redeployment, and the writing of the invaded and displaced, including Iraqi and Afghan novelists publishing in exile. Refugee writing became one of the century's defining forms because the wars produced refugees faster than they produced answers."
       }
      ]
     },
@@ -11280,6 +11680,10 @@
       {
        "point": "Recovery puts them back in print",
        "text": "Recovery presses changed what can be read: Virago reprinted forgotten women novelists from the 1970s onwards and Persephone Books revived neglected twentieth century women writers, so books that had been out of print for generations returned to the shelves. Writers once dismissed or dropped, from Aphra Behn to the mid-century novelists, are now set texts, and new writing by women no longer needs a male name to be reviewed as serious. The silenced voices are syllabus voices now, though the work of recovery is still going on."
+      },
+      {
+       "point": "One Hundred Twenty Million Displaced",
+       "text": "The UN refugee agency reported over 120 million people forcibly displaced worldwide in 2024, driven by wars in places including Ukraine, Sudan, Gaza and Myanmar, alongside persecution and climate pressure. Migration is now the central story of contemporary English writing: Ocean Vuong and Viet Thanh Nguyen write the Vietnamese diaspora, Mohsin Hamid's Exit West imagines doors opening between continents, and Khaled Hosseini carried Afghan exile to a global readership. The old question of the canon returns in new dress, since whose story gets told, and in whose language, decides who counts as universal. Literature today is written by a world on the move."
       }
      ]
     }
