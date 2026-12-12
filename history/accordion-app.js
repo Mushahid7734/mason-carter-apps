@@ -184,14 +184,6 @@
         return '<a class="mcapp-author-chip" href="' + esc(a.profileUrl) +
           '" title="' + esc(tip) + '">' + label + "</a>";
       }
-      /* Minor authors get a Wikipedia link instead of a profile
-         post (Mushahid, 2026-12-12); profiles cover major figures,
-         women writers and silenced writers. */
-      if (a.wikiUrl) {
-        return '<a class="mcapp-author-chip mcapp-author-chip-wiki" href="' +
-          esc(a.wikiUrl) + '" target="_blank" rel="noopener" title="' +
-          esc(tip ? tip + ". Wikipedia" : "Wikipedia") + '">' + label + "</a>";
-      }
       return '<span class="mcapp-author-chip mcapp-author-chip-plain" title="' +
         esc(tip) + '">' + label + "</span>";
     }).join("");
