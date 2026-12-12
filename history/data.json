@@ -58,21 +58,21 @@
               "name": "Homer",
               "dates": "c. 8th century BCE",
               "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Homer_British_Museum.jpg",
-              "profileUrl": null,
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/homer-biography-poems-and-study-guides.html",
               "note": "The poet to whom the Iliad and the Odyssey are attributed; his epics open Western literature."
             },
             {
               "name": "Hesiod",
               "dates": "c. 700 BCE",
               "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ubekendt%2C_Pseudo-Seneca%2C_portr%C3%A6t_af_Hesiod_8_%C3%A5rh_fKr_%2C_%2C_KAS94%2C_Statens_Museum_for_Kunst.jpg",
-              "profileUrl": null,
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/hesiod-biography-poems-and-study-guides.html",
               "note": "Poet of the Theogony and Works and Days; he turned epic verse to gods, farming and justice."
             },
             {
               "name": "Anonymous (Homeric Hymns)",
               "dates": "c. 7th to 6th century BCE",
               "portrait": null,
-              "profileUrl": null,
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/anonymous-homeric-hymns-biography-poems.html",
               "note": "The unnamed singers of the Homeric Hymns, praise songs to the gods in Homer's manner."
             }
           ],
@@ -103,24 +103,36 @@
               "guideUrl": null
             }
           ],
-          "readMore": null,
-          "themesArticle": null,
-          "styleArticle": null,
+          "readMore": {
+            "title": "Homeric Period: History, Oral Epic and Context",
+            "url": "https://www.authormasoncarter.com/2026/12/homeric-period-history-literature-and.html"
+          },
+          "themesArticle": {
+            "title": "Themes of the Homeric Period",
+            "url": "https://www.authormasoncarter.com/2026/12/themes-of-homeric-period.html"
+          },
+          "styleArticle": {
+            "title": "Style of Writing in the Homeric Period",
+            "url": "https://www.authormasoncarter.com/2026/12/style-of-writing-in-homeric-period.html"
+          },
           "keyWriters": [
             {
               "name": "Homer",
               "work": "Iliad",
-              "year": -750
+              "year": -750,
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/homer-biography-poems-and-study-guides.html"
             },
             {
               "name": "Hesiod",
               "work": "Theogony",
-              "year": -700
+              "year": -700,
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/hesiod-biography-poems-and-study-guides.html"
             },
             {
               "name": "Anonymous (Homeric Hymns)",
               "work": "Homeric Hymns",
-              "year": -650
+              "year": -650,
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/anonymous-homeric-hymns-biography-poems.html"
             }
           ],
           "mnemonic": "Homer sang of war and wandering; Hesiod sang of gods and work.",
@@ -1338,7 +1350,8 @@
             {
               "name": "William Shakespeare",
               "work": "Hamlet",
-              "year": 1603
+              "year": 1603,
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/william-shakespeare-biography-plays-and.html"
             },
             {
               "name": "Ben Jonson",
@@ -1353,7 +1366,8 @@
             {
               "name": "William Shakespeare",
               "work": "The Tempest",
-              "year": 1611
+              "year": 1611,
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/william-shakespeare-biography-plays-and.html"
             }
           ],
           "context": "Early Modern English still used thou and thee, flexible verb endings and a rapidly growing vocabulary. Shakespeare alone is credited with coining or first recording well over a thousand words and phrases.",
@@ -1375,6 +1389,15 @@
             {
               "title": "Sonnet 129 by Shakespeare: Analysis and Themes",
               "url": "https://www.authormasoncarter.com/2026/11/sonnet-129-shakespeare-analysis-themes.html"
+            }
+          ],
+          "authors": [
+            {
+              "name": "William Shakespeare",
+              "dates": "1564 to 1616",
+              "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Shakespeare.jpg",
+              "profileUrl": "https://www.authormasoncarter.com/2026/12/william-shakespeare-biography-plays-and.html",
+              "note": "English playwright and poet, author of Hamlet, Macbeth and King Lear."
             }
           ]
         },
