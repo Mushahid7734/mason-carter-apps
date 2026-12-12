@@ -472,11 +472,49 @@
     ".mcapp-sub-body{padding:0 16px 12px}" +
     ".mcapp-sub-body h4{margin:14px 0 6px}" +
     ".mcapp-contextual{margin:6px 0 10px;padding-left:20px}" +
-    ".mcapp-contextual li{margin-bottom:8px}";
+    ".mcapp-contextual li{margin-bottom:8px}" +
+    /* Critical shell styles inlined so the header, search, filter
+       chips and banner stay styled even if shared/apps.css is slow
+       or blocked (Mushahid reported the page looking broken,
+       2026-12-12). Values mirror shared/apps.css. */
+    ".mcapp-scope{font-family:Georgia,'Times New Roman',serif;color:#33404d;" +
+    "font-size:17px;line-height:1.65;box-sizing:border-box}" +
+    ".mcapp-scope *,.mcapp-scope *::before,.mcapp-scope *::after{box-sizing:border-box}" +
+    ".mcapp-embedded{position:relative;display:block;background:#fbf7e8;" +
+    "border:1px solid #e8dcc0;border-radius:18px;overflow:hidden;margin:0 auto 22px}" +
+    ".mcapp-head{display:flex;align-items:center;gap:14px;padding:12px 20px;" +
+    "background:#fffdf6;border-bottom:1px solid #e8dcc0;flex-wrap:wrap}" +
+    ".mcapp-brand{display:flex;align-items:center;gap:10px}" +
+    ".mcapp-brand-mark{display:flex;align-items:center;justify-content:center;" +
+    "width:38px;height:38px;border-radius:50%;background:#6b4f3a;color:#efe9da;" +
+    "font-weight:700;font-size:1.1rem}" +
+    ".mcapp-brand strong{display:block;line-height:1.2}" +
+    ".mcapp-brand small{display:block;color:#5d6b78;font-size:.82rem}" +
+    ".mcapp-head-actions{margin-left:auto;display:flex;align-items:center;gap:10px}" +
+    ".mcapp-search{width:100%;max-width:380px;font-size:16px;padding:10px 16px;" +
+    "border:1px solid #e3d9c2;border-radius:999px;background:#fff;font:inherit}" +
+    ".mcapp-main{padding:16px 20px 20px}" +
+    ".mcapp-tabs{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;" +
+    "padding:2px 2px 10px;scrollbar-width:none}" +
+    ".mcapp-tabs::-webkit-scrollbar{display:none}" +
+    ".mcapp-tab{flex:0 0 auto;font:inherit;font-size:.9rem;padding:6px 14px;" +
+    "border:1px solid #ddd5c3;border-radius:999px;background:#fffdf6;cursor:pointer}" +
+    ".mcapp-tab.mcapp-on{background:#6b4f3a;color:#efe9da;border-color:#6b4f3a}" +
+    ".mcapp-banner{background:#fff;border:1px solid #e8dcc0;border-radius:12px;" +
+    "padding:16px 18px;margin:0 0 16px}" +
+    ".mcapp-banner h3{margin:0 0 4px;font-size:27px;line-height:1.15}" +
+    ".mcapp-banner p{margin:0;color:#5d6b78;line-height:1.55}" +
+    ".mcapp-status{font-size:.9rem;margin-top:6px}" +
+    ".mcapp-empty{padding:24px;text-align:center;color:#5d6b78}" +
+    ".mcapp-credit{font-size:12.5px;color:#5d6b78;text-align:center}";
 
   /* ---------- skeleton ---------- */
 
   app.classList.add("mcapp-scope", "mcapp-embedded");
+  var loadingEl = document.getElementById("history-loading");
+  if (loadingEl && loadingEl.parentNode === app) {
+    app.removeChild(loadingEl);
+  }
   var styleEl = document.createElement("style");
   styleEl.textContent = ACC_STYLES;
   app.appendChild(styleEl);
@@ -580,7 +618,7 @@
     }
     els.bannerTitle.textContent = "All ages";
     els.bannerSub.textContent =
-      "Ten ages, from the Classical world to the present day. " +
+      "Twelve ages, from Gilgamesh to the present day. " +
       "Open an age, then a period, to read the full story.";
     if (state.ready) {
       els.status.textContent =
