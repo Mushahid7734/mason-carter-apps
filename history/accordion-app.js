@@ -142,34 +142,29 @@
     return "<h4>" + esc(block.heading) + "</h4><p>" + esc(text) + "</p>";
   }
 
-  /* The authors row. Round portraits reuse the .cwa-ph circular
-     treatment from the author profile template (circular crop,
-     object-fit cover, monogram fallback). A portrait links to the
-     author's profile in the same tab where one exists; where
-     profileUrl is null the author is plain text with a monogram. */
+  /* The authors cloud. Names only, as chips, so the page loads fast
+     with no portrait images (Mushahid, 2026-12-12). Dates and the
+     note ride in the title tooltip. A name links to the author's
+     profile in the same tab where one exists; where profileUrl is
+     null the chip is plain text. Portrait URLs stay in the data
+     for the profile pages and future use. */
   function authorsHtml(p) {
     var authors = p.authors || [];
     if (!authors.length) return "";
     var items = authors.map(function (a) {
-      var ph = '<span class="cwa-ph mcapp-author-ph">' +
-        (a.portrait
-          ? '<img src="' + esc(a.portrait) + '" alt="' + esc(a.name) +
-            '" loading="lazy">'
-          : '<span class="cwa-mono mcapp-author-mono">' +
-            esc(initials(a.name)) + "</span>") +
-        "</span>";
-      var caption = '<span class="mcapp-author-name">' + esc(a.name) + "</span>" +
-        '<span class="mcapp-author-dates">' + esc(a.dates || "") + "</span>" +
-        '<span class="mcapp-author-note">' + esc(a.note || "") + "</span>";
+      var tip = [a.dates, a.note].filter(Boolean).join(". ");
+      var label = esc(a.name) +
+        (a.dates ? ' <span class="mcapp-author-chip-dates">' +
+          esc(a.dates) + "</span>" : "");
       if (a.profileUrl) {
-        return '<a class="mcapp-author" href="' + esc(a.profileUrl) + '">' +
-          ph + caption + "</a>";
+        return '<a class="mcapp-author-chip" href="' + esc(a.profileUrl) +
+          '" title="' + esc(tip) + '">' + label + "</a>";
       }
-      return '<span class="mcapp-author mcapp-author-plain">' +
-        ph + caption + "</span>";
+      return '<span class="mcapp-author-chip mcapp-author-chip-plain" title="' +
+        esc(tip) + '">' + label + "</span>";
     }).join("");
     return "<h4>Major authors</h4>" +
-      '<div class="mcapp-authors" role="list">' + items + "</div>";
+      '<div class="mcapp-author-cloud" role="list">' + items + "</div>";
   }
 
   /* The works list. A work with a guideUrl links to its guide; a
@@ -453,20 +448,13 @@
     ".mcapp-fav-btn{font:inherit;font-size:.85rem;padding:4px 10px;border:1px solid #ddd5c3;" +
     "border-radius:999px;background:#fffdf6;cursor:pointer}" +
     ".mcapp-fav-btn[aria-pressed=\"true\"]{background:#6b4f3a;color:#efe9da;border-color:#6b4f3a}" +
-    ".mcapp-authors{display:flex;flex-wrap:wrap;gap:16px 20px;margin:8px 0 4px}" +
-    ".mcapp-author{display:flex;flex-direction:column;align-items:center;width:110px;" +
-    "text-align:center;text-decoration:none;color:inherit}" +
-    ".mcapp-author-plain{cursor:default}" +
-    "a.mcapp-author:hover .mcapp-author-name{text-decoration:underline}" +
-    ".mcapp-author-ph{width:84px;height:84px;border-radius:50%;overflow:hidden;" +
-    "display:flex;align-items:center;justify-content:center;background:#6b4f3a;" +
-    "color:#efe9da;border:3px solid #f8f3e6;box-shadow:0 2px 8px rgba(94,72,40,.18)}" +
-    ".mcapp-author-ph img{width:100%;height:100%;object-fit:cover;display:block}" +
-    ".mcapp-author-mono{font-family:Georgia,serif;font-size:1.6rem;font-weight:600;" +
-    "font-style:italic;letter-spacing:.04em}" +
-    ".mcapp-author-name{display:block;margin-top:8px;font-weight:700;line-height:1.3}" +
-    ".mcapp-author-dates{display:block;font-size:.8rem;color:#6e6252}" +
-    ".mcapp-author-note{display:block;font-size:.82rem;line-height:1.45;color:#4a4034}" +
+    ".mcapp-author-cloud{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}" +
+    ".mcapp-author-chip{display:inline-block;padding:5px 12px;border:1px solid #ddd5c3;" +
+    "border-radius:999px;background:#fffdf6;font-weight:600;line-height:1.35;" +
+    "text-decoration:none;color:inherit}" +
+    "a.mcapp-author-chip:hover{background:#6b4f3a;color:#efe9da;border-color:#6b4f3a}" +
+    "a.mcapp-author-chip:hover .mcapp-author-chip-dates{color:#d8cbb2}" +
+    ".mcapp-author-chip-dates{font-weight:400;font-size:.82rem;color:#6e6252}" +
     ".mcapp-works,.mcapp-inventions,.mcapp-articles,.mcapp-readings," +
     ".mcapp-planned-articles{margin:4px 0 10px;padding-left:20px}" +
     ".mcapp-works li,.mcapp-inventions li,.mcapp-articles li,.mcapp-readings li," +
