@@ -189,7 +189,7 @@
          women writers and silenced writers. */
       if (a.wikiUrl) {
         return '<a class="mcapp-author-chip mcapp-author-chip-wiki" href="' +
-          esc(a.wikiUrl) + '" title="' +
+          esc(a.wikiUrl) + '" target="_blank" rel="noopener" title="' +
           esc(tip ? tip + ". Wikipedia" : "Wikipedia") + '">' + label + "</a>";
       }
       return '<span class="mcapp-author-chip mcapp-author-chip-plain" title="' +
