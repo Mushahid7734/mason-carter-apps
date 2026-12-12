@@ -28,7 +28,8 @@
        "name": "Naram-Sin",
        "note": "Akkadian king who claimed divinity; later literature remembered him as the proud ruler who brought a curse on his capital. Portrait: his victory stele.",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/87/Stele_of_Naram-Sin_of_Akkad.jpg",
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Naram-Suen"
       },
       {
        "dates": "fl. c. 2100 BCE",
@@ -42,28 +43,32 @@
        "name": "Gudea",
        "note": "Ruler of Lagash whose cylinder inscriptions, describing the building of a temple, are among the longest Sumerian texts. Portrait: his statue.",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/13/Girsu_Gudea_the_Constructor.jpg",
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Gudea"
       },
       {
        "dates": "c. 2112 to 2095 BCE",
        "name": "Ur-Nammu",
        "note": "Founder of the Third Dynasty of Ur; his law code is the oldest surviving written laws, and hymns were composed in his name.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Ur-Nammu"
       },
       {
        "dates": "c. 2094 to 2047 BCE",
        "name": "Shulgi",
        "note": "King of Ur who boasted in hymns of his speed, learning and musicianship, and founded scribal academies.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Shulgi"
       },
       {
        "dates": "c. 1934 to 1924 BCE",
        "name": "Lipit-Ishtar",
        "note": "King of Isin whose law code, in Sumerian, stands between Ur-Nammu and Hammurabi in the legal tradition.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Lipit-Ishtar"
       },
       {
        "dates": "c. 1792 to 1750 BCE",
@@ -248,7 +253,8 @@
        "name": "Anonymous Pyramid Texts priests",
        "note": "The temple priests who composed the spells carved inside the pyramids of Unas and his successors.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Pyramid_Texts"
       },
       {
        "dates": "fl. c. 2375 BCE",
@@ -262,21 +268,24 @@
        "name": "Kagemni",
        "note": "Vizier to whom an early Instruction on table manners and self-control is attributed.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Kagemni"
       },
       {
        "dates": "fl. c. 1900 BCE",
        "name": "Neferti",
        "note": "Sage whose Prophecy, set in the Old Kingdom, foretells chaos and a saviour king.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Prophecy_of_Neferti"
       },
       {
        "dates": "fl. c. 1900 BCE",
        "name": "Khakheperresenb",
        "note": "Priest whose Complaints lament that everything worth saying has already been said.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Khakheperraseneb"
       },
       {
        "dates": "fl. c. 1875 BCE",
@@ -290,7 +299,8 @@
        "name": "Ipuwer",
        "note": "Sage whose Admonitions describe a country in collapse; the date of composition is still debated.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Ipuwer_Papyrus"
       },
       {
        "dates": "c. 1507 to 1458 BCE",
@@ -304,14 +314,16 @@
        "name": "Amenhotep son of Hapu",
        "note": "Scribe and architect under Amenhotep III, later worshipped as a god of wisdom; his statue inscriptions address posterity directly. Portrait: his colossal statue.",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Colossal_Statue_of_Amenhotep%2C_Son_of_Hapu%2C_from_Late_Period_%289797375273%29.jpg",
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Amenhotep%2C_son_of_Hapu"
       },
       {
        "dates": "fl. c. 1400 to 1200 BCE",
        "name": "Ilimilku",
        "note": "Chief scribe at Ugarit who signed the tablets of the Baal Cycle, the Levant's great mythic epic.",
        "portrait": null,
-       "profileUrl": null
+       "profileUrl": null,
+       "wikiUrl": "https://en.wikipedia.org/wiki/Baal_Cycle"
       },
       {
        "dates": "d. c. 1336 BCE",
@@ -1230,49 +1242,56 @@
        "dates": "c. 155 to c. 220",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tertullian.jpg",
        "profileUrl": null,
-       "note": "The first great Latin Christian writer; his Apology defended the faith before the Roman state."
+       "note": "The first great Latin Christian writer; his Apology defended the faith before the Roman state.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Tertullian"
       },
       {
        "name": "Origen",
        "dates": "c. 185 to 253",
        "portrait": null,
        "profileUrl": null,
-       "note": "The most learned scholar of the early Church; his biblical commentaries shaped exegesis for centuries."
+       "note": "The most learned scholar of the early Church; his biblical commentaries shaped exegesis for centuries.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Origen"
       },
       {
        "name": "Eusebius of Caesarea",
        "dates": "c. 260 to 339",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/70/Eusebius_of_Caesarea_Rabbula_Gospels_Icon.jpg",
        "profileUrl": null,
-       "note": "The father of church history; his Ecclesiastical History is our main source for the early Church."
+       "note": "The father of church history; his Ecclesiastical History is our main source for the early Church.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Eusebius"
       },
       {
        "name": "Athanasius",
        "dates": "c. 296 to 373",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/ee/S._Athanasius.png",
        "profileUrl": null,
-       "note": "Bishop of Alexandria; his defence of the Trinity defined orthodoxy at Nicaea and after."
+       "note": "Bishop of Alexandria; his defence of the Trinity defined orthodoxy at Nicaea and after.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Athanasius_of_Alexandria"
       },
       {
        "name": "Basil the Great",
        "dates": "c. 329 to 379",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/04/Basil_of_Caesarea.jpg",
        "profileUrl": null,
-       "note": "One of the Cappadocian Fathers; his Hexaemeron preached creation, and his monastic rule shaped Eastern monasticism."
+       "note": "One of the Cappadocian Fathers; his Hexaemeron preached creation, and his monastic rule shaped Eastern monasticism.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Basil_of_Caesarea"
       },
       {
        "name": "Gregory of Nazianzus",
        "dates": "c. 329 to 390",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/4d/S._Gregorio_Nazianzeno%2C_PA01105.jpg",
        "profileUrl": null,
-       "note": "The Theologian; his five orations on God are the classic statement of Trinitarian doctrine."
+       "note": "The Theologian; his five orations on God are the classic statement of Trinitarian doctrine.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Gregory_of_Nazianzus"
       },
       {
        "name": "Ambrose",
        "dates": "c. 339 to 397",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/9a/AmbroseOfMilan.jpg",
        "profileUrl": null,
-       "note": "Bishop of Milan who faced down an emperor; his hymns shaped Western worship."
+       "note": "Bishop of Milan who faced down an emperor; his hymns shaped Western worship.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Ambrose"
       },
       {
        "name": "Jerome",
@@ -1293,14 +1312,16 @@
        "dates": "c. 349 to 407",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/98/Hosios_Loukas_%28nave%2C_south_east_conch%29_-_John_Chrysostom.jpg",
        "profileUrl": null,
-       "note": "Golden Mouth, the great preacher of Constantinople; his sermons attacked the rich and the court."
+       "note": "Golden Mouth, the great preacher of Constantinople; his sermons attacked the rich and the court.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Chrysostom"
       },
       {
        "name": "Gregory the Great",
        "dates": "c. 540 to 604",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/da/Gregory_I_cropped.jpg",
        "profileUrl": null,
-       "note": "Pope and reformer; his Moralia in Job and his mission to England shaped the medieval Church."
+       "note": "Pope and reformer; his Moralia in Job and his mission to England shaped the medieval Church.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Pope_Gregory_I"
       },
       {
        "name": "Boethius",
@@ -1321,7 +1342,8 @@
        "dates": "c. 675 to 749",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Athonite_Fresco_Icon_of_Saint_John_of_Damascus_2.jpg",
        "profileUrl": null,
-       "note": "The last of the Greek Fathers; his Exact Exposition summed up patristic theology."
+       "note": "The last of the Greek Fathers; his Exact Exposition summed up patristic theology.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_of_Damascus"
       },
       {
        "name": "Perpetua",
@@ -1575,28 +1597,32 @@
        "dates": "fl. c. 7th century",
        "portrait": null,
        "profileUrl": null,
-       "note": "Fragment of a heroic lay about a hall fight and a broken peace."
+       "note": "Fragment of a heroic lay about a hall fight and a broken peace.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Finnesburg_Fragment"
       },
       {
        "name": "Anonymous (Waldere poet)",
        "dates": "fl. c. 8th century",
        "portrait": null,
        "profileUrl": null,
-       "note": "Fragments of the Walter of Aquitaine story, heroic legend shared across Europe."
+       "note": "Fragments of the Walter of Aquitaine story, heroic legend shared across Europe.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Waldere"
       },
       {
        "name": "Anonymous (rune and charm tradition)",
        "dates": "fl. c. 6th to 7th century",
        "portrait": null,
        "profileUrl": null,
-       "note": "Keepers of runic lore, charms and remedies, where verse itself was a tool."
+       "note": "Keepers of runic lore, charms and remedies, where verse itself was a tool.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Anglo-Saxon_metrical_charms"
       },
       {
        "name": "Gildas",
        "dates": "c. 500 to 570",
        "portrait": null,
        "profileUrl": null,
-       "note": "British monk whose Latin denunciation of kings is the darkest source for the settlement."
+       "note": "British monk whose Latin denunciation of kings is the darkest source for the settlement.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Gildas"
       },
       {
        "name": "Aneirin",
@@ -1782,7 +1808,8 @@
        "dates": "c. 639 to 709",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/0f/St_Aldhelm_from_the_12th_century_Douai_%28MS_392_f.3%29.jpg",
        "profileUrl": null,
-       "note": "Bishop of Sherborne, Latin stylist and riddler, first known English man of letters."
+       "note": "Bishop of Sherborne, Latin stylist and riddler, first known English man of letters.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Aldhelm"
       },
       {
        "name": "Alcuin",
@@ -1796,7 +1823,8 @@
        "dates": "fl. c. 800",
        "portrait": null,
        "profileUrl": null,
-       "note": "Poet who signed four religious poems in runes, including Elene and Juliana."
+       "note": "Poet who signed four religious poems in runes, including Elene and Juliana.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Cynewulf"
       },
       {
        "name": "Anonymous (Beowulf poet)",
@@ -1817,14 +1845,16 @@
        "dates": "fl. c. 730",
        "portrait": null,
        "profileUrl": null,
-       "note": "East Anglian monk, author of the Life of St Guthlac."
+       "note": "East Anglian monk, author of the Life of St Guthlac.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Felix"
       },
       {
        "name": "Eddius Stephanus",
        "dates": "fl. c. 710",
        "portrait": null,
        "profileUrl": null,
-       "note": "Biographer of St Wilfrid, close to the politics of the northern church."
+       "note": "Biographer of St Wilfrid, close to the politics of the northern church.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Stephen_of_Ripon"
       },
       {
        "name": "Leoba",
@@ -2001,35 +2031,40 @@
        "dates": "c. 720 to 799",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/69/PaulusDiaconus_Plut.65.35.jpg",
        "profileUrl": null,
-       "note": "Lombard historian at Charlemagne's court; his History of the Lombards is a foundation of early medieval history."
+       "note": "Lombard historian at Charlemagne's court; his History of the Lombards is a foundation of early medieval history.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Paul_the_Deacon"
       },
       {
        "name": "Theodulf of Orléans",
        "dates": "c. 750 to 821",
        "portrait": null,
        "profileUrl": null,
-       "note": "Visigothic scholar and bishop, court poet and probable author of the Libri Carolini on sacred images."
+       "note": "Visigothic scholar and bishop, court poet and probable author of the Libri Carolini on sacred images.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Theodulf_of_Orl%C3%A9ans"
       },
       {
        "name": "Einhard",
        "dates": "c. 775 to 840",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/72/Einhard.jpg",
        "profileUrl": null,
-       "note": "Charlemagne's biographer; his Vita Karoli Magni modelled the emperor on Suetonius's Caesars."
+       "note": "Charlemagne's biographer; his Vita Karoli Magni modelled the emperor on Suetonius's Caesars.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Einhard"
       },
       {
        "name": "Rabanus Maurus",
        "dates": "c. 780 to 856",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/63/Rabanus_Maurus.jpg",
        "profileUrl": null,
-       "note": "Abbot of Fulda and teacher of Germany; his De rerum naturis was the Carolingian encyclopedia."
+       "note": "Abbot of Fulda and teacher of Germany; his De rerum naturis was the Carolingian encyclopedia.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Rabanus_Maurus"
       },
       {
        "name": "Walafrid Strabo",
        "dates": "c. 808 to 849",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Walahfrid_Strabo_Strabus_monachus_%28titel_op_object%29_Liber_Chronicarum_%28serietitel%29%2C_RP-P-2016-49-86-3_%28cropped%29.jpg",
        "profileUrl": null,
-       "note": "Monk of Reichenau whose Hortulus, a poem on his monastery garden, is the age's most loved nature poem."
+       "note": "Monk of Reichenau whose Hortulus, a poem on his monastery garden, is the age's most loved nature poem.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Walafrid_Strabo"
       },
       {
        "name": "Dhuoda",
@@ -2043,28 +2078,32 @@
        "dates": "c. 803 to 868",
        "portrait": null,
        "profileUrl": null,
-       "note": "Monk and poet whose teaching on double predestination provoked the century's fiercest theological row."
+       "note": "Monk and poet whose teaching on double predestination provoked the century's fiercest theological row.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Gottschalk_of_Orbais"
       },
       {
        "name": "John Scotus Eriugena",
        "dates": "c. 800 to c. 877",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/19/Johannes_Scottus_Eriugena.jpg",
        "profileUrl": null,
-       "note": "Irish philosopher at Charles the Bald's court; his Periphyseon is the boldest system of the early Middle Ages."
+       "note": "Irish philosopher at Charles the Bald's court; his Periphyseon is the boldest system of the early Middle Ages.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Scotus_Eriugena"
       },
       {
        "name": "Lupus of Ferrières",
        "dates": "c. 805 to c. 862",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lupus_Servatus_%28805-861%29.png",
        "profileUrl": null,
-       "note": "Abbot and letter writer who hunted down rare classical manuscripts and corrected them like a modern editor."
+       "note": "Abbot and letter writer who hunted down rare classical manuscripts and corrected them like a modern editor.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Lupus_Servatus"
       },
       {
        "name": "Notker the Stammerer",
        "dates": "c. 840 to 912",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Notker_Balbulus_2.jpg",
        "profileUrl": null,
-       "note": "Monk of St Gallen, composer of sequences and author of the anecdotal Deeds of Charlemagne."
+       "note": "Monk of St Gallen, composer of sequences and author of the anecdotal Deeds of Charlemagne.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Notker_the_Stammerer"
       }
      ],
      "works": [
@@ -2220,14 +2259,16 @@
        "dates": "d. 909",
        "portrait": null,
        "profileUrl": null,
-       "note": "Welsh bishop whose Life of King Alfred is our closest portrait of the king."
+       "note": "Welsh bishop whose Life of King Alfred is our closest portrait of the king.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Asser"
       },
       {
        "name": "Werferth",
        "dates": "d. 907 to 915",
        "portrait": null,
        "profileUrl": null,
-       "note": "Bishop of Worcester, translator of Gregory's Dialogues at Alfred's command."
+       "note": "Bishop of Worcester, translator of Gregory's Dialogues at Alfred's command.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Werferth"
       },
       {
        "name": "Anonymous chroniclers",
@@ -2241,7 +2282,8 @@
        "dates": "fl. 937",
        "portrait": null,
        "profileUrl": null,
-       "note": "Celebrant of Athelstan's victory in ringing alliterative verse."
+       "note": "Celebrant of Athelstan's victory in ringing alliterative verse.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Battle_of_Brunanburh_%28poem%29"
       },
       {
        "name": "Anonymous (Judith poet)",
@@ -2255,14 +2297,16 @@
        "dates": "fl. c. 890",
        "portrait": null,
        "profileUrl": null,
-       "note": "Alfredian translator who reshaped world history and geography for English readers."
+       "note": "Alfredian translator who reshaped world history and geography for English readers.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Old_English_Orosius"
       },
       {
        "name": "Anonymous (Bald's Leechbook compilers)",
        "dates": "fl. c. 900",
        "portrait": null,
        "profileUrl": null,
-       "note": "Medical compilers whose remedies mix classical learning with folk practice."
+       "note": "Medical compilers whose remedies mix classical learning with folk practice.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Bald%27s_Leechbook"
       },
       {
        "name": "Anonymous (Meters of Boethius poet)",
@@ -2435,35 +2479,40 @@
        "dates": "c. 970 to c. 1020",
        "portrait": null,
        "profileUrl": null,
-       "note": "Ramsey monk whose Enchiridion teaches computus, medicine and the order of nature."
+       "note": "Ramsey monk whose Enchiridion teaches computus, medicine and the order of nature.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Byrhtferth"
       },
       {
        "name": "Aethelweard",
        "dates": "d. c. 998",
        "portrait": null,
        "profileUrl": null,
-       "note": "Ealdorman and Latin chronicler, descendant of Alfred writing for a German abbess."
+       "note": "Ealdorman and Latin chronicler, descendant of Alfred writing for a German abbess.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/%C3%86thelweard"
       },
       {
        "name": "Aelfric Bata",
        "dates": "fl. c. 1005",
        "portrait": null,
        "profileUrl": null,
-       "note": "Pupil of Aelfric whose Colloquies teach Latin through lively schoolroom dialogue."
+       "note": "Pupil of Aelfric whose Colloquies teach Latin through lively schoolroom dialogue.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/%C3%86lfric_Bata"
       },
       {
        "name": "Wulfstan Cantor",
        "dates": "fl. c. 1000",
        "portrait": null,
        "profileUrl": null,
-       "note": "Winchester monk, biographer of St Aethelwold and writer on music."
+       "note": "Winchester monk, biographer of St Aethelwold and writer on music.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Wulfstan_the_Cantor"
       },
       {
        "name": "Lantfred",
        "dates": "fl. c. 970",
        "portrait": null,
        "profileUrl": null,
-       "note": "Frankish monk at Winchester, author of the miracles of St Swithun."
+       "note": "Frankish monk at Winchester, author of the miracles of St Swithun.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Lantfred"
       },
       {
        "name": "Anonymous (Maldon poet)",
@@ -2653,42 +2702,48 @@
        "dates": "c. 1110 to after 1174",
        "portrait": null,
        "profileUrl": null,
-       "note": "Jersey poet whose Roman de Brut carried Arthur into French verse and named the Round Table."
+       "note": "Jersey poet whose Roman de Brut carried Arthur into French verse and named the Round Table.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Wace"
       },
       {
        "name": "Layamon",
        "dates": "fl. c. 1200",
        "portrait": null,
        "profileUrl": null,
-       "note": "Worcestershire priest who turned Wace into English alliterative verse in his Brut."
+       "note": "Worcestershire priest who turned Wace into English alliterative verse in his Brut.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Layamon"
       },
       {
        "name": "William of Malmesbury",
        "dates": "c. 1095 to c. 1143",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/b3/William.of.malmesbury.arp_%28cropped%29.jpg",
        "profileUrl": null,
-       "note": "Monastic historian of the English kings, critical and widely read."
+       "note": "Monastic historian of the English kings, critical and widely read.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/William_of_Malmesbury"
       },
       {
        "name": "Orderic Vitalis",
        "dates": "1075 to c. 1142",
        "portrait": null,
        "profileUrl": null,
-       "note": "English-born monk in Normandy whose Ecclesiastical History spans both worlds."
+       "note": "English-born monk in Normandy whose Ecclesiastical History spans both worlds.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Orderic_Vitalis"
       },
       {
        "name": "Henry of Huntingdon",
        "dates": "c. 1088 to c. 1157",
        "portrait": null,
        "profileUrl": null,
-       "note": "Archdeacon and historian, coiner of the heptarchy of English kingdoms."
+       "note": "Archdeacon and historian, coiner of the heptarchy of English kingdoms.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Henry_of_Huntingdon"
       },
       {
        "name": "John of Salisbury",
        "dates": "c. 1115 to 1180",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Policraticon_de_Jean_de_Salisbury_-_BSG_Ms1145_f3r_%28Jean_de_Salisbury_enseignant%29.jpeg",
        "profileUrl": null,
-       "note": "Humanist and political thinker, author of the Policraticus."
+       "note": "Humanist and political thinker, author of the Policraticus.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_of_Salisbury"
       },
       {
        "name": "Marie de France",
@@ -2709,28 +2764,32 @@
        "dates": "1110 to 1167",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/3/32/Saint.Aelred.jpg",
        "profileUrl": null,
-       "note": "Cistercian abbot, writer on spiritual friendship and the love of God."
+       "note": "Cistercian abbot, writer on spiritual friendship and the love of God.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Aelred_of_Rievaulx"
       },
       {
        "name": "Gerald of Wales",
        "dates": "c. 1146 to 1223",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Portrait_of_Effigy_of_Giraldus_Cambrensis_%284670768%29.jpg",
        "profileUrl": null,
-       "note": "Cleric and traveller, vivid describer of Ireland and Wales."
+       "note": "Cleric and traveller, vivid describer of Ireland and Wales.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Gerald_of_Wales"
       },
       {
        "name": "Orm",
        "dates": "fl. c. 1180",
        "portrait": null,
        "profileUrl": null,
-       "note": "Augustinian canon whose Ormulum paraphrases the Gospels in strict English verse."
+       "note": "Augustinian canon whose Ormulum paraphrases the Gospels in strict English verse.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Orm"
       },
       {
        "name": "Anonymous Peterborough chroniclers",
        "dates": "fl. 1122 to 1154",
        "portrait": null,
        "profileUrl": null,
-       "note": "Monks who kept the Anglo-Saxon Chronicle alive in English after the Conquest."
+       "note": "Monks who kept the Anglo-Saxon Chronicle alive in English after the Conquest.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Peterborough_Chronicle"
       }
      ],
      "works": [
@@ -2893,21 +2952,24 @@
        "dates": "c. 1275 to c. 1338",
        "portrait": null,
        "profileUrl": null,
-       "note": "Lincolnshire canon who wrote Handlyng Synne and a Chronicle in English verse."
+       "note": "Lincolnshire canon who wrote Handlyng Synne and a Chronicle in English verse.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Robert_Mannyng"
       },
       {
        "name": "Anonymous (Havelok poet)",
        "dates": "fl. c. 1285",
        "portrait": null,
        "profileUrl": null,
-       "note": "Romance of the Danish prince raised as a Lincolnshire fisherman's son."
+       "note": "Romance of the Danish prince raised as a Lincolnshire fisherman's son.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Havelok_the_Dane"
       },
       {
        "name": "Anonymous (King Horn poet)",
        "dates": "fl. c. 1225",
        "portrait": null,
        "profileUrl": null,
-       "note": "Earliest English romance, of exile, love and return."
+       "note": "Earliest English romance, of exile, love and return.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/King_Horn"
       },
       {
        "name": "Anonymous (Owl and Nightingale poet)",
@@ -2928,21 +2990,24 @@
        "dates": "fl. c. 1250",
        "portrait": null,
        "profileUrl": null,
-       "note": "Romance of childhood lovers separated and reunited."
+       "note": "Romance of childhood lovers separated and reunited.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Floris_and_Blancheflour"
       },
       {
        "name": "Anonymous (Bevis of Hampton poet)",
        "dates": "fl. c. 1300",
        "portrait": null,
        "profileUrl": null,
-       "note": "Long romance of exile, giants and Saracen wars, hugely popular for centuries."
+       "note": "Long romance of exile, giants and Saracen wars, hugely popular for centuries.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Bevis_of_Hampton"
       },
       {
        "name": "Anonymous (Guy of Warwick poet)",
        "dates": "fl. c. 1300",
        "portrait": null,
        "profileUrl": null,
-       "note": "Romance of the knight who renounces glory for pilgrimage and penance."
+       "note": "Romance of the knight who renounces glory for pilgrimage and penance.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Guy_of_Warwick"
       },
       {
        "name": "Richard Rolle",
@@ -2963,7 +3028,8 @@
        "dates": "fl. c. 1300 to 1340",
        "portrait": null,
        "profileUrl": null,
-       "note": "Lyric poets of love, spring and satire preserved in a household miscellany."
+       "note": "Lyric poets of love, spring and satire preserved in a household miscellany.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Harley_Lyrics"
       }
      ],
      "works": [
@@ -3139,21 +3205,24 @@
        "dates": "fl. c. 1352",
        "portrait": null,
        "profileUrl": null,
-       "note": "Debate of spending and saving in Edward III's England."
+       "note": "Debate of spending and saving in Edward III's England.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Wynnere_and_Wastoure"
       },
       {
        "name": "Anonymous (Morte Arthure poet)",
        "dates": "fl. c. 1400",
        "portrait": null,
        "profileUrl": null,
-       "note": "Alliterative epic of Arthur's wars and fall."
+       "note": "Alliterative epic of Arthur's wars and fall.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Alliterative_Morte_Arthure"
       },
       {
        "name": "Anonymous (St Erkenwald poet)",
        "dates": "fl. c. 1380",
        "portrait": null,
        "profileUrl": null,
-       "note": "London poem of a just pagan judge found incorrupt in St Paul's."
+       "note": "London poem of a just pagan judge found incorrupt in St Paul's.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Earconwald"
       },
       {
        "name": "Anonymous (Parlement of the Thre Ages poet)",
@@ -3167,7 +3236,8 @@
        "dates": "c. 1342 to 1402",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/2a/John_Trevisa_%281342-1402%29.png",
        "profileUrl": null,
-       "note": "Cornish translator of Higden's Polychronicon and Bartholomew's encyclopaedia."
+       "note": "Cornish translator of Higden's Polychronicon and Bartholomew's encyclopaedia.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Trevisa"
       },
       {
        "name": "John Barbour",
@@ -3181,21 +3251,24 @@
        "dates": "fl. c. 1350",
        "portrait": null,
        "profileUrl": null,
-       "note": "Alliterative romance of a prince raised by a werewolf."
+       "note": "Alliterative romance of a prince raised by a werewolf.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Guillaume_de_Palerme"
       },
       {
        "name": "Anonymous (Wars of Alexander poet)",
        "dates": "fl. c. 1400",
        "portrait": null,
        "profileUrl": null,
-       "note": "Alliterative Alexander romance of conquest and wonder."
+       "note": "Alliterative Alexander romance of conquest and wonder.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/The_Wars_of_Alexander"
       },
       {
        "name": "Anonymous (Pierce the Ploughman's Crede poet)",
        "dates": "fl. c. 1393",
        "portrait": null,
        "profileUrl": null,
-       "note": "Satire in Langland's manner against the friars."
+       "note": "Satire in Langland's manner against the friars.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Pierce_the_Ploughman%27s_Crede"
       }
      ],
      "works": [
@@ -3384,42 +3457,48 @@
        "dates": "c. 1340 to 1396",
        "portrait": null,
        "profileUrl": null,
-       "note": "Augustinian canon, author of The Scale of Perfection."
+       "note": "Augustinian canon, author of The Scale of Perfection.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Walter_Hilton"
       },
       {
        "name": "Thomas Usk",
        "dates": "d. 1388",
        "portrait": null,
        "profileUrl": null,
-       "note": "London clerk whose Testament of Love pleads his cause in prose allegory."
+       "note": "London clerk whose Testament of Love pleads his cause in prose allegory.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Usk"
       },
       {
        "name": "John Clanvowe",
        "dates": "c. 1341 to 1391",
        "portrait": null,
        "profileUrl": null,
-       "note": "Knight and poet, author of The Book of Cupid."
+       "note": "Knight and poet, author of The Book of Cupid.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Clanvowe"
       },
       {
        "name": "Anonymous (Cloud of Unknowing author)",
        "dates": "fl. c. 1380",
        "portrait": null,
        "profileUrl": null,
-       "note": "Mystic who teaches contemplation beyond images and concepts."
+       "note": "Mystic who teaches contemplation beyond images and concepts.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/The_Cloud_of_Unknowing"
       },
       {
        "name": "John Purvey",
        "dates": "c. 1354 to c. 1428",
        "portrait": null,
        "profileUrl": null,
-       "note": "Wycliffite scholar associated with the revised English Bible."
+       "note": "Wycliffite scholar associated with the revised English Bible.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Purvey"
       },
       {
        "name": "Nicholas Hereford",
        "dates": "c. 1345 to c. 1420",
        "portrait": null,
        "profileUrl": null,
-       "note": "Oxford scholar and translator of the first Wycliffite Bible."
+       "note": "Oxford scholar and translator of the first Wycliffite Bible.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Nicholas_Hereford"
       }
      ],
      "works": [
@@ -3575,14 +3654,16 @@
        "dates": "c. 1370 to c. 1451",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/29/John_Lydgate.jpg",
        "profileUrl": null,
-       "note": "Benedictine poet of Troy Book and The Fall of Princes, Chaucer's chief disciple."
+       "note": "Benedictine poet of Troy Book and The Fall of Princes, Chaucer's chief disciple.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Lydgate"
       },
       {
        "name": "Thomas Hoccleve",
        "dates": "c. 1368 to 1426",
        "portrait": null,
        "profileUrl": null,
-       "note": "Privy Seal clerk, author of The Regiment of Princes and frank poems of anxiety."
+       "note": "Privy Seal clerk, author of The Regiment of Princes and frank poems of anxiety.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Hoccleve"
       },
       {
        "name": "Margery Kempe",
@@ -3617,28 +3698,32 @@
        "dates": "1394 to 1437",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/5e/James_I_of_Scotland.jpg",
        "profileUrl": null,
-       "note": "King and reputed author of The Kingis Quair, written in English captivity."
+       "note": "King and reputed author of The Kingis Quair, written in English captivity.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/James_I_of_Scotland"
       },
       {
        "name": "Charles d'Orleans",
        "dates": "1394 to 1465",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/77/Charles_d%27Orl%C3%A9ans.png",
        "profileUrl": null,
-       "note": "French prince and poet who wrote in English during long imprisonment."
+       "note": "French prince and poet who wrote in English during long imprisonment.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Charles_d%27Orl%C3%A9ans"
       },
       {
        "name": "Osbern Bokenham",
        "dates": "1393 to c. 1464",
        "portrait": null,
        "profileUrl": null,
-       "note": "Augustinian friar, author of Legendys of Hooly Wummen for female patrons."
+       "note": "Augustinian friar, author of Legendys of Hooly Wummen for female patrons.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Osbern_Bokenam"
       },
       {
        "name": "John Capgrave",
        "dates": "1393 to 1464",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/87/Capgrave-duke-humfrey-bodleian_%28cropped%29.png",
        "profileUrl": null,
-       "note": "Augustinian historian and hagiographer, author of the Nova Legenda Angliae."
+       "note": "Augustinian historian and hagiographer, author of the Nova Legenda Angliae.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Capgrave"
       },
       {
        "name": "Margaret Paston",
@@ -3659,7 +3744,8 @@
        "dates": "fl. c. 1420 to 1470",
        "portrait": null,
        "profileUrl": null,
-       "note": "Guild dramatists of the York mystery cycle, from Creation to Judgement."
+       "note": "Guild dramatists of the York mystery cycle, from Creation to Judgement.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/York_Mystery_Plays"
       }
      ],
      "works": [
@@ -3855,7 +3941,8 @@
        "dates": "c. 1460 to 1529",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/fb/John_Skelton.jpg",
        "profileUrl": null,
-       "note": "Tutor to Henry VIII and master of the short, tumbling Skeltonic line, satirising court and clergy alike."
+       "note": "Tutor to Henry VIII and master of the short, tumbling Skeltonic line, satirising court and clergy alike.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Skelton"
       },
       {
        "name": "Desiderius Erasmus",
@@ -3883,7 +3970,8 @@
        "dates": "c. 1490 to 1546",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sir_Thomas_Elyot_by_Hans_Holbein_the_Younger.jpg",
        "profileUrl": null,
-       "note": "Author of The Boke Named the Governour, the first English treatise on educating gentlemen for public life."
+       "note": "Author of The Boke Named the Governour, the first English treatise on educating gentlemen for public life.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Elyot"
       },
       {
        "name": "Thomas Wyatt",
@@ -3925,7 +4013,8 @@
        "dates": "c. 1515 to 1568",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/55/Roger_Ascham_-_Project_Gutenberg_eText_12788.png",
        "profileUrl": null,
-       "note": "Tutor to Elizabeth I and author of Toxophilus and The Scholemaster, champion of plain, clear English."
+       "note": "Tutor to Elizabeth I and author of Toxophilus and The Scholemaster, champion of plain, clear English.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Roger_Ascham"
       }
      ],
      "works": [
@@ -4092,7 +4181,8 @@
        "dates": "c. 1535 to 1577",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/29/George_Gascoigne.gif",
        "profileUrl": null,
-       "note": "Soldier poet whose works, including early English prose fiction, showed the next generation what print could do."
+       "note": "Soldier poet whose works, including early English prose fiction, showed the next generation what print could do.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/George_Gascoigne"
       },
       {
        "name": "Isabella Whitney",
@@ -4106,7 +4196,8 @@
        "dates": "c. 1553 to 1606",
        "portrait": null,
        "profileUrl": null,
-       "note": "Author of Euphues, whose balanced, alliterative prose style, euphuism, was the fashion of the 1580s."
+       "note": "Author of Euphues, whose balanced, alliterative prose style, euphuism, was the fashion of the 1580s.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Lyly"
       },
       {
        "name": "Philip Sidney",
@@ -4134,7 +4225,8 @@
        "dates": "1558 to 1592",
        "portrait": null,
        "profileUrl": null,
-       "note": "Prolific pamphleteer and playwright whose Groatsworth of Wit famously attacked the young Shakespeare."
+       "note": "Prolific pamphleteer and playwright whose Groatsworth of Wit famously attacked the young Shakespeare.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Robert_Greene"
       },
       {
        "name": "Christopher Marlowe",
@@ -4155,7 +4247,8 @@
        "dates": "1567 to c. 1601",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Thomas_Nashe_in_chains_-_Lichfield%2C_Trimming_of_Thomas_Nashe_%281597%29.jpg",
        "profileUrl": null,
-       "note": "Brilliant, quarrelsome pamphleteer whose Pierce Penniless shows Elizabethan prose at its most inventive."
+       "note": "Brilliant, quarrelsome pamphleteer whose Pierce Penniless shows Elizabethan prose at its most inventive.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Nashe"
       },
       {
        "name": "Walter Raleigh",
@@ -4169,14 +4262,16 @@
        "dates": "1562 to 1619",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Samuel_Daniel.png",
        "profileUrl": null,
-       "note": "Poet of the sonnet sequence Delia and a verse history of the civil wars, valued for clarity and measure."
+       "note": "Poet of the sonnet sequence Delia and a verse history of the civil wars, valued for clarity and measure.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Samuel_Daniel"
       },
       {
        "name": "Michael Drayton",
        "dates": "1563 to 1631",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/f8/MichaelDrayton.jpg",
        "profileUrl": null,
-       "note": "Prolific poet of sonnets, odes and the vast topographical Poly-Olbion, a survey of Britain in verse."
+       "note": "Prolific poet of sonnets, odes and the vast topographical Poly-Olbion, a survey of Britain in verse.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Michael_Drayton"
       }
      ],
      "works": [
@@ -4340,21 +4435,24 @@
        "dates": "c. 1559 to 1634",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e5/George_Chapman.jpg",
        "profileUrl": null,
-       "note": "Translator of Homer and author of Bussy D'Ambois, a tragedy of the ambitious, self willed hero."
+       "note": "Translator of Homer and author of Bussy D'Ambois, a tragedy of the ambitious, self willed hero.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/George_Chapman"
       },
       {
        "name": "Thomas Dekker",
        "dates": "c. 1572 to 1632",
        "portrait": null,
        "profileUrl": null,
-       "note": "City playwright of The Shoemaker's Holiday, warm hearted chronicler of London tradesmen."
+       "note": "City playwright of The Shoemaker's Holiday, warm hearted chronicler of London tradesmen.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Dekker"
       },
       {
        "name": "John Marston",
        "dates": "1576 to 1634",
        "portrait": null,
        "profileUrl": null,
-       "note": "Satirist and author of The Malcontent, whose bitter comedies mock court corruption."
+       "note": "Satirist and author of The Malcontent, whose bitter comedies mock court corruption.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Marston"
       },
       {
        "name": "Ben Jonson",
@@ -4375,14 +4473,16 @@
        "dates": "1584 to 1616",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Francis_Beaumont.jpg",
        "profileUrl": null,
-       "note": "With Fletcher, author of tragicomedies such as The Maid's Tragedy that set the fashion for a generation."
+       "note": "With Fletcher, author of tragicomedies such as The Maid's Tragedy that set the fashion for a generation.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Francis_Beaumont"
       },
       {
        "name": "John Fletcher",
        "dates": "1579 to 1625",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/81/John_Fletcher_NPG_420.png",
        "profileUrl": null,
-       "note": "Shakespeare's successor as the King's Men's playwright, prolific in tragicomedy and romance."
+       "note": "Shakespeare's successor as the King's Men's playwright, prolific in tragicomedy and romance.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Fletcher"
       },
       {
        "name": "John Webster",
@@ -4417,7 +4517,8 @@
        "dates": "c. 1573 to 1641",
        "portrait": null,
        "profileUrl": null,
-       "note": "Prolific playwright of A Woman Killed with Kindness, a domestic tragedy of ordinary people."
+       "note": "Prolific playwright of A Woman Killed with Kindness, a domestic tragedy of ordinary people.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Heywood"
       }
      ],
      "economy": "London's playhouses were big business. Acting companies became sharers in their own theatres, and successful playwrights like Shakespeare and Jonson grew prosperous, while hired writers sold plots by the piece. The court spent lavishly on masques, with Inigo Jones designing scenery and machinery, and great houses commissioned entertainments for weddings and visits. Print added a second income and a second life: quartos of popular plays sold at bookstalls, the First Folio of 1623 was a large commercial gamble on Shakespeare's collected works, and money from trade, colonisation and the new joint stock companies flowed through the city whose audiences filled the theatres.",
@@ -4642,28 +4743,32 @@
        "dates": "1595 to 1640",
        "portrait": null,
        "profileUrl": null,
-       "note": "Court poet whose polished lyrics and masque Coelum Britannicum set the Caroline tone."
+       "note": "Court poet whose polished lyrics and masque Coelum Britannicum set the Caroline tone.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Carew"
       },
       {
        "name": "John Suckling",
        "dates": "1609 to 1641",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sir_John_Suckling_by_Sir_Anthony_Van_Dyck.jpg",
        "profileUrl": null,
-       "note": "Gallant Cavalier poet of careless, witty lyrics and the play Aglaura."
+       "note": "Gallant Cavalier poet of careless, witty lyrics and the play Aglaura.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Suckling"
       },
       {
        "name": "Richard Lovelace",
        "dates": "1617 to 1657",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/57/RichardLovelace.jpg",
        "profileUrl": null,
-       "note": "Royalist poet of To Althea, from Prison, writing of honour and loyalty in defeat."
+       "note": "Royalist poet of To Althea, from Prison, writing of honour and loyalty in defeat.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Lovelace"
       },
       {
        "name": "Richard Crashaw",
        "dates": "c. 1613 to 1649",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/42/Richard_Crashaw_portrait.png",
        "profileUrl": null,
-       "note": "Catholic convert whose ecstatic devotional verse, Steps to the Temple, blazes with imagery."
+       "note": "Catholic convert whose ecstatic devotional verse, Steps to the Temple, blazes with imagery.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Crashaw"
       },
       {
        "name": "John Milton",
@@ -4677,7 +4782,8 @@
        "dates": "1621 to 1695",
        "portrait": null,
        "profileUrl": null,
-       "note": "Welsh metaphysical poet whose Silex Scintillans records a spiritual awakening in light imagery."
+       "note": "Welsh metaphysical poet whose Silex Scintillans records a spiritual awakening in light imagery.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Henry_Vaughan"
       },
       {
        "name": "Katherine Philips",
@@ -4873,7 +4979,8 @@
        "dates": "1618 to 1667",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Abraham_Cowley_by_Sir_Peter_Lely.jpg",
        "profileUrl": null,
-       "note": "Royalist poet and essayist whose Pindaric odes and Davideis bridged metaphysical and Augustan verse."
+       "note": "Royalist poet and essayist whose Pindaric odes and Davideis bridged metaphysical and Augustan verse.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Abraham_Cowley"
       },
       {
        "name": "Gerrard Winstanley",
@@ -4915,21 +5022,24 @@
        "dates": "1621 to 1695",
        "portrait": null,
        "profileUrl": null,
-       "note": "Royalist metaphysical poet whose Silex Scintillans turned defeat into spiritual searching."
+       "note": "Royalist metaphysical poet whose Silex Scintillans turned defeat into spiritual searching.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Henry_Vaughan"
       },
       {
        "name": "Thomas Fuller",
        "dates": "1608 to 1661",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/88/Thomas_Fuller.jpg",
        "profileUrl": null,
-       "note": "Witty church historian and author of The Holy State and the Worthies of England."
+       "note": "Witty church historian and author of The Holy State and the Worthies of England.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Fuller"
       },
       {
        "name": "Jeremy Taylor",
        "dates": "1613 to 1667",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Jeremytaylor.jpg",
        "profileUrl": null,
-       "note": "Anglican divine whose Holy Living and Holy Dying guided devotion through the wars."
+       "note": "Anglican divine whose Holy Living and Holy Dying guided devotion through the wars.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Jeremy_Taylor"
       }
      ],
      "works": [
@@ -5156,14 +5266,16 @@
        "dates": "c. 1636 to c. 1692",
        "portrait": null,
        "profileUrl": null,
-       "note": "Author of The Man of Mode, the comedy that defined the fashionable rake hero."
+       "note": "Author of The Man of Mode, the comedy that defined the fashionable rake hero.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/George_Etherege"
       },
       {
        "name": "William Wycherley",
        "dates": "1641 to 1716",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/41/William_Wycherley_by_Sir_Peter_Lely.jpg",
        "profileUrl": null,
-       "note": "Author of The Country Wife, the sharpest and most scandalous of Restoration comedies."
+       "note": "Author of The Country Wife, the sharpest and most scandalous of Restoration comedies.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/William_Wycherley"
       },
       {
        "name": "William Congreve",
@@ -5177,7 +5289,8 @@
        "dates": "1664 to 1726",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/57/John_Vanbrugh.jpg",
        "profileUrl": null,
-       "note": "Playwright of The Relapse and architect of Blenheim Palace, wit in stone and dialogue alike."
+       "note": "Playwright of The Relapse and architect of Blenheim Palace, wit in stone and dialogue alike.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Vanbrugh"
       },
       {
        "name": "Margaret Cavendish",
@@ -5431,14 +5544,16 @@
        "dates": "1700 to 1748",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/13/James_Thomson_%28Scottish_poet%29.jpg",
        "profileUrl": null,
-       "note": "Scottish poet of The Seasons, whose nature descriptions influenced a century of poetry."
+       "note": "Scottish poet of The Seasons, whose nature descriptions influenced a century of poetry.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/James_Thomson"
       },
       {
        "name": "Edward Young",
        "dates": "1683 to 1765",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/63/Joseph_Highmore_%281692-1780%29_-_Edward_Young_%281683%E2%80%931765%29_-_ASC-132_-_All_Souls_College.jpg",
        "profileUrl": null,
-       "note": "Author of Night Thoughts, a vast meditation on death, time and immortality."
+       "note": "Author of Night Thoughts, a vast meditation on death, time and immortality.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Edward_Young"
       },
       {
        "name": "Mary Wortley Montagu",
@@ -5466,7 +5581,8 @@
        "dates": "1674 to 1748",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Isaac_Watts_from_NPG.jpg",
        "profileUrl": null,
-       "note": "Dissenting minister who remade English hymnody with hymns still sung today."
+       "note": "Dissenting minister who remade English hymnody with hymns still sung today.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Isaac_Watts"
       },
       {
        "name": "Anne Finch",
@@ -5685,7 +5801,8 @@
        "dates": "1721 to 1759",
        "portrait": null,
        "profileUrl": null,
-       "note": "Lyric poet of odes to Evening, Fear and the Passions, a forerunner of Romantic imagination."
+       "note": "Lyric poet of odes to Evening, Fear and the Passions, a forerunner of Romantic imagination.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/William_Collins"
       },
       {
        "name": "Charlotte Lennox",
@@ -5905,14 +6022,16 @@
        "dates": "1736 to 1796",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/bf/James_Macpherson_by_George_Romney.jpg",
        "profileUrl": null,
-       "note": "Translator, or inventor, of the Ossian poems, whose wild melancholy swept Europe."
+       "note": "Translator, or inventor, of the Ossian poems, whose wild melancholy swept Europe.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/James_Macpherson"
       },
       {
        "name": "Thomas Percy",
        "dates": "1729 to 1811",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Thomas_Percy_from_NPG_1.png",
        "profileUrl": null,
-       "note": "Editor of Reliques of Ancient English Poetry, which revived the ballad for modern readers."
+       "note": "Editor of Reliques of Ancient English Poetry, which revived the ballad for modern readers.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Percy"
       },
       {
        "name": "Horace Walpole",
@@ -5954,14 +6073,16 @@
        "dates": "1754 to 1832",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/3/33/George_Crabbe_by_Henry_William_Pickersgill.jpg",
        "profileUrl": null,
-       "note": "Poet of The Village, answering Goldsmith with the hard truth of rural poverty."
+       "note": "Poet of The Village, answering Goldsmith with the hard truth of rural poverty.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/George_Crabbe"
       },
       {
        "name": "Thomas Chatterton",
        "dates": "1752 to 1770",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Henry_Wallis_-_Chatterton_-_Google_Art_Project.jpg",
        "profileUrl": null,
-       "note": "Boy poet who forged medieval Rowley poems and died at seventeen, a Romantic symbol."
+       "note": "Boy poet who forged medieval Rowley poems and died at seventeen, a Romantic symbol.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Chatterton"
       },
       {
        "name": "Anna Laetitia Barbauld",
@@ -6462,7 +6583,8 @@
        "dates": "1774 to 1843",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Robert_Southey_%281774%E2%80%931843%29%2C_Aged_31_John_Opie_%281761%E2%80%931807%29_Keswick_Museum.jpg",
        "profileUrl": null,
-       "note": "Prolific Lake Poet and Poet Laureate, historian and biographer of Nelson."
+       "note": "Prolific Lake Poet and Poet Laureate, historian and biographer of Nelson.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Robert_Southey"
       },
       {
        "name": "Dorothy Wordsworth",
@@ -6511,14 +6633,16 @@
        "dates": "1779 to 1852",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Thomas_Moore%2C_after_Thomas_Lawrence.jpg",
        "profileUrl": null,
-       "note": "Irish poet of the Irish Melodies, whose songs carried national feeling into drawing rooms."
+       "note": "Irish poet of the Irish Melodies, whose songs carried national feeling into drawing rooms.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Moore"
       },
       {
        "name": "Leigh Hunt",
        "dates": "1784 to 1859",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/72/James_Henry_Leigh_Hunt_by_Benjamin_Robert_Haydon.jpg",
        "profileUrl": null,
-       "note": "Journalist and poet who championed Keats and Shelley and was jailed for libelling the Prince Regent."
+       "note": "Journalist and poet who championed Keats and Shelley and was jailed for libelling the Prince Regent.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Leigh_Hunt"
       }
      ],
      "works": [
@@ -6719,14 +6843,16 @@
        "dates": "1784 to 1859",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/72/James_Henry_Leigh_Hunt_by_Benjamin_Robert_Haydon.jpg",
        "profileUrl": null,
-       "note": "Editor and poet whose circle sheltered Keats and Shelley against hostile reviewers."
+       "note": "Editor and poet whose circle sheltered Keats and Shelley against hostile reviewers.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Leigh_Hunt"
       },
       {
        "name": "Thomas Love Peacock",
        "dates": "1785 to 1866",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Thomas_Love_Peacock_by_Henry_Wallis.jpg",
        "profileUrl": null,
-       "note": "Satirical novelist of Nightmare Abbey, skewering the Romantics from inside their circle."
+       "note": "Satirical novelist of Nightmare Abbey, skewering the Romantics from inside their circle.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Love_Peacock"
       },
       {
        "name": "Felicia Hemans",
@@ -6761,7 +6887,8 @@
        "dates": "1785 to 1859",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Thomas_de_Quincey_by_Sir_John_Watson-Gordon.jpg",
        "profileUrl": null,
-       "note": "Author of Confessions of an English Opium-Eater, pioneer of dreamlike autobiographical prose."
+       "note": "Author of Confessions of an English Opium-Eater, pioneer of dreamlike autobiographical prose.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_De_Quincey"
       }
      ],
      "works": [
@@ -6979,14 +7106,16 @@
        "dates": "1779 to 1839",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/7/7c/John_Galt_-_Charles_Grey_1835_%28cropped%29.jpg",
        "profileUrl": null,
-       "note": "Scottish novelist of Annals of the Parish and The Provost, chronicler of small town change."
+       "note": "Scottish novelist of Annals of the Parish and The Provost, chronicler of small town change.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Galt"
       },
       {
        "name": "Thomas Love Peacock",
        "dates": "1785 to 1866",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Thomas_Love_Peacock_by_Henry_Wallis.jpg",
        "profileUrl": null,
-       "note": "Comic novelist of Headlong Hall and Crotchet Castle, satirist of every enthusiasm."
+       "note": "Comic novelist of Headlong Hall and Crotchet Castle, satirist of every enthusiasm.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Thomas_Love_Peacock"
       },
       {
        "name": "Mary Russell Mitford",
@@ -7007,7 +7136,8 @@
        "dates": "1803 to 1873",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/48/Edward_George_Earle_Lytton_Bulwer_Lytton%2C_1st_Baron_Lytton_by_Henry_William_Pickersgill.jpg",
        "profileUrl": null,
-       "note": "Bestselling novelist of Pelham and The Last Days of Pompeii, a shaper of popular taste."
+       "note": "Bestselling novelist of Pelham and The Last Days of Pompeii, a shaper of popular taste.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Edward_Bulwer-Lytton"
       }
      ],
      "works": [
@@ -7269,7 +7399,8 @@
        "dates": "1804 to 1881",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Benjamin_Disraeli%2C_Earl_of_Beaconsfield_%283x4_cropped%29.jpg",
        "profileUrl": null,
-       "note": "Novelist of Sybil and Coningsby who became prime minister and made fiction political."
+       "note": "Novelist of Sybil and Coningsby who became prime minister and made fiction political.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Benjamin_Disraeli"
       },
       {
        "name": "Anthony Trollope",
@@ -7517,7 +7648,8 @@
        "dates": "1828 to 1909",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/25/George_Meredith_by_George_Frederic_Watts.jpg",
        "profileUrl": null,
-       "note": "Novelist of The Ordeal of Richard Feverel and poet of Modern Love."
+       "note": "Novelist of The Ordeal of Richard Feverel and poet of Modern Love.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/George_Meredith"
       },
       {
        "name": "Margaret Oliphant",
@@ -7755,21 +7887,24 @@
        "dates": "1823 to 1896",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Portrait_of_Coventry_Patmore.jpg",
        "profileUrl": null,
-       "note": "Poet of The Angel in the House, the period's ideal of married love."
+       "note": "Poet of The Angel in the House, the period's ideal of married love.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Coventry_Patmore"
       },
       {
        "name": "Arthur Hugh Clough",
        "dates": "1819 to 1861",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Arthur_Hugh_Clough_1860.jpg",
        "profileUrl": null,
-       "note": "Poet of Amours de Voyage and Dipsychus, voice of intellectual doubt and honesty."
+       "note": "Poet of Amours de Voyage and Dipsychus, voice of intellectual doubt and honesty.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Arthur_Hugh_Clough"
       },
       {
        "name": "George Meredith",
        "dates": "1828 to 1909",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/25/George_Meredith_by_George_Frederic_Watts.jpg",
        "profileUrl": null,
-       "note": "Poet of Modern Love, a sonnet sequence dissecting a failing marriage."
+       "note": "Poet of Modern Love, a sonnet sequence dissecting a failing marriage.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/George_Meredith"
       },
       {
        "name": "Augusta Webster",
@@ -8001,14 +8136,16 @@
        "dates": "1857 to 1903",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/ae/George_Gissing.jpg",
        "profileUrl": null,
-       "note": "Novelist of New Grub Street, chronicler of literary poverty and ambition."
+       "note": "Novelist of New Grub Street, chronicler of literary poverty and ambition.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/George_Gissing"
       },
       {
        "name": "Samuel Butler",
        "dates": "1835 to 1902",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Samuel_Butler_by_Charles_Gogin.jpg",
        "profileUrl": null,
-       "note": "Satirist of Erewhon and The Way of All Flesh, critic of Darwin and the family."
+       "note": "Satirist of Erewhon and The Way of All Flesh, critic of Darwin and the family.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Samuel_Butler"
       },
       {
        "name": "Mary Elizabeth Braddon",
@@ -8029,7 +8166,8 @@
        "dates": "1856 to 1925",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/2/23/Henry_Rider_Haggard_03.jpg",
        "profileUrl": null,
-       "note": "Adventure novelist of King Solomon's Mines and She."
+       "note": "Adventure novelist of King Solomon's Mines and She.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/H._Rider_Haggard"
       },
       {
        "name": "Joseph Conrad",
@@ -8265,28 +8403,32 @@
        "dates": "1867 to 1900",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ernest_Dowson.jpg",
        "profileUrl": null,
-       "note": "Poet of Verses, including Cynara with its famous line about faithfulness in his fashion."
+       "note": "Poet of Verses, including Cynara with its famous line about faithfulness in his fashion.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Ernest_Dowson"
       },
       {
        "name": "Lionel Johnson",
        "dates": "1867 to 1902",
        "portrait": null,
        "profileUrl": null,
-       "note": "Poet and critic of the Rhymers' Club; no public domain portrait is in common use."
+       "note": "Poet and critic of the Rhymers' Club; no public domain portrait is in common use.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Lionel_Johnson"
       },
       {
        "name": "Arthur Symons",
        "dates": "1865 to 1945",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/03/Arthur_Symons.jpg",
        "profileUrl": null,
-       "note": "Poet of London Nights and critic who brought French symbolism to England."
+       "note": "Poet of London Nights and critic who brought French symbolism to England.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Arthur_Symons"
       },
       {
        "name": "Aubrey Beardsley",
        "dates": "1872 to 1898",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Aubrey_Beardsley_by_Frederick_Hollyer%2C_1893_%28cropped%29.jpg",
        "profileUrl": null,
-       "note": "Artist of The Yellow Book and Salome illustrations, dead at twenty five."
+       "note": "Artist of The Yellow Book and Salome illustrations, dead at twenty five.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Aubrey_Beardsley"
       },
       {
        "name": "John Addington Symonds",
@@ -8321,14 +8463,16 @@
        "dates": "1866 to 1947",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/50/Richard_Le_Gallienne%2C_by_Alfred_Ellis.jpg",
        "profileUrl": null,
-       "note": "Poet, essayist and populariser of the aesthetic movement in London and America."
+       "note": "Poet, essayist and populariser of the aesthetic movement in London and America.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Le_Gallienne"
       },
       {
        "name": "Max Beerbohm",
        "dates": "1872 to 1956",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/be/Max_Beerbohm_1901_retouched.jpg",
        "profileUrl": null,
-       "note": "Caricaturist and essayist, author of Zuleika Dobson, the aesthete as humorist."
+       "note": "Caricaturist and essayist, author of Zuleika Dobson, the aesthete as humorist.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Max_Beerbohm"
       }
      ],
      "works": [
@@ -8534,7 +8678,8 @@
        "dates": "1867 to 1931",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/64/Arnold_Bennett%27s_Photograph.jpg",
        "profileUrl": null,
-       "note": "Chronicler of the Staffordshire Potteries in The Old Wives' Tale and the Clayhanger books."
+       "note": "Chronicler of the Staffordshire Potteries in The Old Wives' Tale and the Clayhanger books.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Arnold_Bennett"
       },
       {
        "name": "H. G. Wells",
@@ -8548,7 +8693,8 @@
        "dates": "1867 to 1933",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/0d/John_galsworthy.jpg",
        "profileUrl": null,
-       "note": "The Forsyte Saga follows a propertied family through the Edwardian decades."
+       "note": "The Forsyte Saga follows a propertied family through the Edwardian decades.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Galsworthy"
       },
       {
        "name": "Rudyard Kipling",
@@ -8590,7 +8736,8 @@
        "dates": "1873 to 1956",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Rothenstein_-_Walter_de_la_Mare.png",
        "profileUrl": null,
-       "note": "Poet of childhood, dreams and the uncanny in clear Georgian lyric form."
+       "note": "Poet of childhood, dreams and the uncanny in clear Georgian lyric form.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Walter_de_la_Mare"
       },
       {
        "name": "Edward Thomas",
@@ -8819,7 +8966,8 @@
        "dates": "1895 to 1985",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/61/Robert_Graves_1929_%28cropped%29.jpg",
        "profileUrl": null,
-       "note": "War poet and memoirist; Goodbye to All That records his generation."
+       "note": "War poet and memoirist; Goodbye to All That records his generation.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Robert_Graves"
       },
       {
        "name": "T. S. Eliot",
@@ -8875,7 +9023,8 @@
        "dates": "1882 to 1957",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wyndham_Lewis_photo_by_George_Charles_Beresford_1913.jpg",
        "profileUrl": null,
-       "note": "Vorticist painter and novelist, modernism's most combative intelligence."
+       "note": "Vorticist painter and novelist, modernism's most combative intelligence.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Wyndham_Lewis"
       }
      ],
      "works": [
@@ -9137,7 +9286,8 @@
        "dates": "1882 to 1957",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wyndham_Lewis_photo_by_George_Charles_Beresford_1913.jpg",
        "profileUrl": null,
-       "note": "Satirist of the literary world in The Apes of God."
+       "note": "Satirist of the literary world in The Apes of God.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Wyndham_Lewis"
       },
       {
        "name": "Langston Hughes",
@@ -9436,7 +9586,8 @@
        "dates": "1909 to 1995",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Stephen_Spender.jpg",
        "profileUrl": null,
-       "note": "Poet and autobiographer at the centre of the Auden circle."
+       "note": "Poet and autobiographer at the centre of the Auden circle.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Stephen_Spender"
       },
       {
        "name": "Louis MacNeice",
@@ -9450,7 +9601,8 @@
        "dates": "1904 to 1972",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/1/15/1968_press_photo_of_Cecil_Day-Lewis.jpg",
        "profileUrl": null,
-       "note": "Poet of the Auden group who later became Poet Laureate."
+       "note": "Poet of the Auden group who later became Poet Laureate.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Cecil_Day-Lewis"
       },
       {
        "name": "Rosamond Lehmann",
@@ -9959,7 +10111,8 @@
        "dates": "1925 to 1994",
        "portrait": null,
        "profileUrl": null,
-       "note": "Novelist and critic who helped define the Movement temper."
+       "note": "Novelist and critic who helped define the Movement temper.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Wain"
       },
       {
        "name": "Thom Gunn",
@@ -10008,7 +10161,8 @@
        "dates": "1922 to 1986",
        "portrait": null,
        "profileUrl": null,
-       "note": "Room at the Top anatomised ambition and class betrayal."
+       "note": "Room at the Top anatomised ambition and class betrayal.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Braine"
       },
       {
        "name": "James Baldwin",
@@ -10238,7 +10392,8 @@
        "dates": "1926 to 2005",
        "portrait": null,
        "profileUrl": null,
-       "note": "The French Lieutenant's Woman offered readers alternative endings."
+       "note": "The French Lieutenant's Woman offered readers alternative endings.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/John_Fowles"
       },
       {
        "name": "V. S. Naipaul",
@@ -10572,7 +10727,8 @@
        "dates": "1949 to 2023",
        "portrait": null,
        "profileUrl": null,
-       "note": "The Rachel Papers announced a brilliant, abrasive new voice."
+       "note": "The Rachel Papers announced a brilliant, abrasive new voice.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Martin_Amis"
       },
       {
        "name": "Fay Weldon",
@@ -10796,7 +10952,8 @@
        "dates": "born 1949",
        "portrait": null,
        "profileUrl": null,
-       "note": "Hawksmoor layered London's churches, crimes and centuries."
+       "note": "Hawksmoor layered London's churches, crimes and centuries.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Peter_Ackroyd"
       },
       {
        "name": "Kazuo Ishiguro",
@@ -10810,7 +10967,8 @@
        "dates": "1949 to 2023",
        "portrait": null,
        "profileUrl": null,
-       "note": "Money captured the greed and verbal energy of the decade."
+       "note": "Money captured the greed and verbal energy of the decade.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Martin_Amis"
       },
       {
        "name": "Angela Carter",
@@ -10845,7 +11003,8 @@
        "dates": "born 1949",
        "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/82/Graham_Swift.jpg",
        "profileUrl": null,
-       "note": "Waterland wove Fenland history, family and storytelling."
+       "note": "Waterland wove Fenland history, family and storytelling.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Graham_Swift"
       },
       {
        "name": "Ian McEwan",
@@ -11071,7 +11230,8 @@
        "dates": "born 1957",
        "portrait": null,
        "profileUrl": null,
-       "note": "Fever Pitch and High Fidelity defined a new confessional comedy."
+       "note": "Fever Pitch and High Fidelity defined a new confessional comedy.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Nick_Hornby"
       },
       {
        "name": "Helen Fielding",
@@ -11092,7 +11252,8 @@
        "dates": "born 1953",
        "portrait": null,
        "profileUrl": null,
-       "note": "Birdsong brought the First World War to a new generation."
+       "note": "Birdsong brought the First World War to a new generation.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Sebastian_Faulks"
       },
       {
        "name": "Pat Barker",
@@ -11113,7 +11274,8 @@
        "dates": "born 1963",
        "portrait": null,
        "profileUrl": null,
-       "note": "Poet of plain speech, landscape and northern humour."
+       "note": "Poet of plain speech, landscape and northern humour.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Simon_Armitage"
       },
       {
        "name": "Kazuo Ishiguro",
@@ -11355,7 +11517,8 @@
        "dates": "born 1955",
        "portrait": null,
        "profileUrl": null,
-       "note": "Irish novelist and playwright of family, war and memory."
+       "note": "Irish novelist and playwright of family, war and memory.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Sebastian_Barry"
       },
       {
        "name": "Sarah Waters",
@@ -11605,7 +11768,8 @@
        "dates": "born 1981",
        "portrait": null,
        "profileUrl": null,
-       "note": "Grief Is the Thing with Feathers reinvented the short novel."
+       "note": "Grief Is the Thing with Feathers reinvented the short novel.",
+       "wikiUrl": "https://en.wikipedia.org/wiki/Max_Porter"
       },
       {
        "name": "Ocean Vuong",
