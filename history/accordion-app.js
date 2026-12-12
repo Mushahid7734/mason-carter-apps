@@ -102,10 +102,13 @@
     }).join(" ");
     var articles = [p.readMore, p.themesArticle, p.styleArticle]
       .filter(Boolean).map(function (a) { return a.title; }).join(" ");
+    var contextual = (p.contextualCriticism || []).map(function (c) {
+      return c.point + " " + c.text;
+    }).join(" ");
     return normalise([
       entry.ageName, entry.age.dates, p.name, p.dates,
       p.summary, p.context, p.mnemonic, p.didYouKnow, writers, reading,
-      authors, works, inventions, articles,
+      authors, works, inventions, articles, contextual,
       p.economy, p.politics, p.religion, p.technology, p.philosophy
     ].join(" "));
   }
@@ -218,10 +221,32 @@
       '<ul class="mcapp-readings">' + items + "</ul>";
   }
 
+  /* Contextual criticism: how the period's contexts enter the
+     literature itself, as symbols, themes and changed forms, with
+     the works where students can see each point. Rendered as its
+     own accordion after the contexts accordion (Mushahid,
+     2026-12-12), so readers open only what they want. */
+  function contextualHtml(p) {
+    var items = p.contextualCriticism || [];
+    if (!items.length) return "";
+    var list = items.map(function (c) {
+      return "<li><strong>" + esc(c.point) + ".</strong> " +
+        esc(c.text) + "</li>";
+    }).join("");
+    return '<details class="mcapp-sub"><summary>' +
+      "Contextual criticism: how the age enters the literature" +
+      '<span class="mcapp-sub-chev" aria-hidden="true"></span></summary>' +
+      '<div class="mcapp-sub-body"><ul class="mcapp-contextual">' +
+      list + "</ul></div></details>";
+  }
+
   /* The full body of one open period, in the order the data model
-     sets out: summary, context blocks, inventions, authors, works,
-     article links, mnemonic, did you know, read on this site. Any
-     section whose data is missing is left out entirely. */
+     sets out: summary, contexts accordion, contextual criticism
+     accordion, authors, works, article links, mnemonic, did you
+     know, read on this site. Contexts sit inside an accordion so
+     readers who only want authors and works need not scroll past
+     them (Mushahid, 2026-12-12). Any section whose data is
+     missing is left out entirely. */
   function periodBodyHtml(entry) {
     var p = entry.period;
     var context = CONTEXT_BLOCKS.map(function (b) {
@@ -235,6 +260,13 @@
             (i.year ? " (" + esc(i.year) + ")" : "") + "</li>";
         }).join("") + "</ul>";
     }
+    var contexts = (context || inventions)
+      ? '<details class="mcapp-sub"><summary>' +
+        "Contexts: economy, politics, religion, technology, philosophy" +
+        '<span class="mcapp-sub-chev" aria-hidden="true"></span></summary>' +
+        '<div class="mcapp-sub-body">' + context + inventions +
+        "</div></details>"
+      : "";
     var mnemonic = p.mnemonic
       ? '<div class="mcapp-hook mcapp-callout"><strong>Remember it:</strong> ' +
         esc(p.mnemonic) + "</div>"
@@ -243,7 +275,7 @@
       ? "<h4>Did you know?</h4><p>" + esc(p.didYouKnow) + "</p>"
       : "";
     return "<p>" + esc(p.summary) + "</p>" +
-      context + inventions + authorsHtml(p) + worksHtml(p) +
+      contexts + contextualHtml(p) + authorsHtml(p) + worksHtml(p) +
       articlesHtml(p) + mnemonic + didYouKnow + readHereHtml(p);
   }
 
@@ -438,7 +470,21 @@
     ".mcapp-works,.mcapp-inventions,.mcapp-articles,.mcapp-readings," +
     ".mcapp-planned-articles{margin:4px 0 10px;padding-left:20px}" +
     ".mcapp-works li,.mcapp-inventions li,.mcapp-articles li,.mcapp-readings li," +
-    ".mcapp-planned-articles li{margin-bottom:4px}";
+    ".mcapp-planned-articles li{margin-bottom:4px}" +
+    ".mcapp-sub{border:1px solid var(--mcapp-border,#e3dcc8);border-radius:5px;" +
+    "margin:10px 0;background:#fffdf6}" +
+    ".mcapp-sub>summary{display:flex;align-items:center;gap:10px;padding:10px 14px;" +
+    "cursor:pointer;list-style:none;font-weight:700}" +
+    ".mcapp-sub>summary::-webkit-details-marker{display:none}" +
+    ".mcapp-sub-chev{margin-left:auto;flex:0 0 auto;width:9px;height:9px;" +
+    "border-right:2px solid #6e6252;border-bottom:2px solid #6e6252;" +
+    "transform:rotate(45deg);transition:transform .2s}" +
+    ".mcapp-sub[open]>.mcapp-sub-chev,.mcapp-sub[open]>summary .mcapp-sub-chev{" +
+    "transform:rotate(-135deg)}" +
+    ".mcapp-sub-body{padding:0 16px 12px}" +
+    ".mcapp-sub-body h4{margin:14px 0 6px}" +
+    ".mcapp-contextual{margin:6px 0 10px;padding-left:20px}" +
+    ".mcapp-contextual li{margin-bottom:8px}";
 
   /* ---------- skeleton ---------- */
 

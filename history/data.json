@@ -213,6 +213,32 @@
        "guideUrl": null,
        "title": "Ludlul bel nemeqi"
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "The flood becomes a symbol",
+       "text": "Cities built on irrigation lived at the mercy of the Tigris and Euphrates, and a great flood could erase a harvest or a town. In Atrahasis and on the eleventh tablet of Gilgamesh that fear becomes literature: the gods send the flood to destroy mankind, and one man survives to tell how close the human race came to ending. The flood is the period's master symbol of divine power and human fragility."
+      },
+      {
+       "point": "Kingship judged in epic",
+       "text": "Competing city states and then empires needed kings who could justify their rule, so the Epic of Gilgamesh asks what a king is for. The young Gilgamesh oppresses Uruk, and his journey teaches him that a ruler's fame rests on the walls he builds and the people he protects. The city wall at the poem's opening and close is a political symbol, the work that outlasts the king."
+      },
+      {
+       "point": "No blessed afterlife",
+       "text": "Mesopotamian religion promised only a shadowy house of dust after death, with no reward for the good. That bleak belief drives the literature: Enkidu dreams of the house of dust in Gilgamesh, and the Descent of Inanna shows even a goddess stripped of power in the underworld. Because death could not be softened, the quest for immortality, and its failure, became the great theme."
+      },
+      {
+       "point": "Law written as literature",
+       "text": "Kings presented themselves as shepherds of justice, so law codes were carved on stone as public monuments, not filed away as paperwork. The Code of Hammurabi opens with a hymn to the king and closes with blessings and curses, and the earlier Laws of Ur-Nammu do the same. Justice itself becomes a royal symbol, proof that the king's rule is sanctioned by the gods."
+      },
+      {
+       "point": "Scribal schools preserve the poems",
+       "text": "Writing began as accounting for temples and palaces, and scribes were trained in temple and palace schools where copying famous texts was an exercise. That is why Gilgamesh and Enheduanna's Exaltation of Inanna survive: schoolboys copied them for centuries. The clay tablet, cheap and durable, made this the first literature built to last."
+      },
+      {
+       "point": "Innocent suffering, unfathomable gods",
+       "text": "In a world where a city's patron god might withdraw favour without explanation, wisdom poetry took up the problem of innocent suffering. Ludlul bel nemeqi, sometimes called the Babylonian Job, follows a righteous man struck down by illness and disgrace who can only conclude that the gods' purposes cannot be fathomed. Against despair the epics set practical wisdom: eat, drink, love your family and do good work."
+      }
      ]
     },
     {
@@ -416,6 +442,32 @@
        "guideUrl": null,
        "title": "Great Hymn to the Aten"
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "The Nile flood and renewal",
+       "text": "Egypt's wealth and calendar turned on the annual Nile flood laying down black silt, so renewal after apparent death became the master image of its literature. The sun god dies each evening and is reborn each morning, and the Pyramid Texts, Coffin Texts and Book of the Dead equip the dead for the same journey. Where Mesopotamia saw only dust, Egypt trusted that life rightly lived continued in a better field of reeds."
+      },
+      {
+       "point": "Maat and the weighed heart",
+       "text": "Egyptian thought was governed by maat, truth, balance and right order, upheld by the king and practised by every person. In the Book of the Dead the dead person's heart is weighed against the feather of truth, an image that turns ethics into a single unforgettable symbol. The Instruction of Ptahhotep teaches the same order as daily conduct: moderation, silence before superiors and kindness to the poor."
+      },
+      {
+       "point": "Collapse produces lament literature",
+       "text": "When the kingdom broke apart into rival dynasties, writers produced laments and prophecies about a world turned upside down. Ipuwer describes a land where the river is blood, the poor rise and the rich fall, and the Prophecy of Neferti foretells chaos before a saving king restores order. Political collapse created a new theme, the search for order in a disordered age, that runs through later literature."
+      },
+      {
+       "point": "The scribe's pen as status",
+       "text": "Literature belonged to the scribal class that administered the grain economy, and its favourite lesson is that the pen is a better living than any trade. The Instruction of Ptahhotep is a father's career advice to his son, and the Tale of the Eloquent Peasant makes a poor man's speech itself the weapon that wins him justice. Eloquence becomes a symbol of power available without birth or wealth."
+      },
+      {
+       "point": "The alphabet widens writing",
+       "text": "On the Levantine coast the alphabet was cut down to a few dozen signs that anyone could learn, first in the Sinai and then at Ugarit. The Baal Cycle, written in that alphabet, tells of the storm god's battles with Sea and Death, a seasonal myth of rain against drought. A simpler script meant myths, letters and trade records could travel further than the temple schools of Egypt or Babylon allowed."
+      },
+      {
+       "point": "One god, one hymn",
+       "text": "Akhenaten broke with centuries of religion by promoting the sun disc Aten as sole god, and the court literature changed with the theology. The Great Hymn to the Aten praises one creator through images of nature, chicks in the egg and fish in the river, rather than the deeds of many gods. A political and religious revolution produced a new kind of hymn, often compared with the biblical psalms."
+      }
      ]
     }
    ],
@@ -551,7 +603,33 @@
      ],
      "mnemonic": "Homer sang of war and wandering; Hesiod sang of gods and work.",
      "didYouKnow": "The Iliad covers only a few weeks in the tenth year of the Trojan War, and the Odyssey covers the last six weeks of Odysseus's ten years of wandering. Neither poem tells the whole story, yet both became the foundation of Greek education.",
-     "links": []
+     "links": [],
+     "contextualCriticism": [
+      {
+       "point": "Honour measured in prizes",
+       "text": "In a world where wealth was land, flocks and captured armour, a hero's honour was visible in the prizes he was given. The Iliad begins when Agamemnon takes Achilles' prize, the captive Briseis, and Achilles withdraws from battle to defend his honour. Cattle, armour and tripods are not decoration in these poems; they are the currency in which worth is counted."
+      },
+      {
+       "point": "Formulas are a technology",
+       "text": "Writing had only just returned to Greece, so the epics were composed in performance from stock phrases fitted to the metre. Epithets such as swift-footed Achilles and the wine-dark sea are the singer's tools, letting him build thousands of lines as he sang. The repeated phrase became the defining style of epic, and students can still see the joins where the formula does its work."
+      },
+      {
+       "point": "Greatness under fixed fate",
+       "text": "The poems assume a world ruled by fate, and their heroes are great precisely because they act knowing they cannot escape it. Achilles chooses a short life with undying fame over a long life without it, and Sarpedon's speech in the Iliad argues that men must fight in the front rank because death comes anyway. Fame, kleos, is the only immortality on offer."
+      },
+      {
+       "point": "Aristocratic quarrels, negotiated peace",
+       "text": "The Iliad is set among Bronze Age kings but was composed for audiences living under local lords and councils of aristocrats, so its quarrels over honour and authority spoke to contemporary politics. The Odyssey ends not with more killing but with a settlement between Odysseus and the families of the suitors. Both poems ask how small communities hold together when proud men collide."
+      },
+      {
+       "point": "Seafaring, trade and hospitality",
+       "text": "Greek settlers were founding colonies from Italy to the Black Sea, and the Odyssey is a seafaring poem of trade, plunder and dangerous hosts. Hospitality to strangers, xenia, is the moral test of every landing: the Phaeacians pass it, the Cyclops, who eats his guests, fails it completely. The sea voyage became a symbol of testing character that later literature never dropped."
+      },
+      {
+       "point": "Gods who behave like men",
+       "text": "Religion was ritual and custom rather than doctrine, with no scriptures and no priesthood teaching belief, so the poems could show gods who quarrel, deceive and take sides in battle. Later readers found this shocking, and Xenophanes was already complaining within a century that Homer made the gods steal, lie and commit adultery. The freedom of the portrayal is itself evidence of a religion without a creed."
+      }
+     ]
     },
     {
      "name": "Greek Period",
@@ -803,6 +881,32 @@
       {
        "title": "Glossary of Key Terms from The Republic by Plato",
        "url": "https://www.authormasoncarter.com/2026/07/glossary-of-key-terms-from-republic-by.html"
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "The polis puts itself on trial",
+       "text": "The independent city state made citizens argue about law in public, and tragedy put those arguments on stage. Antigone asks whether the law of the city can override the law of the gods, and the Oresteia ends with a trial that replaces blood vengeance with a court. The courtroom ending is a political symbol: the polis inventing justice to end the cycle of revenge."
+      },
+      {
+       "point": "Democracy trains the rhetoricians",
+       "text": "Athens' democracy gave ordinary citizens a voice in the assembly and the law courts, and those institutions trained the rhetoric that fills the period's prose. Thucydides fills his History of the Peloponnesian War with set speeches for and against war, and Herodotus weighs rival accounts like a man addressing a jury. Persuasion became a literary form because politics required it daily."
+      },
+      {
+       "point": "Tragedy born from Dionysus",
+       "text": "Tragedy grew out of the worship of Dionysus, performed at public festivals in theatres built with public money, with a chorus of citizens singing to the god. That origin explains the form: choral odes between scenes, masks, and plots that question the justice of the gods before the whole city. Empire's wealth, including the silver of Laurium, paid for the festivals where Aeschylus, Sophocles and Euripides competed."
+      },
+      {
+       "point": "Satire as political weapon",
+       "text": "A democracy that let citizens speak also let comic poets mock the powerful on stage. Aristophanes' The Birds builds a fantasy city in the sky that satirises Athenian empire building and litigiousness, and his other plays attack named politicians to their faces. Comedy became the safety valve and the watchdog of the polis at once."
+      },
+      {
+       "point": "Philosophy becomes literature",
+       "text": "Socrates, Plato and Aristotle turned argument into art: Plato's Republic is a dialogue that asks what justice is and what kind of city makes just men. Aristotle's Poetics is the first work of literary criticism, defining tragedy by plot, character and its power to purge pity and fear. When the city states fell to Macedon and then Rome, the Hellenistic schools turned philosophy inward, teaching how to live well when politics was no longer in citizen hands."
+      },
+      {
+       "point": "The outsider on stage",
+       "text": "Greek society rested on slavery and the exclusion of women and foreigners from citizenship, and its greatest plays keep returning to those shut out. Euripides' Medea gives a foreign woman the most formidable intelligence in the play and lets her indict the marriage system that betrayed her. Sappho's Ode to Aphrodite and Erinna's Distaff show women writing from inside a world that rarely let them publish."
       }
      ]
     },
@@ -1058,6 +1162,32 @@
       {
        "title": "Seneca: The Philosopher Ordered to Kill Himself",
        "url": "https://www.authormasoncarter.com/2026/08/seneca-philosopher-ordered-to-kill.html"
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Empire needs a founding myth",
+       "text": "Augustus rebuilt the state as a monarchy dressed in republican forms and paid poets to celebrate the new order. Virgil's Aeneid gives Rome a founding myth that runs from burning Troy to Augustus himself, making duty to the state, pietas, the hero's defining virtue. Horace's Odes praise the peace Augustus brought, and literature becomes part of the architecture of power."
+      },
+      {
+       "point": "Patronage shapes the poet's life",
+       "text": "Poets lived by patronage in an economy of conquest and provincial taxes, and Horace could write because Maecenas, the emperor's minister, gave him a farm. That dependence is written into the poems, which thank the patron while claiming independence. Satire, from Lucilius to Juvenal, answers from the other side, filling its pages with landlords, clients, legacy hunters and the price of bread in the crowded city."
+      },
+      {
+       "point": "Dangerous speech under emperors",
+       "text": "Under the emperors, frank politics could kill: Ovid was exiled to the Black Sea, Seneca was ordered to kill himself by Nero, and Tacitus wrote his Annals under rulers who punished honest speech. Writers learned indirection, setting criticism in the republican past or in myth. Censorship by fear produced the coded, ironic style that students meet in Tacitus and Juvenal."
+      },
+      {
+       "point": "Greek culture, Latin dress",
+       "text": "Rome took Greece in 146 BCE and then absorbed its literature wholesale: Plautus and Terence adapted Greek comedy for Roman stages, and Catullus modelled his lyrics on Sappho. Lucretius put the atomism of Epicurus into Latin verse in On the Nature of Things, arguing that the gods do not punish us and death is nothing to fear. Conquest made translation and adaptation the engine of Roman writing."
+      },
+      {
+       "point": "Stoicism for men without power",
+       "text": "When republican politics closed, philosophy became a guide to inner freedom rather than public action. Seneca's Letters to Lucilius make Stoicism a daily practice for busy men, and Marcus Aurelius wrote his Meditations in Greek in a military camp, reminding himself to do his duty and accept what he cannot change. The theme shifts from changing the state to governing the self."
+      },
+      {
+       "point": "The city writes its own satire",
+       "text": "A million people fed by the free grain dole, the annona, made Rome the first true metropolis, and its literature is urban to the core. Juvenal's Satires rage at rents, traffic, fires and social climbing, while Sulpicia's Elegies show a young woman of the elite writing love poetry in the same city. The crowd, the landlord and the dinner party became literary subjects because city life supplied them."
       }
      ]
     },
@@ -1329,7 +1459,33 @@
      ],
      "mnemonic": "The Fathers argued, the monks copied, and the Church outlived the empire.",
      "didYouKnow": "Perpetua's prison diary, written in Carthage in 203 CE while she waited to die in the arena, is the earliest surviving piece of writing by a Christian woman, and one of the earliest autobiographies in Latin. She was twenty-two, a new mother, and she wrote it herself.",
-     "links": []
+     "links": [],
+     "contextualCriticism": [
+      {
+       "point": "Persecution creates martyr literature",
+       "text": "Christianity began as a religion the Roman state distrusted, and intermittent persecution produced a new genre, the passion of the martyr. Perpetua's account of her imprisonment and death in the arena at Carthage in 203 turns execution into witness, and Tertullian's Apology answers the charge that Christians were enemies of the state. The arena, meant to shame the faith, became its most powerful symbol."
+      },
+      {
+       "point": "The codex carries the faith",
+       "text": "The codex, pages of parchment bound between covers, overtook the roll in the second and third centuries, and Christians adopted it early because it made the Scriptures easier to carry, search and read aloud. A portable book helped fix the canon of Scripture and let Jerome's Vulgate become the standard Latin Bible of the West. Technology quietly decided which texts survived."
+      },
+      {
+       "point": "Councils turn doctrine into drama",
+       "text": "After Constantine, Christianity became the state religion, and the great councils at Nicaea in 325 and Chalcedon in 451 argued about the nature of Christ while emperors watched. Athanasius was exiled repeatedly for defending the Nicene faith against the Arians, and his On the Incarnation is theology written as a campaign document. Creeds, anathemas and exile letters are the political literature of this age."
+      },
+      {
+       "point": "Desert poverty against city wealth",
+       "text": "As wealth flowed into the Church and bishops became great landowners, the monastic movement answered by turning poverty into a way of life in the Egyptian desert. John Chrysostom preached against the rich of Constantinople, and Augustine's Confessions turns the same tension inward, telling how one man's ambition and desire were unmade. The monastery became the library of the Middle Ages precisely because it renounced the world."
+      },
+      {
+       "point": "Rome falls, the Church remains",
+       "text": "The sack of Rome and the fall of the Western Empire in 476 forced Christian writers to explain how God's city could outlast the earthly one, the argument Augustine made after the sack of 410. Boethius, writing the Consolation of Philosophy in prison while awaiting execution, gave the age its enduring symbol, the wheel of Fortune that raises and casts down kings. Bishops such as Ambrose became rulers of their cities in all but name, and the Church outlived the empire that had persecuted it."
+      },
+      {
+       "point": "Hymns and pilgrims, a people's literature",
+       "text": "Doctrine was argued by bishops, but ordinary believers sang and travelled: Ambrose composed hymns for congregational singing in Milan, partly to hold his flock against Arian rivals. Egeria's Pilgrimage to the Holy Land records a woman's journey to the biblical sites in plain, observant prose, and Proba stitched Virgil's lines into a Christian cento. A new reading public produced new forms, the hymn, the pilgrim account and the biblical retelling."
+      }
+     ]
     }
    ]
   },
@@ -1514,6 +1670,32 @@
        "title": "Maxims I (gnomic verses)",
        "author": "Anonymous",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Exile, the worst fate",
+       "text": "In a world where safety meant a lord, a hall and kin, exile was social death, and it became the central wound of Old English poetry. Deor consoles himself with a catalogue of sufferers while he sits landless after losing his lord's favour, and the exile theme he voices will deepen in later elegies such as The Wanderer."
+      },
+      {
+       "point": "Fate against fame",
+       "text": "The philosophy of wyrd, inescapable fate, produced a heroic bargain that the poems repeat: since death cannot be avoided, a man should buy lof, lasting fame, with courage. The Fight at Finnsburg and Waldere praise warriors who fight on when the outcome is already hopeless, because the song remembers what fate destroys."
+      },
+      {
+       "point": "The scop as living archive",
+       "text": "With no books, memory was the library, and the travelling scop carried the past in alliterative, formulaic verse built for recall. Widsith lists the peoples and kings its singer claims to have visited, turning geography and genealogy into entertainment that gave new English kingdoms an ancient ancestry."
+      },
+      {
+       "point": "Kennings from a warrior economy",
+       "text": "Wealth in rings, weapons and ships shaped the poetic diction itself: the sea is the whale road, a king is a ring giver, battle is a storm of swords. These kennings in Waldere and The Fight at Finnsburg are not decoration but the vocabulary of a gift economy in which generosity held the war band together."
+      },
+      {
+       "point": "Old gods in the language",
+       "text": "Pagan religion survives inside the words themselves, in weekday names from Woden, Thunor and Tiw and in the Rune Poem, where each rune carries lore, season and warning. The Nine Herbs Charm shows the same layering, as older healing magic is written down beside Christian prayer."
+      },
+      {
+       "point": "A conquered people's lament",
+       "text": "Settlement looked different from the British side, and Y Gododdin mourns British warriors destroyed by the English at Catraeth. Gildas, writing De Excidio, blamed British sin for the Saxon invasions, founding the habit of reading invasion as moral judgement that English writers would inherit."
       }
      ]
     },
@@ -1720,6 +1902,32 @@
        "author": "Alcuin",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Christ as a lord",
+       "text": "Conversion entered a heroic culture, so poets recast the new faith in hall language: Christ is a lord, his apostles loyal thanes, and heaven a mead hall. Exodus turns the Israelites into a war band on the march, and Caedmon's Hymn praises God as the guardian of heaven in the diction of praise poetry."
+      },
+      {
+       "point": "The cross speaks",
+       "text": "Monasteries carved verse on stone crosses, and The Dream of the Rood lets the cross narrate the Crucifixion as a loyal retainer wounded with its lord. The Ruthwell Cross carries lines of the poem in runes, so technology, sculpture and theology meet in a single speaking object."
+      },
+      {
+       "point": "Monasteries saved the heroes",
+       "text": "Pagan heroic verse survived only because Christian scribes copied it, which is why Beowulf, with its monsters, feuds and funeral pyres, comes down in a monastic manuscript. The poem's own tension, heroic glory judged by Christian hindsight, mirrors the culture that preserved it."
+      },
+      {
+       "point": "History as national education",
+       "text": "Bede's Ecclesiastical History reads the English past as God's schooling of a people, from pagan darkness to a church sending missionaries abroad. The work created the very idea of the English as one Christian nation, and Alfred later had it translated for the same purpose."
+      },
+      {
+       "point": "Women ruling double monasteries",
+       "text": "Abbesses such as Hild of Whitby governed men and women, trained bishops and hosted the Synod of Whitby, and that authority echoes in the literature. Cynewulf's Juliana and Elene celebrate women who defy pagan rulers, while the letters of Leoba and Eangyth are among the earliest surviving writing by English women."
+      },
+      {
+       "point": "Wyrd under providence",
+       "text": "Germanic fate did not vanish at conversion but was placed under God's rule, so Beowulf can say that fate often saves an undoomed man when his courage holds. The blending of wyrd and providence becomes the characteristic tension of Old English Christian poetry."
+      }
      ]
     },
     {
@@ -1918,7 +2126,33 @@
      ],
      "readMore": null,
      "themesArticle": null,
-     "styleArticle": null
+     "styleArticle": null,
+     "contextualCriticism": [
+      {
+       "point": "Correct books, correct worship",
+       "text": "Charlemagne's court treated textual accuracy as statecraft, since errors in the Bible and liturgy meant errors in worship across an empire. Alcuin's De orthographia and the revised texts from Tours made grammar a political instrument, and the clear Carolingian minuscule let a book be read from York to Rome."
+      },
+      {
+       "point": "Glossaries, the first dictionaries",
+       "text": "Monastic schools compiled glossaries to unlock Latin, and those word lists grew into the first dictionaries and encyclopedias. Isidore's Etymologiae, copied everywhere in Carolingian scriptoria, and Rabanus Maurus's De rerum naturis gathered all knowledge between covers for teachers who had no library to browse."
+      },
+      {
+       "point": "Empire needs a Roman mirror",
+       "text": "A Frankish king crowned emperor in 800 required a literature of legitimacy, so Einhard modelled his Vita Karoli Magni on Suetonius and Notker turned Charlemagne into an anecdotal, proverbial ruler. The Franks are presented as heirs of Rome, and biography becomes propaganda with classical polish."
+      },
+      {
+       "point": "Theology could be dangerous",
+       "text": "Where doctrine was machinery of rule, ideas could be crimes: Gottschalk's teaching on double predestination got him flogged, imprisoned and his books burned. The controversy shows philosophy in this age as a hard public argument about grace and freedom, with the state enforcing the verdict."
+      },
+      {
+       "point": "A mother writes the textbook",
+       "text": "Dhuoda's Liber manualis, written for her son taken as a hostage at court, turns maternal anxiety into a manual of conduct, prayer and loyalty. It is the first book by a laywoman in the medieval West, proof that the palace school culture reached beyond monks."
+      },
+      {
+       "point": "The Gospel in heroic dress",
+       "text": "Missionaries to the Saxons needed a Christ their hearers could follow, so the Heliand retells the Gospels in Old Saxon alliterative verse, with Christ as a lord and the apostles as his thanes. Conversion literature borrowed the heroic form exactly as Caedmon had done in Northumbria."
+      }
+     ]
     },
     {
      "name": "Alfredian Revival",
@@ -2098,6 +2332,28 @@
        "title": "Laws of Alfred",
        "author": "King Alfred",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Translation as rebuilding",
+       "text": "With monasteries burned and clergy unable to read Latin, Alfred turned translation into government: Gregory's Pastoral Care sent to every bishopric, Boethius and Augustine turned into English. The vernacular itself became an instrument of rule, carrying Christian learning faster than schools could teach Latin."
+      },
+      {
+       "point": "The Chronicle invents England",
+       "text": "The Anglo-Saxon Chronicle, begun in Alfred's circle, records the Viking wars year by year and quietly creates a single English story out of separate kingdoms. Annals kept in several centres gave the new kingdom a shared written memory, and later entries such as Brunanburh celebrate its victories in verse."
+      },
+      {
+       "point": "Boethius for a defeated king",
+       "text": "Alfred had hidden in the Somerset marshes in 878, and his Boethius translation thinks aloud about fortune, free will and the good ruler from inside that experience. His added examples and questions make it the first sustained philosophical prose in English, consolation written by a king who had known defeat."
+      },
+      {
+       "point": "Heroines against invaders",
+       "text": "Judith, copied in the Beowulf manuscript, praises a woman who beheads the enemy general Holofernes, and The Battle of Brunanburh sings Athelstan's victory over a coalition of invaders. In an age of Viking attack, biblical and historical deliverance became the same theme in the old heroic manner."
+      },
+      {
+       "point": "A written standard for a kingdom",
+       "text": "Alfred's scriptoria fixed a West Saxon written standard that scribes followed for a century, so spelling itself became a sign of unity. The Old English Orosius and Bede extended that standard to world history, placing England inside a universal Christian narrative."
       }
      ]
     },
@@ -2296,6 +2552,28 @@
        "title": "Wonders of the East",
        "author": "Anonymous",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Plain English as doctrine",
+       "text": "Reform required teaching priests and people who had no Latin, so Aelfric wrote Catholic Homilies and Lives of Saints in clear, rhythmic English and the first grammar of the language. His trust that plain English could carry doctrine without distortion is a philosophy in itself, and his works were copied across the monastic network."
+      },
+      {
+       "point": "Invasion read as sin",
+       "text": "Renewed Viking attacks from the 980s produced Wulfstan's Sermon of the Wolf, which lists treachery, famine and massacre as symptoms of national sin in the tradition of Gildas and Bede. The sermon joins pulpit and council, since Wulfstan also drafted laws, and moral diagnosis becomes political remedy."
+      },
+      {
+       "point": "Loyalty unto death, recorded",
+       "text": "The Battle of Maldon commemorates Byrhtnoth's defeat in 991 and the retainers who refused to flee after his death, the heroic code performed one last time against a new kind of enemy. The poem's famous resolve, that heart and courage must grow as strength fails, is the old ethic conscious of its own doom."
+      },
+      {
+       "point": "Elegy inside the anthology",
+       "text": "The Exeter Book, copied in this reforming age, preserves The Wanderer, The Seafarer and The Wife's Lament, where the lordless exile of earlier centuries now speaks within a Christian frame. Earthly glory passes, the poems conclude, and stability is found only in heaven, so the elegiac theme is answered rather than abandoned."
+      },
+      {
+       "point": "The book as treasure",
+       "text": "Monastic wealth showed in Winchester style illumination and in great codices such as the Beowulf manuscript, copied around 1000. Byrhtferth's Enchiridion maps the year, the body and the cosmos in diagrams on one page, turning computus into a visual philosophy of order."
       }
      ]
     }
@@ -2521,6 +2799,32 @@
        "author": "Gerald of Wales",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Three languages, one island",
+       "text": "After 1066 French ruled the court, Latin the church and school, and English the hearth, and literature split along those lines. Marie de France wrote her Lais for a French-speaking court, Clemence of Barking translated a saint's life for her nuns, while the Peterborough Chronicle kept English annals alive in the cloister."
+      },
+      {
+       "point": "Arthur legitimises conquerors",
+       "text": "Geoffrey of Monmouth's Historia Regum Britanniae gave Norman kings a splendid British past centred on Arthur, and Wace turned it into French verse for courtly readers. A conquered island's legends were repackaged to flatter its new rulers, and in the process Arthur became Europe's property."
+      },
+      {
+       "point": "English answers back",
+       "text": "Layamon's Brut retold the British story in English alliterative verse for a Worcestershire audience, carrying the old metre into a new language situation. The Ormulum, with its obsessive spelling system, shows an English writer engineering orthography so readers would pronounce the gospel correctly."
+      },
+      {
+       "point": "Kings bound by law",
+       "text": "Conflict between crown and church in the Becket controversy produced John of Salisbury's Policraticus, which argues that even kings are bound by law and that a tyrant may be resisted. Political philosophy in this period is born from institutional struggle, not abstract speculation."
+      },
+      {
+       "point": "Chivalry as a moral code",
+       "text": "The Norman knightly class brought courtesy, loyalty and service to ladies as ideals, and romance became the form that tested them. Marie de France's Lais stage love against feudal duty in miniature, asking what a knight owes to his lord, his lady and his own name."
+      },
+      {
+       "point": "Domesday, the empire of record",
+       "text": "William's survey of 1086 was an information technology of conquest, recording land, mills and ploughs across England. The chroniclers William of Malmesbury and Henry of Huntingdon inherited that documentary habit, weighing evidence and judging kings with a new historical conscience."
+      }
      ]
     },
     {
@@ -2728,6 +3032,32 @@
        "author": "Anonymous",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Confession creates a literature",
+       "text": "The Fourth Lateran Council of 1215 required yearly confession, and pastoral manuals, sermons and saints' lives in English flooded out to teach priests and people. Robert Mannyng's Handlyng Synne, written for laypeople who knew no Latin or French, shows the new reading public being created by church discipline."
+      },
+      {
+       "point": "English heroes against French knights",
+       "text": "As the aristocracy became English in interest after the loss of Normandy, romance supplied native heroes: Havelok the Dane and King Horn rise from exile to thrones by loyalty and strength. Their stories answer French Arthurian knights with English kingship tested by fortune."
+      },
+      {
+       "point": "The enclosed woman as reader",
+       "text": "Ancrene Wisse guides anchoresses with psychological subtlety, mapping the inner life as a castle to be guarded, and Seinte Katerine offers a virgin martyr who out-argues philosophers. A female devotional readership shaped some of the finest prose of the age, though no named woman author survives."
+      },
+      {
+       "point": "A household book of everything",
+       "text": "The Harley Lyrics sit in a miscellany with romances and fabliaux, one costly manuscript serving a whole household's tastes, sacred and bawdy together. Romance in couplets and tail rhyme was built for reading aloud, entertainment technology for gentry halls rather than courts."
+      },
+      {
+       "point": "Debate as a way of thinking",
+       "text": "The Owl and the Nightingale argues solemnity against joy in the mouths of two birds, and allegorical debate becomes the period's characteristic philosophy. Sir Orfeo blends classical myth with fairy otherworld, showing romance absorbing every story the culture could reach."
+      },
+      {
+       "point": "Dialect on the page",
+       "text": "With no written standard, spelling followed local speech so closely that writers apologised for their dialect, and the flood of French loanwords remade English vocabulary. The language of Havelok and the Harley Lyrics is visibly becoming the English of Chaucer."
+      }
      ]
     }
    ]
@@ -2934,6 +3264,32 @@
        "author": "Anonymous",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Plague loosens the old order",
+       "text": "The Black Death of 1348 to 1349 killed perhaps a third of England, raised wages and loosened serfdom, and the poems argue about the money economy that followed. Winner and Waster debates spending against saving, while Piers Plowman attacks bribes, false measures and pardons for sale."
+      },
+      {
+       "point": "The ploughman becomes a banner",
+       "text": "Langland's honest ploughman, searching for a just order among king, commons and church, escaped the poem and became a rallying name in the Peasants' Revolt of 1381. Allegory here is not escapism but political language dangerous enough to be borrowed by rebels."
+      },
+      {
+       "point": "The pentangle tested by a game",
+       "text": "Sir Gawain and the Green Knight sets chivalric truth, drawn as an endless knot on Gawain's shield, against a provincial court's games of exchange and a green girdle kept from fear. Honour is measured not in battle but in honesty, a chivalric philosophy for an age that doubted courts."
+      },
+      {
+       "point": "Grief argues with heaven",
+       "text": "Pearl stages a father debating his dead daughter, now a maiden in heaven, about grace, reward and the fairness of salvation. Plague and early death made the theology of loss urgent, and the poem turns private grief into formal disputation."
+      },
+      {
+       "point": "Regional English against London",
+       "text": "These poets write a dense western and northern alliterative line, rich in synonyms for man, horse and battle, against the rising standard of the capital. The old metre itself becomes regional pride, and most of the works survive in single manuscripts, close to loss."
+      },
+      {
+       "point": "Arthur as mirror for kings",
+       "text": "The alliterative Morte Arthure makes Arthur a conquering emperor whose pride brings ruin, written while Edward III's French wars taxed the realm. Fortune's wheel, turning through all these poems, raises conquerors and humbles ploughmen alike."
+      }
      ]
     },
     {
@@ -3126,6 +3482,32 @@
        "title": "The Testament of Love",
        "author": "Thomas Usk",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Pilgrimage as social frame",
+       "text": "Pilgrimage was the one journey that mixed every estate, so Chaucer put knight, miller, pardoner and prioress on the road to Canterbury and let them judge one another. The frame turns a devotional practice into a portrait of a whole society arguing about precedence, money and morals."
+      },
+      {
+       "point": "Satire from inside the church",
+       "text": "Wycliffe's followers attacked pilgrimage, pardons and clerical wealth, and Chaucer's Pardoner and Friar embody exactly those abuses while confessing them with pride. The Wycliffite Bible, translated into English in the same decades, shows the pressure to put scripture beyond clerical control."
+      },
+      {
+       "point": "Irony as survival",
+       "text": "Richard II's court rewarded poets and destroyed patrons, and Chaucer's habit of saying dangerous things in other men's voices is a political survival skill. Gower, who turned to praise Henry IV after 1399, shows the same adjustment made openly."
+      },
+      {
+       "point": "Mysticism beside satire",
+       "text": "The same age that mocks pardoners produced Julian of Norwich's Revelations of Divine Love and The Cloud of Unknowing, teaching prayer beyond images and words. Julian's assurance that all shall be well answers plague, revolt and schism with a theology of love written by an enclosed woman."
+      },
+      {
+       "point": "Fortune's wheel in love",
+       "text": "Chaucer translated Boethius and returned all his life to fortune and free will: Troilus and Criseyde watches love rise and fall on the wheel, and the Knight's Tale orders chaos through Theseus's speech on the chain of love. The Wife of Bath answers authority with experience, putting her own life first."
+      },
+      {
+       "point": "London English becomes literature",
+       "text": "Migration, administration and trade made London speech the coming standard, and Chaucer's rhyme royal and heroic couplets gave it supple forms for narrative. His Treatise on the Astrolabe shows the same vernacular confidence applied to science for his son."
       }
      ]
     },
@@ -3345,6 +3727,32 @@
        "title": "The Dictes or Sayengis of the Philosophres",
        "author": "William Caxton",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Two roses become symbols",
+       "text": "The Wars of the Roses turned dynastic badges into literature's most durable emblem: the white rose of York and the red rose of Lancaster, plucked as pledges of allegiance in the Temple garden scene Shakespeare later invented. Civil war supplied the symbol, and the Tudor marriage of Henry VII and Elizabeth of York fused them into the Tudor rose of union."
+      },
+      {
+       "point": "Arthur for a broken realm",
+       "text": "Malory gathered the Arthurian story in prison while England tore itself apart, and Le Morte d'Arthur reads as a mirror of fellowship destroyed by pride, adultery and faction. Caxton printed it in 1485, the year the wars ended, selling a united chivalric past to a realm that needed one."
+      },
+      {
+       "point": "Print chooses the standard",
+       "text": "Caxton's Westminster press from 1476 made hundreds of identical copies where a scribe made one, and his spelling choices, following Chancery English, helped fix the written standard. A printer selecting titles for merchants and gentry replaced the patron as literature's gatekeeper."
+      },
+      {
+       "point": "Plague art and the danse macabre",
+       "text": "A century after the Black Death, church walls across Europe showed Death leading pope, emperor, merchant and child in one dance, and the mystery plays staged judgement before whole towns. The York plays and the Wakefield Second Shepherds' Play mix that memento mori with comedy and civic pride."
+      },
+      {
+       "point": "A merchant's wife defends her visions",
+       "text": "Margery Kempe dictated her Book of pilgrimages, tears and confrontations with bishops, negotiating a religious life outside the cloister in a town economy of trade and travel. Her self defence before authority is among the earliest English autobiographies, and it survives in a single manuscript."
+      },
+      {
+       "point": "Letters as literature of survival",
+       "text": "The Paston Letters show a Norfolk family steering through lawsuits, land disputes and civil war by writing constantly to one another. Private correspondence becomes historical evidence and, in its vivid bargaining and anxiety, a new kind of English prose."
       }
      ]
     }
@@ -3575,6 +3983,28 @@
        "title": "Magnyfycence",
        "author": "John Skelton",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Print Puts Scripture in English",
+       "text": "The press turned Tyndale's wish that the ploughboy should know scripture into a physical fact, as English New Testaments printed abroad were smuggled into England in bales of cloth. The symbol of the open English Bible runs through the period's writing, from Tyndale's own plain, muscular prose to Cranmer's Book of Common Prayer, whose phrases entered everyday speech. Students can hear the new medium in the prayer book's cadences, written to be read aloud to whole parishes."
+      },
+      {
+       "point": "Dissolution and the Enclosing Sheep",
+       "text": "The dissolution of the monasteries and the enclosing of common land for sheep pasture created new fortunes and new poverty at the same time. More made the change into an enduring symbol in Utopia, where sheep that were once mild now devour men and fields alike. The island commonwealth without private property is the mirror image of Tudor England, and its force comes directly from the land hunger of the 1530s."
+      },
+      {
+       "point": "Court Danger Codes the Lyric",
+       "text": "At Henry VIII's court a wrong word could mean the Tower, so Wyatt and Surrey turned desire and ambition into coded images. Wyatt's hind with a collar warning that she belongs to Caesar lets readers feel the danger of pursuing a woman the king claims, without naming anyone. Tottel's Miscellany later printed these court poems for the public, turning private risk into the founding style of the English love lyric."
+      },
+      {
+       "point": "Humanism Borrows Classical Forms",
+       "text": "Going back to the sources meant borrowing their shapes: More writes a Latin dialogue about an island, Erasmus lets Folly praise herself in a mock oration, and Surrey translates Virgil's Aeneid into a new unrhymed line. That experiment, blank verse, became the great instrument of English drama in the next generation. Classical imitation was not decoration here but a claim that English could carry the same weight as Latin."
+      },
+      {
+       "point": "Conscience Becomes a Theme",
+       "text": "The break with Rome forced writers to choose between king and conscience, and the choice itself became literature. More's execution in 1535, Catherine Parr's Prayers or Meditations for a reformed private devotion and Margaret More Roper's translation of Erasmus all show faith moving inward, into the study and the closet. Elyot's Boke Named the Governour answers from the other side, training gentlemen whose learning serves the commonwealth."
       }
      ]
     },
@@ -3815,6 +4245,32 @@
        "author": "Mary Sidney Herbert",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Print Sparks the Sonnet Craze",
+       "text": "Sidney's Astrophil and Stella circulated in manuscript among courtiers, but its printing in 1591 set off a fashion: Daniel's Delia and a flood of sonnet sequences followed within a few years. Print turned a courtly game of praise into a public performance of longing, and the beloved's name became a title page selling point. The sequence form, one lover arguing with himself sonnet by sonnet, is a product of the bookstall as much as of Petrarch."
+      },
+      {
+       "point": "Armada Pride Makes Gloriana",
+       "text": "War with Catholic Spain gave Spenser his central symbols: Elizabeth as Gloriana, the Faerie Queene herself, and Duessa, the false church in scarlet, deceiving knights who stand for England. After the Armada of 1588 such allegory let readers see national danger and deliverance inside a romance. The Faerie Queene is patriotic argument wearing the armour of chivalry, which is why its knights fight theological and political enemies at once."
+      },
+      {
+       "point": "Playhouse Business Breeds Revenge",
+       "text": "The public playhouses built from 1576 needed strong plots for two thousand standing customers, and revenge, ghosts and madness sold tickets. Kyd's Spanish Tragedy fixed the pattern of the revenger crying for justice in a corrupt court, and Marlowe's Tamburlaine and Doctor Faustus made overreaching ambition itself the spectacle. Professional playwrights writing for a commercial stage, not a patron's hall, explain the speed, violence and intellectual daring of the form."
+      },
+      {
+       "point": "Predestination Haunts Doctor Faustus",
+       "text": "In a Protestant England arguing over election and reprobation, Faustus selling his soul became more than a folk tale. His despair, knowing the doctrine of repentance yet unable to perform it, dramatises the anxiety of believers who feared they were damned already. The Good and Evil Angels arguing over his shoulder are theology turned into stage machinery, and the audience's own sermons supplied the vocabulary."
+      },
+      {
+       "point": "Pastoral Disguises Court Politics",
+       "text": "Censorship and patronage taught writers to dress real people as shepherds. Sidney's Arcadia and Spenser's pastoral voices praise, blame and plead for favour under a greenwood disguise that insiders could decode and authorities could ignore. The shepherd's pipe thus became a political instrument, and the gap between the innocent scene and the courtly meaning is where the meaning lives."
+      },
+      {
+       "point": "Voyages Feed the Imagination",
+       "text": "Privateering, exploration and Raleigh's Discoverie of Guiana put gold cities and strange coasts into London print. Spenser's knights sail between islands of temptation, and Isabella Whitney's farewell to London catalogues the commercial city street by street, showing a woman writer claiming the new urban marketplace as her subject. Empire was still mostly a promise in this period, but literature already spends it."
+      }
      ]
     },
     {
@@ -4053,6 +4509,32 @@
        "author": "Francis Bacon",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Two Roses Become Civil War",
+       "text": "The red rose of Lancaster and the white rose of York turned the Wars of the Roses into a symbol every playgoer could read at sight. In Henry VI Shakespeare invents the Temple Garden scene where nobles pluck red or white roses to declare their sides, and Richard III ends with the two houses united under the Tudors. An event of the previous century became the stage emblem of a divided nation, and of the legitimacy that healed it."
+      },
+      {
+       "point": "Gunpowder Plot Shadows Macbeth",
+       "text": "After the Gunpowder Plot of 1605, equivocation, witches and a murdered king were not neutral subjects. Macbeth flatters James I through Banquo's line of kings while warning that ambition and prophecy destroy the usurper, and the Porter's jokes about equivocation point straight at the trials of the plotters. Succession anxiety under a king who wrote on witchcraft and divine right gives the tragedy its political charge."
+      },
+      {
+       "point": "Colonisation Sails into The Tempest",
+       "text": "English voyages and the wreck of the Sea Venture on Bermuda in 1609 fed directly into The Tempest, with its island, its spirits and Caliban claiming the land was his by inheritance. Prospero ruling through books and Ariel's labour mirrors the colonist's mixture of learning, force and dependence on the native. Students can read the play as the moment overseas empire enters English drama as symbol and argument."
+      },
+      {
+       "point": "City Money Fills Comedy",
+       "text": "Joint stock companies, projectors and colonial ventures made Londoners hungry for schemes, and Jonson turned that hunger into Volpone's legacy hunting and The Alchemist's fake philosopher's stone. The con men sell exactly what the new economy promised, sudden wealth without labour, and their victims queue up to be gulled. City comedy is the sound of a commercial capital laughing at its own greed."
+      },
+      {
+       "point": "Silent Heaven in Revenge Tragedy",
+       "text": "Webster's Duchess of Malfi and Middleton's Changeling set their horrors in Catholic Italy, a safe distance from Jacobean London, yet the darkness is local: courts where providence seems absent and women are destroyed by the men who claim to guard their honour. The displaced setting is itself a contextual device, letting playwrights stage tyranny, lust and corruption that could not be shown at home. Revenge fills the space where justice and heaven fail to act."
+      },
+      {
+       "point": "Print Fixes the Canon",
+       "text": "The First Folio of 1623, a commercial gamble gathering thirty six of Shakespeare's plays, changed what a playwright was: an author whose works could be collected like a classic. Half the plays survive only because fellow actors and printers thought the volume would sell. The book trade thus decided the canon students still study, a reminder that context preserves as well as produces literature."
+      }
      ]
     },
     {
@@ -4269,6 +4751,28 @@
        "author": "Anne Bradstreet",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "New Science Supplies the Conceits",
+       "text": "Compasses, maps, fleas and the circulation of the blood gave metaphysical poets their startling comparisons, because their readers lived among instruments and discoveries. Donne's lovers as the two legs of a compass argue like geometry, and his line that the new philosophy calls all in doubt registers astronomy unsettling the old cosmos. The conceit is contextual criticism in miniature: a whole world picture compressed into one image."
+      },
+      {
+       "point": "Church Architecture Shapes The Temple",
+       "text": "Laud's ceremonial Church of England and Puritan resistance to it made the church building itself an argument. Herbert answers by building The Temple as a church in verse, with poems shaped like an altar and wings, so that devotion is something the reader walks through. Crashaw's burning Catholic imagery and Aemilia Lanyer's Salve Deus Rex Judaeorum, defending women from Eve onwards, show the same religious conflict producing opposite styles."
+      },
+      {
+       "point": "Manuscript Circles Make the Lyric",
+       "text": "Much of this poetry travelled by hand among friends before it reached print, Donne's Songs and Sonnets appearing only after his death in 1633. Katherine Philips built a society of friendship whose poems circulated as tokens of loyalty, especially precious as civil war divided families. The intimate, argumentative lyric, spoken to one listener who is expected to answer back, is the form of that coterie world."
+      },
+      {
+       "point": "Loyalty and Rosebuds before War",
+       "text": "Caroline poets wrote grace and gallantry for a court heading towards catastrophe, and the shadow gives their pleasure its edge. Herrick gathering rosebuds while he may, Lovelace writing that stone walls do not a prison make from a cell in 1642, and Carew's polished court songs all turn loyalty and carpe diem into a style. When war scattered the court, the style became an emblem of the lost world itself."
+      },
+      {
+       "point": "Migration Carries Poetry to America",
+       "text": "Puritan emigration carried English verse across the Atlantic, and Anne Bradstreet's The Tenth Muse, published in London in 1650, writes of childbirth, fire and faith from a Massachusetts household. Milton's Comus and Lycidas show the same seriousness at home, attacking corrupt clergy and defending chastity under aristocratic entertainment. The Atlantic world and the coming revolution are already inside the lyric."
+      }
      ]
     },
     {
@@ -4484,6 +4988,28 @@
        "title": "Eikonoklastes",
        "author": "John Milton",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Closed Theatres, Open Presses",
+       "text": "Parliament closed the theatres in 1642 under Puritan pressure against stage plays, and drama's energy fled into pamphlets, newsbooks and prose argument. Milton's Areopagitica answers the companion censorship, Parliament's licensing order, by demanding that truth meet falsehood in open encounter. The period's characteristic forms, the tract, the ode and the political treatise, are what literature becomes when the playhouse is shut and the press is free."
+      },
+      {
+       "point": "A King's Image Fought in Print",
+       "text": "After Charles I was executed in 1649, royalists circulated Eikon Basilike, the king's supposed meditations, to make him a martyr in print. Milton's Eikonoklastes, the image breaker, replies point by point, recognising that the symbol of the suffering king was now more powerful than any army. Marvell's Horatian Ode holds the same moment in balance, admiring Cromwell while remembering the king on the scaffold."
+      },
+      {
+       "point": "Levellers and Diggers Reimagine Property",
+       "text": "War radicalised ordinary soldiers and labourers, and their pamphlets turned context into doctrine. Lilburne demanded a written constitution in England's New Chains Discovered, while Winstanley's Diggers dug common land and called the earth a common treasury. The spade on St George's Hill became a symbol as potent as any in poetry: an argument about property made with the body."
+      },
+      {
+       "point": "Fear Builds Hobbes's Leviathan",
+       "text": "Hobbes wrote Leviathan in exile from the horror of civil war, and the book's famous frontispiece shows a giant sovereign composed of tiny subjects, holding sword and crozier. The image is the argument: only a power that contains everyone can stop the war of all against all. Milton's opposite trust in conscience and free debate, and Winstanley's attack on property, make the period the founding argument of English political thought."
+      },
+      {
+       "point": "Women Write the War",
+       "text": "With men at war and print suddenly open, women recorded and judged the conflict from both sides. Lucy Hutchinson's Memoirs defend her Puritan husband and the republic, Margaret Cavendish's Poems and Fancies claims a royalist woman's right to philosophy and atoms, and Katherine Philips keeps a society of friendship above party. Their writing shows the war entering the household, where much of its cost was paid."
       }
      ]
     }
@@ -4742,6 +5268,32 @@
        "author": "John Locke",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Actresses Transform the Stage",
+       "text": "When the theatres reopened in 1660 after eighteen years of closure, women acted on the public stage for the first time, and comedy changed around them. Behn's The Rover, Etherege's Man of Mode and Congreve's Way of the World give heroines wit as sharp as the heroes', often in breeches roles that played with the novelty. The reaction against Puritan censorship is audible in the period's sexual frankness, which is itself a political statement."
+      },
+      {
+       "point": "Persecution Makes the Pilgrim",
+       "text": "The Clarendon Code drove dissenters from their pulpits, and Bunyan wrote The Pilgrim's Progress during twelve years in Bedford gaol for unlicensed preaching. Christian's journey from the City of Destruction to the Celestial City turns the dissenter's experience, burden, persecution and narrow escape, into allegory any reader could inhabit. The most widely read English book of the age is a product of religious repression."
+      },
+      {
+       "point": "Defeat Produces Paradise Lost",
+       "text": "Milton published Paradise Lost in 1667, blind, poor and out of favour after the republic he served had collapsed. Satan's rebellion, debated in a parliament of fallen angels, lets readers argue about tyranny, liberty and obedience inside a biblical epic that could not be prosecuted as politics. Justifying the ways of God to men meant explaining why the good cause had lost, which is why the poem still argues with its readers."
+      },
+      {
+       "point": "Biblical Allegory Fights Exclusion",
+       "text": "The Popish Plot and the attempt to exclude James from the succession made direct political writing dangerous, so Dryden mapped the crisis onto scripture in Absalom and Achitophel. Charles becomes David, Monmouth the rebellious Absalom, and Shaftesbury the false counsellor, letting every reader decode the satire while the poet kept deniability. Allegory here is not medieval habit but a weapon chosen under pressure."
+      },
+      {
+       "point": "Empire and Slavery Enter Fiction",
+       "text": "Colonial trade in sugar, tobacco and enslaved people enriched the London that filled the theatres, and Behn's Oroonoko confronts that wealth with the story of an African prince enslaved in Surinam. The novella's sympathy and its contradictions, admiring its hero while accepting the slave system around him, show context working inside a text rather than simply behind it. Students meet the empire's profits and its human cost on the same page."
+      },
+      {
+       "point": "Plain Style and Women's Reason",
+       "text": "The Royal Society demanded a plain prose for reporting experiments, and Locke's Essay argued the mind begins as a blank sheet written on by experience. Mary Astell turned that rational climate to account in A Serious Proposal to the Ladies, arguing that women with rational souls deserved serious education. Cavendish's Blazing World answers from the other direction, inventing a utopia where a woman rules and lectures the learned societies."
+      }
      ]
     },
     {
@@ -4978,6 +5530,28 @@
        "author": "Susanna Centlivre",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Copyright Creates the Professional Author",
+       "text": "The Statute of Anne in 1710 gave authors copyright in their work for the first time, and Pope grew rich selling subscription editions of Homer to readers who paid in advance. The same market produced the hack writers Pope savages in The Dunciad, dunces churning copy for booksellers. Professional authorship, with its dignity and its drudgery, is the economic context behind both the polish and the satire of the age."
+      },
+      {
+       "point": "Coffee Houses Brew The Spectator",
+       "text": "For a penny a dish, coffee houses sold news, argument and company, and Addison and Steele's Spectator was written to be read there and at the tea table. Mr Spectator teaches a commercial middle class how to be polite, how to judge a play and how to treat a wife, turning manners into a daily essay. The periodical form, short, regular and conversational, is the literary shape of that sociable world."
+      },
+      {
+       "point": "The Bubble Bursts into Satire",
+       "text": "The South Sea Bubble of 1720 ruined thousands who had chased paper wealth, and writers never stopped mining it. Gulliver meets projectors extracting sunbeams from cucumbers, Gay's Beggar's Opera shows thieves and statesmen running the same racket, and Pope's dunces worship a goddess of dullness enthroned over the City. Financial speculation became the age's standing symbol of a world where value is whatever people agree to believe."
+      },
+      {
+       "point": "Empire Goods on the Tea Table",
+       "text": "Pope's Rape of the Lock stages a stolen lock of hair as mock epic, but its dressing table is loaded with the empire: coffee, china, Indian screens and Arabian perfumes. The joke depends on readers recognising their own consumption, and the poem quietly asks what such luxury costs and whom it serves. Defoe's Crusoe and Moll Flanders make the same point in prose, building fortunes on plantations worked by enslaved people."
+      },
+      {
+       "point": "Travel Writing Changes Medicine",
+       "text": "Lady Mary Wortley Montagu's Turkish Embassy Letters describe smallpox inoculation as practised by women in Constantinople, and she promoted the practice in England against medical and clerical suspicion. A private letter, later published, thus carried knowledge from Ottoman households into British public health. The episode shows travel writing doing practical work, and a woman writer arguing from evidence her male contemporaries had not gathered."
+      }
      ]
     },
     {
@@ -5209,6 +5783,32 @@
        "title": "A Treatise of Human Nature",
        "author": "David Hume",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "The Novel as Pocket Theatre",
+       "text": "Industrial and commercial readers increasingly lacked the hours, money or freedom to sit in a playhouse, especially the women who formed the novel's great audience through circulating libraries. The novel answered as a kind of pocket theatre, a drama of households carried home and read in private, where Richardson's Pamela and Clarissa stage seduction, resistance and family tyranny scene by scene in letters. Form followed the reader's day: long, episodic and intimate."
+      },
+      {
+       "point": "Letters Stage the Interior",
+       "text": "Richardson the printer understood that a letter written in the moment, what he called writing to the moment, could show a mind under pressure as no summary could. Clarissa's correspondence lets readers watch virtue argue, hesitate and break in real time, and the moral instruction Methodism preached from pulpits is delivered instead inside a story. Sensibility, the valuing of tears and sympathy, is trained by this narrative technology."
+      },
+      {
+       "point": "Crime and the Magistrate Novelist",
+       "text": "Fielding sat as a London magistrate and wrote about the world he policed: foundlings, thieves, corrupt justices and the poor. Tom Jones mixes high and low society on the road, and its comic theory, a comic epic in prose, claims ordinary mixed human nature as a subject worthy of epic. Joseph Andrews begins by parodying Pamela, showing novelists already fighting over what the new form should teach."
+      },
+      {
+       "point": "Romance Reading Becomes the Plot",
+       "text": "Charlotte Lennox's Female Quixote makes a heroine misled by French romances, and Sarah Fielding's David Simple tests whether a good heart can survive London. As circulating libraries spread fiction faster than moralists could supervise it, the novel turned to examine its own effects on readers, above all young women. The anxiety about reading is itself a product of the book trade's success."
+      },
+      {
+       "point": "Dictionary Fixes a National Language",
+       "text": "Johnson's Dictionary of 1755, financed by booksellers and illustrated with quotations from English authors, fixed spelling and usage for generations. By choosing its examples from Shakespeare, Milton and Dryden it also built a canon, deciding which writers represented the language. A commercial reference book thus became a cultural monument, and Johnson's Rambler essays and Lives of the Poets extended the same authority over taste."
+      },
+      {
+       "point": "Empire and War Fill the Fiction",
+       "text": "The Seven Years War and Britain's expanding empire in India and Canada stand behind Smollett's Roderick Random, with its naval brutality and colonial fortunes, and behind the wealth that lets Richardson's and Fielding's characters marry up. Hume's sceptical philosophy, arguing that reason is the slave of the passions, unsettles the same confident commercial world from within. The novel's realism includes the money that made its drawing rooms possible."
       }
      ]
     },
@@ -5449,6 +6049,32 @@
        "title": "Poems Supposed to Have Been Written at Bristol by Thomas Rowley",
        "author": "Thomas Chatterton",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Sensibility Turns against Slavery",
+       "text": "The cult of feeling taught readers to weep over suffering, and abolition campaigners put that training to work against the slave trade. Cowper's The Task attacks slavery from his rural retreat, and Hannah More's moral writing joined the campaign that made the trade a national shame. Sympathy first practised on fictional heroines became a political force, which is why the age of sensibility and the abolition movement belong in one story."
+      },
+      {
+       "point": "Enclosure Empties the Village",
+       "text": "Enclosure, mills and agricultural improvement displaced the rural poor, and poets answered with the deserted village as symbol. Goldsmith's The Deserted Village mourns a community scattered for a rich man's park, while Crabbe's The Village refuses pastoral comfort and shows the workhouse, the poacher and the dying labourer. Between them they define the argument about industrial change that Romantic poetry would inherit."
+      },
+      {
+       "point": "The Sublime Builds the Gothic",
+       "text": "Burke's essay on the sublime argued that terror and vastness move us more than beauty, and Walpole's Castle of Otranto put the theory into a haunted castle of Catholic ruins, giant helmets and secret passages. Clara Reeve's Old English Baron answered with a more rational Gothic, but the machinery was set: old buildings as machines for producing dread in Protestant readers who enjoyed being frightened safely. The past became a symbol of everything reason had repressed."
+      },
+      {
+       "point": "Ballads and Forged Antiquities",
+       "text": "Percy's Reliques rescued old ballads for polite readers, Macpherson's Ossian offered Scotland an epic past in Fingal, and Chatterton forged medieval poems as Thomas Rowley and died at seventeen. The hunger behind all three was for a primitive, native genius untouched by Augustan polish, and it challenged London's classical taste with the cultures of Scotland, Wales and the medieval shires. Romanticism's medievalism and nationalism start here, authenticity optional."
+      },
+      {
+       "point": "Women Novelists Claim the Market",
+       "text": "Circulating libraries and a hungry fiction market let women earn by writing in numbers, and they used the novel to anatomise their own position. Burney's Evelina follows a young woman learning to read London society while society reads her, Charlotte Smith's Elegiac Sonnets turn sorrow and debt into lyric protest, and Barbauld argues for dissenters and against war. Sensibility, coded feminine, became the instrument of their authority."
+      },
+      {
+       "point": "Falling Empires, Anxious Britain",
+       "text": "Losing America in 1783 and watching France unsettle itself made decline a live question, and Gibbon's Decline and Fall of the Roman Empire gave it monumental form, blaming luxury, superstition and lost civic virtue. Sheridan's School for Scandal shows the same society from inside, glittering and rotten with gossip. Rome's fall became the mirror in which Britain examined its own empire, a use of history as warning that the next century would repeat."
       }
      ]
     }
@@ -5697,6 +6323,28 @@
        "author": "Mary Hays",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Revolution turns children into symbols",
+       "text": "The French Revolution and the war economy at home made the suffering child the decade's central symbol of a corrupt order. In Blake's Songs of Experience the chimney sweeper and the schoolboy carry the whole charge against church, state and factory, while Charlotte Smith's Elegiac Sonnets turn private sorrow into a public language of feeling."
+      },
+      {
+       "point": "Mind forged manacles",
+       "text": "Sedition trials, the suspension of habeas corpus and an established church allied to rank produced Blake's great image of internalised oppression, the mind forged manacles of London. The symbol says that political tyranny survives because people police themselves, an idea Godwin's Caleb Williams dramatises as a servant hunted by law, patronage and reputation."
+      },
+      {
+       "point": "Rights language enters literature",
+       "text": "Paine's Rights of Man and Burke's Reflections made abstract rights and inherited custom the two poles of argument, and literature absorbed both. Wollstonecraft's Vindication of the Rights of Woman extends Paine's logic to sex, while Burke's image of society as a growing organism became the conservative metaphor novelists and poets argued with for a generation."
+      },
+      {
+       "point": "The Gothic castle as politics",
+       "text": "Censorship and fear of the mob pushed radical feeling into Gothic machinery, where castles, convents and tyrannical fathers stand for the old regime. Ann Radcliffe's Mysteries of Udolpho and The Italian let heroines reason their way out of patriarchal and priestly power, so the explained supernatural becomes a symbol of enlightenment itself."
+      },
+      {
+       "point": "Cheap print, new voices",
+       "text": "Pamphlets, debating societies and cheaper print let artisans and women write for a public beyond Parliament. Blake engraved and printed his own books against the commercial market, Helen Maria Williams reported the Revolution from Paris in her Letters Written in France, and Mary Hays made a woman's desire the subject of Memoirs of Emma Courtney."
+      }
      ]
     },
     {
@@ -5913,6 +6561,28 @@
        "title": "Grasmere Journal",
        "author": "Dorothy Wordsworth",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Revolutionary hope turns to nature",
+       "text": "Wordsworth and Coleridge began sympathetic to France and recoiled from the Terror and Napoleon, and that arc from hope to disillusion is written into their turn to nature and the individual mind. The Prelude narrates the growth of a poet's mind through revolutionary Paris and back to the Lakes, making memory itself the refuge politics had failed to provide."
+      },
+      {
+       "point": "Humble life as a subject",
+       "text": "Enclosure, war taxes and rural poverty made beggars, leech gatherers and ruined cottages the test of whether poetry could honour ordinary people. Lyrical Ballads chooses incidents from common life in the language of common speech, a democratic form answering a political question about who counts as a subject of literature."
+      },
+      {
+       "point": "Nature becomes a scripture",
+       "text": "As evangelical revival, Methodism and doctrinal dispute divided the churches, the Lake Poets made nature a presence that teaches moral feeling where sermons quarrel. In Tintern Abbey and the Intimations Ode the landscape does the work of a church, and Dorothy Wordsworth's Grasmere Journal records the daily seeing behind that faith."
+      },
+      {
+       "point": "The slave trade and conscience",
+       "text": "The abolition campaign, won in 1807, gave the age a language of guilt and conscience that enters poetry directly. Coleridge's Ancient Mariner, with its crime against a creature and its penance of retelling, has often been read beside the slave voyages, and Southey and Coleridge both wrote against the trade in their radical youth."
+      },
+      {
+       "point": "Imagination against the machine",
+       "text": "Steam engines, gas lighting and the new reviews made an age of mechanism and publicity, against which Coleridge set the imagination as a living, unifying power distinct from mere fancy. Kubla Khan and Christabel, fragments of dream and medieval romance, are the formal answer: poems that refuse the finished, factual product the market wanted."
       }
      ]
     },
@@ -6134,6 +6804,28 @@
        "title": "The Improvisatrice",
        "author": "Letitia Elizabeth Landon",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Peterloo becomes a poem",
+       "text": "Postwar hunger, the Corn Laws and the Peterloo massacre of 1819 turned repression into literature's direct subject. Shelley answered with The Mask of Anarchy, imagining nonviolent resistance, while Byron defended the Luddites in Parliament and built Don Juan as a satire on the whole postwar settlement."
+      },
+      {
+       "point": "The Byronic hero as celebrity",
+       "text": "A new economy of fame, piracy and cheap editions made the poet a European celebrity, and Byron turned that condition into a character. Childe Harold and Manfred are exiles performing their own legend, symbols of a generation that had energy and feeling but no cause at home, until Greece gave Byron one to die for."
+      },
+      {
+       "point": "Priestcraft and rival scriptures",
+       "text": "An established church allied with the state, which expelled Shelley from Oxford for atheism, pushed these poets to offer rival scriptures. Prometheus Unbound imagines humanity freed from tyranny and priestcraft by love, Byron's Cain made him notorious as a blasphemer, and Keats made beauty itself a creed in the Ode on a Grecian Urn."
+      },
+      {
+       "point": "Negative capability and uncertainty",
+       "text": "Keats's medical training and the period's scientific advance might have pushed poetry towards fact, but his letters argue the opposite: negative capability, dwelling in uncertainty without irritable reaching after reason. The great odes practise it, holding joy and melancholy, permanence and decay, in one unresolved symbol such as the nightingale or the urn."
+      },
+      {
+       "point": "Women write the inner life",
+       "text": "Exile, scandal and the review culture that attacked Keats also opened space for women to write ambition and desire. Mary Shelley's Valperga gives a woman political agency in medieval Italy, and Letitia Elizabeth Landon's Improvisatrice made the improvising poetess a symbol of female genius consumed by the fame that feeds on it."
       }
      ]
     },
@@ -6358,6 +7050,28 @@
        "title": "Marriage",
        "author": "Susan Ferrier",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "The circulating library shapes form",
+       "text": "Fiction was sold to circulating libraries in expensive three volume editions and borrowed one volume at a time, so the novel grew long, plotted and full of turning points. Scott's Waverley and Ivanhoe and Austen's novels alike are built for that economy, and the crash of 1825 that ruined Scott pushed publishing towards cheaper reprints."
+      },
+      {
+       "point": "Manners register money and war",
+       "text": "Reform, Catholic emancipation and the long wars made rank, income and marriage the real politics of private life. Pride and Prejudice prices every suitor to the pound, Persuasion turns on a naval officer's prize money and a family's fading rank, and Emma exposes how a village polices merit through manners."
+      },
+      {
+       "point": "National pasts invented in fiction",
+       "text": "Scotland, Ireland and Wales pressed on a union state, and the historical novel taught readers to feel those pasts. Scott's Waverley reconciles Jacobite romance with Hanoverian order, Maria Edgeworth's Patronage and Susan Ferrier's Marriage write Ireland and Scotland for English readers, and Ivanhoe makes the Norman and Saxon divide a symbol of national character."
+      },
+      {
+       "point": "Galvanism becomes a myth",
+       "text": "Electrical experiments and the idea of reanimating dead matter gave Mary Shelley her central symbol in Frankenstein. The creature, assembled by science and refused by society, reads Plutarch, Milton and Goethe and asks who is responsible for a being its maker abandons, a question borrowed from Genesis and Paradise Lost for an age of experiment."
+      },
+      {
+       "point": "Free indirect style, a new technology",
+       "text": "Austen's free indirect style, entering a character's mind while keeping the narrator's voice, was a technical invention answering a new interest in interior life. Emma's errors are rendered from inside her own confident reasoning, and the familiar essays of Lamb and Hazlitt do the same work in prose, making memory and sympathy a secular scripture."
       }
      ]
     }
@@ -6602,6 +7316,28 @@
        "author": "Thomas Carlyle",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "The novel as pocket theatre",
+       "text": "Industrial towns gave people money and literacy but little leisure, and few could sit for hours at stage drama after a factory day. The novel gained ground as the entertainment that fitted broken time, read at home in monthly parts, and was commonly called pocket theatre because it carried a whole play's scenes, dialogue and characters in a coat pocket."
+      },
+      {
+       "point": "Serial parts and cliffhangers",
+       "text": "Monthly shilling parts, carried by railway and advertised in magazines, let Dickens and Thackeray reach readers who could never buy a three volume novel. Oliver Twist and Vanity Fair are shaped by that rhythm of instalment and suspense, and the penny post of 1840 made letters, coincidences and separated lovers plausible machinery for plots."
+      },
+      {
+       "point": "The condition of England",
+       "text": "Factory hours, the Poor Law, Chartism and the hungry forties made the dying child and the workhouse the period's governing symbols. Oliver Twist attacks the workhouse, Mary Barton pleads for understanding between masters and men, and Disraeli's phrase the two nations named rich and poor as separate countries inside one state."
+      },
+      {
+       "point": "The fallen woman and the marriage market",
+       "text": "A woman's economic survival depended on marriage, so the fallen woman became the symbol through which the age argued about sex, money and mercy. Anne Bronte's Tenant of Wildfell Hall lets a wife flee a brutal husband, Jane Eyre insists on equality in love, and Elizabeth Barrett Browning's poems claim a woman's inner life against the market in wives."
+      },
+      {
+       "point": "Fact against sympathy",
+       "text": "Utilitarian reform measured society by calculation, and literature answered that sympathy must govern fact. Carlyle preached a gospel of work against a faithless, mechanical age, Tennyson's In Memoriam wrestles grief against new geology, and the Brontes' heroines claim a direct relation to God against clergymen and convention."
+      }
      ]
     },
     {
@@ -6831,6 +7567,32 @@
        "author": "Matthew Arnold",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Pocket theatre for a mass public",
+       "text": "Cheap editions, public libraries and railway bookstalls put fiction into hands that had neither time nor money for the theatre, and the serial novel remained the pocket theatre of the industrial age. Dickens's Household Words and All the Year Round brought a month of scenes and characters to the fireside, and sensation fiction learned to end every instalment on a shock."
+      },
+      {
+       "point": "Railways and sensation fiction",
+       "text": "Railway travel mixed strangers, sped elopements and made identity hard to verify, and sensation fiction turned that anxiety into plot. Wilkie Collins's Woman in White builds its mystery from railway journeys, asylums and forged registers, while Dickens's fog in Bleak House binds Chancery, slums and great houses into one system of connection."
+      },
+      {
+       "point": "Darwin and the sea of faith",
+       "text": "On the Origin of Species in 1859 and the new geology stretched creation beyond scripture, and poetry registered the loss. Arnold's Dover Beach hears the sea of faith retreating, Tennyson's In Memoriam negotiates grief with evolution, and George Eliot, translator of Feuerbach and Strauss, builds a religion of humanity in Adam Bede and The Mill on the Floss."
+      },
+      {
+       "point": "The fallen woman judged and pitied",
+       "text": "The marriage market and the sexual double standard made the fallen woman realism's test case for sympathy. Hetty Sorrel in Adam Bede and Maggie Tulliver in The Mill on the Floss are destroyed less by their acts than by a community that will not forgive, and Gaskell's Ruth had already asked readers to judge the man as well as the woman."
+      },
+      {
+       "point": "Empire at the edges of the plot",
+       "text": "Crimean War, the Indian Rebellion of 1857 and emigration widen fiction's map, so fortunes, soldiers and secrets arrive from abroad. Great Expectations turns on money from a transported convict in Australia, A Tale of Two Cities reads the French Revolution as a warning to industrial England, and North and South sets mill owners against men in a strike."
+      },
+      {
+       "point": "The web of provincial life",
+       "text": "Positivism and evolutionary thought encouraged writers to show society as an organism of connected lives. Eliot's web of hidden relations and Trollope's Barsetshire, where preferment and marriage move together, make the realist novel an instrument of moral knowledge, enlarging sympathy by showing what a single viewpoint misses."
+      }
      ]
     },
     {
@@ -7028,6 +7790,28 @@
        "title": "Dramatic Studies",
        "author": "Augusta Webster",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Photography and truth to nature",
+       "text": "The collodion process of 1851 let photography record detail no painter could match, and Ruskin's doctrine of truth to nature pushed the Brotherhood towards exact observation. Their poems share the method: Christina Rossetti's Goblin Market renders fruit, hair and hunger with photographic particularity, so moral allegory is carried by sensuous detail rather than statement."
+      },
+      {
+       "point": "Medievalism against the factory",
+       "text": "Industrial ugliness and mass production made the handmade medieval object a symbol of protest. Morris turned that protest into a business of wallpaper, textiles and furniture, then into socialism, while The Defence of Guenevere and The Earthly Paradise retell old tales in a deliberately archaic music against the modern novel's prose."
+      },
+      {
+       "point": "The fallen woman redeemed by art",
+       "text": "Where respectable opinion cast out the fallen woman, Pre-Raphaelite painting and poetry made her a subject of reverence and rescue. Dante Gabriel Rossetti painted Madonnas and fallen women with the same devotion, Christina Rossetti wrote for women in refuges, and Augusta Webster's Dramatic Studies give a prostitute her own speaking voice."
+      },
+      {
+       "point": "Renunciation against sensation",
+       "text": "High Church devotion and Pater's philosophy of intense experience pulled the same circle in opposite directions. Christina Rossetti's lyrics renounce earthly love for heaven, Swinburne's Poems and Ballads hymn pagan gods and scandalised reviewers, and the argument between incense and blasphemy is the period's inner drama."
+      },
+      {
+       "point": "The illustrated book as object",
+       "text": "Wood engraving, colour printing and fine design made the poetry volume a visual art object for a new art market. Poets worked as designers of their own books, a craft protest against factory production that culminates in Morris's Kelmscott Press, and beauty itself became a form of dissent from complacent respectability."
       }
      ]
     },
@@ -7270,6 +8054,28 @@
        "author": "George Gissing",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Empire becomes adventure, then indictment",
+       "text": "The scramble for Africa and colonial markets sold empire to schoolboys as treasure and duty, in Haggard's King Solomon's Mines and Kipling's Jungle Book and Kim. The same context produced its opposite symbol: Conrad's Heart of Darkness turns the ivory trade into a journey into moral emptiness, and Schreiner wrote South Africa against settler complacency."
+      },
+      {
+       "point": "Darwin, fate and Hardy",
+       "text": "Evolution and degeneration theory dissolved providence, and in Hardy the old theme of fate survives only as blind chance and cruel convention. Tess is destroyed by accident, heredity and the double standard rather than by any moral order, and Jude the Obscure, burned by a bishop, shows a working man crushed by institutions that promise advancement."
+      },
+      {
+       "point": "Science makes new monsters",
+       "text": "Telephone, electric light, X rays and new psychology gave fiction fresh machinery for old fears. Stevenson's Jekyll and Hyde turns the divided self into chemistry, Wells's Time Machine reads class division through evolution, and Dracula invades modern London to be fought with crucifixes, shorthand and phonograph diaries."
+      },
+      {
+       "point": "Detection and the evidence age",
+       "text": "Photography, fingerprinting and forensic science changed what proof meant, and The Strand Magazine's short stories made Holmes its prophet. The Adventures of Sherlock Holmes teach readers to read traces, timetables and ash as a new literacy, suited to a railway age of strangers and suburbs."
+      },
+      {
+       "point": "The New Woman and the marriage question",
+       "text": "Women's education, property rights and work made the marriage plot itself a battleground. Middlemarch opens the period with Dorothea's thwarted vocation, Hardy's Sue Bridehead refuses the marriage contract outright, and the collapse of the three volume novel in the 1890s freed shorter, franker books to argue the question."
+      }
      ]
     },
     {
@@ -7489,6 +8295,28 @@
        "title": "The Wind Among the Reeds",
        "author": "W. B. Yeats",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Art for art's sake",
+       "text": "Against Victorian moralising and imperial earnestness, Pater and Wilde claimed beauty needs no moral excuse. The Picture of Dorian Gray tests the doctrine to destruction, as a portrait ages and corrupts while the man stays beautiful, making the artwork itself the symbol of a soul outsourced to art."
+      },
+      {
+       "point": "Life imitates art",
+       "text": "Wilde's Intentions argues that life imitates art more than art imitates life, a philosophy fitted to an age of photography, posters and manufactured celebrity. The Importance of Being Earnest turns identity into a performance of names and manners, and its epigrams are the period's criticism compressed into dialogue."
+      },
+      {
+       "point": "Little magazines and the luxury of rarity",
+       "text": "Halftone engraving and modern print capitalism let The Yellow Book and The Savoy sell rarity and daring to collectors rather than sales to the mass. Beardsley's line was made for process printing, Michael Field and Vernon Lee wrote for that coterie public, and taste itself became the movement's economy."
+      },
+      {
+       "point": "Ritual, paganism and the cult of art",
+       "text": "As dogma weakened, aesthetes borrowed Catholic ritual for its incense and form or cultivated pagan and occult sensation. Lionel Johnson and Ernest Dowson drifted towards Rome, Wilde flirted with Catholicism and wrote De Profundis in prison as a gospel of suffering, and salvation by sensation replaced salvation by faith."
+      },
+      {
+       "point": "The trials end the movement",
+       "text": "Wilde's trials in 1895 for gross indecency proved how political the policing of art could be, destroying him and chilling a generation. Decadence ended in court, prison and exile, but Yeats carried its training into Irish nationalism and its influence passed into modernism, where symbols and masks replaced earnest statement."
       }
      ]
     }
@@ -7733,6 +8561,28 @@
        "author": "Edward Thomas",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Empire wealth becomes a symbol",
+       "text": "Colonial money underwrote Edwardian comfort, so the period's fiction turns imperial wealth into a moral symbol: the ivory in Conrad's Heart of Darkness and the house in Forster's Howards End both ask who really owns England and at whose expense. The country house, once a sign of settled order, starts to stand for a class that can feel its ground shifting."
+      },
+      {
+       "point": "The house as class anatomy",
+       "text": "A rigid class order made property the natural stage for social criticism, and Galsworthy's The Man of Property uses the Forsyte houses and possessions to show a family that treats even marriage as ownership. Bennett's The Old Wives' Tale answers from the provinces, where a draper's shop measures how commerce, not birth, is remaking status."
+      },
+      {
+       "point": "Suffrage turns private plots public",
+       "text": "Women campaigning for the vote, and going on hunger strike for it, pushed the marriage plot into open political argument. Cicely Hamilton's How the Vote Was Won puts the suffrage campaign itself on stage, while May Sinclair's The Divine Fire gives a woman writer an inner life that Edwardian respectability said she should not have."
+      },
+      {
+       "point": "Machines promise and threaten",
+       "text": "Motor cars, aeroplanes and cinema made speed and invention part of daily life, and Wells's Tono-Bungay turns a patent medicine empire into a symbol of a Britain selling shams to itself. Shaw's Man and Superman answers with philosophy on stage, debating whether progress means better machines or a better kind of human being."
+      },
+      {
+       "point": "Pastoral as a retreat",
+       "text": "As cities, strikes and the arms race darkened the decade, Georgian poets retreated to rural clarity, and the English lane became a symbol of what might be lost. Edward Thomas's Adlestrop and Rupert Brooke's The Great Lover praise ordinary English places with an intensity that only makes sense once war is near."
+      }
      ]
     },
     {
@@ -7961,6 +8811,32 @@
        "author": "James Joyce",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "The broken pastoral",
+       "text": "Industrial war shattered the old pastoral bargain in which nature consoles and renews, so poppies, larks and dawn now appear over corpses. Isaac Rosenberg's Break of Day in the Trenches finds a rat crossing between armies, and Owen's Dulce et Decorum Est turns the language of patriotic verse into gas and drowning."
+      },
+      {
+       "point": "Scripture turned against the generals",
+       "text": "Censorship and official religion claimed God for the war effort, and the trench poets answered by turning biblical language back on the men who sent boys to die. Sassoon's Counter-Attack and Owen's poems use the imagery of sacrifice and resurrection to accuse, not to console."
+      },
+      {
+       "point": "Cinema teaches the cut",
+       "text": "Newsreels, photography and city speed taught writers montage: meaning made by placing fragments side by side rather than by smooth narration. Eliot's The Waste Land cuts between voices, myths and streets like a film, and Pound's Hugh Selwyn Mauberley builds a portrait from juxtaposed scenes."
+      },
+      {
+       "point": "The unconscious enters form",
+       "text": "Freud's psychoanalysis and Bergson's idea of duration told writers that the mind does not move in straight lines, so narrative learned to follow association, memory and desire. Dorothy Richardson's Pointed Roofs and Joyce's Ulysses let a single day hold a whole consciousness, while Katherine Mansfield's Bliss catches feeling in a pear tree and a sudden, unexplained chill."
+      },
+      {
+       "point": "Myth beside the ruins",
+       "text": "With inherited faith strained by mass death, modernists set ancient myth beside modern fragmentation so the broken present could be measured against an ordered past. Joyce maps Odysseus onto a Dublin advertising canvasser in Ulysses, and Eliot threads fertility ritual and scripture through The Waste Land without restoring the belief that once held them together."
+      },
+      {
+       "point": "Women claim the new forms",
+       "text": "Women entered war work, won a first vote in 1918 and refused the old roles in art as well as life. H.D.'s Sea Garden and Mina Loy's Songs to Joannes remake lyric poetry around female desire and perception, proving the new techniques were not a male preserve."
+      }
      ]
     },
     {
@@ -8185,6 +9061,28 @@
        "author": "Virginia Woolf",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Freud and stream of consciousness",
+       "text": "Freud's discovery of the unconscious, with its buried memories and disguised desires, gave novelists a model of mind deeper than the one realist fiction had used. Woolf's Mrs Dalloway and To the Lighthouse therefore follow thought as it actually flows, by association and sudden return, so a party or a lighthouse trip carries a whole buried life inside it."
+      },
+      {
+       "point": "Nietzsche and the fading of fate",
+       "text": "Nietzsche had already announced the death of God and urged readers to create their own values, and modernism absorbed the shock: the old theme of fate, of lives governed by providence or destiny, fades away. In its place come chance, will and fragmentation, from Yeats's turning gyres in The Tower to Lawrence's characters in Lady Chatterley's Lover choosing instinct against a dead civilisation."
+      },
+      {
+       "point": "The motor car and the aeroplane",
+       "text": "New machines shrank distance and filled the sky, and modernist symbols change with them: in Mrs Dalloway a car backfires in a London street and an aeroplane writes advertisements overhead, uniting strangers in a single moment of attention. The city itself becomes a web of signals, closer to wireless than to the Victorian panorama."
+      },
+      {
+       "point": "War wounds under the surface",
+       "text": "A decade after the trenches, shell shock and bereavement still govern the inner lives of characters who never mention the war. Rebecca West's The Return of the Soldier and Ford Madox Ford's Parade's End make damaged memory their very structure, and Septimus Smith in Mrs Dalloway shows what the peace cost those who survived."
+      },
+      {
+       "point": "A room and an income",
+       "text": "Women won the vote on equal terms in 1928, and Woolf turned the economics of authorship into an argument: in A Room of One's Own, money and a locked door become symbols of the conditions women need to write at all. Jean Rhys's Quartet and Elizabeth Bowen's The Last September show the women who had neither, negotiating love, money and empire from the margins."
+      }
      ]
     },
     {
@@ -8391,6 +9289,28 @@
        "title": "Goodbye to Berlin",
        "author": "Christopher Isherwood",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Unemployment becomes landscape",
+       "text": "The Depression emptied coalfields and shipyards, so the period's symbols are industrial: pit wheels, dole queues and hunger marches. Auden's early poems read England as a map of closed works and anxious travellers, and the documentary impulse in Spender and Day-Lewis turns reporting itself into a poetic form."
+      },
+      {
+       "point": "Spain as the testing ground",
+       "text": "The Spanish Civil War made fascism and democracy feel like a single, immediate choice, and literature became witness and warning. Auden's Spain and Orwell's Homage to Catalonia record the same war from different angles, and Orwell learned there how propaganda corrupts language, a lesson that shaped his plain style for life."
+      },
+      {
+       "point": "Documentary film and the ear",
+       "text": "Documentary film, BBC talks and cheap photography taught writers to observe, record and speak to a mass audience. MacNeice's Autumn Journal mixes diary, reportage and lyric as a camera might pan a city, while Auden's verse for radio and film assumed listeners, not only readers."
+      },
+      {
+       "point": "Cheap books, new readers",
+       "text": "Penguin paperbacks from 1935 put serious books on railway bookstalls for sixpence, creating readers the old literary world had ignored. Writers responded with accessible forms and direct address, and even Stevie Smith's Novel on Yellow Paper and Rosamond Lehmann's Invitation to the Waltz assume a young, educated, questioning public."
+      },
+      {
+       "point": "Faith, party and the thriller",
+       "text": "Conversions to Catholicism and to communism competed as answers to crisis, and genre fiction absorbed the argument. Graham Greene's Brighton Rock turns a gangster story into a contest between good and evil, while Evelyn Waugh's Vile Bodies satirises a society amusing itself on the edge of collapse."
       }
      ]
     }
@@ -8639,6 +9559,28 @@
        "author": "Philip Larkin",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "The bomb behind the fable",
+       "text": "Atomic weapons and the Cold War made total destruction thinkable, and writers answered with fable and dystopia rather than realism. Orwell's Animal Farm and Nineteen Eighty-Four turn power and propaganda into symbols every schoolchild can read, while Golding's Lord of the Flies asks whether civilisation is only a thin covering on savagery."
+      },
+      {
+       "point": "Welfare state, new writers",
+       "text": "The health service, expanded education and public subsidy changed who could write, and decolonisation brought new voices to London. Doris Lessing's The Grass Is Singing examines Rhodesian racism from inside the farmhouse, and the Movement poets, grammar school products like Larkin, wrote in a plain, sceptical voice the old establishment had not used."
+      },
+      {
+       "point": "Waiting as a world picture",
+       "text": "Existentialism asked what meaning human beings make in an absurd world, and Beckett gave that question its purest form in Waiting for Godot: two tramps, a tree and a road become symbols of a Europe that had lost its certainties. The bare stage is itself contextual criticism, scenery stripped away with the old beliefs."
+      },
+      {
+       "point": "Radio voices, lost villages",
+       "text": "Radio drama reached millions, and Dylan Thomas wrote Under Milk Wood for voices alone, letting a Welsh town exist entirely in sound. As television spread after 1953, such work already feels like an elegy for a listening culture, and for the close communities the war and rebuilding were dissolving."
+      },
+      {
+       "point": "Faith in a secular age",
+       "text": "Churchgoing declined while the hunger for meaning grew, so Catholic novelists kept belief at the centre of fiction as a dramatic force. Greene's The Heart of the Matter and Waugh's Brideshead Revisited use grace and guilt to judge a tired empire, and Muriel Spark's The Comforters makes a novelist hear her own story being typed, a witty image of providence."
+      }
      ]
     },
     {
@@ -8845,6 +9787,28 @@
        "title": "Room at the Top",
        "author": "John Braine",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Welfare state, angry graduates",
+       "text": "Grammar schools and universities produced scholarship boys who expected mobility and met frustration, and that resentment became a literary symbol: the bedsit, the provincial university, the ironing board. Osborne's Look Back in Anger and Amis's Lucky Jim give the welfare state's children a voice, and it is furious, funny and class conscious."
+      },
+      {
+       "point": "Suez and the end of deference",
+       "text": "The Suez crisis of 1956 humiliated the imperial establishment, and kitchen sink realism answered by putting factory workers and lodgers centre stage. Sillitoe's Saturday Night and Sunday Morning and Braine's Room at the Top treat wages, pubs and ambition as serious subjects, refusing the old deference to London taste."
+      },
+      {
+       "point": "Television and the short lyric",
+       "text": "Television became the dominant medium and film learned to shoot in real streets, so poetry and prose tightened their forms. Larkin's The Whitsun Weddings works like a camera on a train, frame by frame, and the Movement's clear, ironic lyric suited a culture of broadcasts, paperbacks and quick attention."
+      },
+      {
+       "point": "Churches as museums",
+       "text": "Affluence and Sunday television emptied the churches, and Larkin made the empty church a symbol of a country that no longer knew what it believed. Against that cool scepticism, Hughes's The Hawk in the Rain and Plath's Ariel recover myth and ritual as psychological truth, violence and all."
+      },
+      {
+       "point": "Censorship falls, candour rises",
+       "text": "The Lady Chatterley trial at the decade's end showed official morality lagging behind readers, and candour about sex and class became a mark of honesty. Doris Lessing's Martha Quest follows a young woman through colonial Rhodesia and marriage with a frankness earlier fiction had avoided."
       }
      ]
     },
@@ -9058,6 +10022,24 @@
        "author": "Angela Carter",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Empire answers back",
+       "text": "Decolonisation let writers from the former empire retell the canon from the other side, and the attic in Jane Eyre becomes a symbol of everything empire hid. Jean Rhys's Wide Sargasso Sea gives Bertha Mason a name, a childhood and a voice, while Naipaul's A House for Mr Biswas measures independence by one man's struggle to own a house."
+      },
+      {
+       "point": "Censorship ends, form opens",
+       "text": "Theatre censorship was abolished in 1968 and laws on sex and divorce liberalised, and the novel matched the moment with formal experiment. Fowles's The French Lieutenant's Woman offers alternative endings, Burgess invents a youth slang in A Clockwork Orange, and Pinter's The Caretaker makes menace out of pauses, a politics of who owns the room."
+      },
+      {
+       "point": "Second wave feminism in fiction",
+       "text": "Women negotiating work, sex and freedom became central subjects rather than subplots. Lessing's The Golden Notebook splits its heroine into notebooks to show a self that one story cannot hold, Drabble's The Millstone follows single motherhood without apology, and Spark's The Prime of Miss Jean Brodie examines female power and its dangers."
+      },
+      {
+       "point": "Youth culture, colour television",
+       "text": "Pop music, fashion and colour television created a youth market and a new speed of reference, and Angela Carter's The Magic Toyshop and Iris Murdoch's The Bell show the decade's range, from gothic fairytale to moral philosophy. Heaney's Death of a Naturalist, meanwhile, roots experiment in the bog and the farmyard, a reminder that new voices also came from the rural margins."
+      }
      ]
     },
     {
@@ -9264,6 +10246,28 @@
        "title": "Praxis",
        "author": "Fay Weldon",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Stagflation and the strike",
+       "text": "Oil shocks, inflation and the three day week made Britain feel stuck, and the decade's fiction turns to entropy, cold and systems failing. Larkin's High Windows looks back at a freer generation with envy, while Margaret Drabble's The Ice Age and Penelope Fitzgerald's Offshore find quiet drama in lives lived on narrowing margins."
+      },
+      {
+       "point": "The Troubles and the bog body",
+       "text": "Violence in Northern Ireland forced poets to ask what verse can do, and Heaney answered with symbols drawn from the land itself. In North, preserved bog bodies become images of ritual killing repeated in the present, an event turned into symbol so history and headline explain each other."
+      },
+      {
+       "point": "Feminism rewrites the fairytale",
+       "text": "Equal pay law and feminist publishing changed who told the old stories, and Angela Carter's The Bloody Chamber rewrites Bluebeard and Beauty and the Beast so that women seize desire and danger for themselves. Fay Weldon's Praxis follows a woman through the century's changing rules, making a life story into social history."
+      },
+      {
+       "point": "Myth after religion",
+       "text": "As institutional faith receded, myth became the decade's spiritual language: Hughes's Gaudete and Crow treat creation as dark comedy and wound. Anita Desai's Fire on the Mountain sets an old woman's solitude against a burnt hillside, and Stoppard's Travesties plays with art and revolution as rival systems for ordering chaos."
+      },
+      {
+       "point": "Punk and the small press",
+       "text": "Cheap photocopying and independent labels let punk bypass the culture industry, and poetry learned the same lesson through pamphlets, readings and small presses. Ian McEwan's First Love, Last Rites and Martin Amis's The Rachel Papers catch a younger, urban, sexually frank Britain that the old publishing order had not planned for."
       }
      ]
     }
@@ -9495,6 +10499,28 @@
        "author": "Penelope Lively",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Decolonisation and magic realism",
+       "text": "Postcolonial nations now produced the major English language fiction, and magic realism became their way of telling political truth: history is also myth, and the marvellous sits inside the ordinary. Rushdie's Midnight's Children makes a boy born at independence carry the whole nation in his body, and Morrison's Beloved lets a murdered child haunt a house until slavery's past is faced."
+      },
+      {
+       "point": "History as a story told",
+       "text": "Postmodern suspicion of grand narratives turned history into material to be layered, parodied and doubted. Barnes's Flaubert's Parrot builds a life from documents and lists, Ackroyd's Hawksmoor folds eighteenth century London into the present, and Swift's Waterland asks whether history is anything but stories we tell to keep fear away."
+      },
+      {
+       "point": "Money, prizes and the city",
+       "text": "Deregulated finance made London a money capital while mining and manufacturing declined, and the novel registered both. Amis's Money gives the boom a voice of appetite and self disgust, while televised prizes and powerful agents turned serious fiction into a national event, shaping what got written and read."
+      },
+      {
+       "point": "The butler and the empire",
+       "text": "As empire receded into memory, restraint itself became a symbol of its costs. Ishiguro's The Remains of the Day shows a butler whose dignity required him to serve a Nazi sympathiser and to refuse love, so the great house stands for a Britain that mistook silence for virtue. Ian McEwan's The Child in Time turns private loss into a meditation on a colder political age."
+      },
+      {
+       "point": "Free expression under threat",
+       "text": "The fatwa against Rushdie in 1989 made the imagination itself a public cause, forcing writers to defend fiction against sacred offence. Carter's Nights at the Circus and Winterson's Oranges Are Not the Only Fruit had already shown why that defence mattered: both remake myth and scripture to free women from the stories told about them."
+      }
      ]
     },
     {
@@ -9702,6 +10728,24 @@
        "author": "Kazuo Ishiguro",
        "guideUrl": null
       }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Mixture as the national story",
+       "text": "Writers from Scotland, Wales, the Caribbean and South Asia stopped asking permission to define Britishness, and mixture became the decade's great symbol. Zadie Smith's White Teeth holds several Londons, faiths and histories in one comic novel, and Jackie Kay's Trumpet explores identity performed and lived, in jazz and in gender."
+      },
+      {
+       "point": "Dialect on the page",
+       "text": "Sampling and remix in music matched a new confidence about voice in prose: Irvine Welsh's Trainspotting writes Edinburgh speech without translation or apology. Carol Ann Duffy's Mean Time and Simon Armitage's Zoom! likewise bring demotic, televisual language into lyric poetry, so the short poem speaks in the accents of its readers."
+      },
+      {
+       "point": "The past revisited, honestly",
+       "text": "With the Cold War over and apartheid fallen, historical fiction turned to wounds earlier decades had avoided. Pat Barker's Regeneration examines shell shock and the poets who treated it, Sebastian Faulks's Birdsong recovers the trenches for a new generation, and Roy's The God of Small Things shows caste and family law crushing love in postcolonial India."
+      },
+      {
+       "point": "Diary, lad and the marketplace",
+       "text": "Retail chains, book clubs and the coming internet rewarded voice driven, confessional forms. Bridget Jones's Diary and Nick Hornby's High Fidelity turn lists, diaries and pop records into structure, symbols of a consumer culture measuring the self by what it buys and plays. Vikram Seth's A Suitable Boy answers with the opposite scale, a vast family epic for a newly confident India."
+      }
      ]
     },
     {
@@ -9908,6 +10952,28 @@
        "title": "Arthur and George",
        "author": "Julian Barnes",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Terror, migration and belonging",
+       "text": "The attacks of 2001, wars in Afghanistan and Iraq and the London bombings made identity and belonging central subjects. Andrea Levy's Small Island tells migration from both sides of the doorstep, and Adichie's Half of a Yellow Sun recovers the Biafran war, insisting that who remembers decides what history means."
+      },
+      {
+       "point": "Who tells the story",
+       "text": "Memory and testimony dominated the decade's philosophy, and novels built their forms around unreliable telling. McEwan's Atonement turns on a child's false witness and a writer's lifelong attempt to repair it, while Sarah Waters's Fingersmith and Julian Barnes's Arthur and George play with documents, doubles and the records power leaves behind."
+      },
+      {
+       "point": "The smartphone and the fragment",
+       "text": "Social media and the smartphone rewired attention, and fiction answered with fragmentation, multiple timelines and mixed genres. David Mitchell's Cloud Atlas links six narratives across centuries like messages in bottles, and Ali Smith's The Accidental lets a stranger with a camera expose a family, an early portrait of life lived through a lens."
+      },
+      {
+       "point": "Historical fiction thinks about power",
+       "text": "Mantel's Wolf Hall reinvented the historical novel as a way of thinking about power in the present, its present tense making Tudor politics feel like news. Ishiguro's Never Let Me Go does the same work by other means, using cloned children to ask what a society will do to the powerless and call it kindness."
+      },
+      {
+       "point": "Children's books move the market",
+       "text": "Harry Potter made children's publishing the industry's engine and trained a generation of readers who expected long, serial, world building fiction. That expectation fed back into adult writing, from fantasy's new respectability to the multi volume sagas and fan communities that now sustain many careers."
       }
      ]
     },
@@ -10120,6 +11186,28 @@
        "title": "Klara and the Sun",
        "author": "Kazuo Ishiguro",
        "guideUrl": null
+      }
+     ],
+     "contextualCriticism": [
+      {
+       "point": "Brexit and the divided nation",
+       "text": "Brexit, migration politics and culture wars made the nation itself the argument, and Ali Smith's Autumn, written and published almost in real time, shows how fast the novel can now answer events. Evaristo's Girl, Woman, Other answers division with polyphony, twelve lives in verse prose forming one connected Britain."
+      },
+      {
+       "point": "Autofiction and the tested self",
+       "text": "Social media made everyone the author of a public self, and autofiction tests where life ends and art begins. Sally Rooney's Normal People and Ocean Vuong's On Earth We're Briefly Gorgeous write intimacy in fragments, messages and unsent letters, forms shaped by how people now actually speak to each other."
+      },
+      {
+       "point": "Climate enters the plot",
+       "text": "The climate emergency has moved from background to subject, and nature writing, lament and blessing return as serious forms. Warsan Shire's Teaching My Mother How to Give Birth links the body, migration and home, while contemporary poetry uses prayer shapes for a secular age, grieving species and places as earlier poets grieved people."
+      },
+      {
+       "point": "Audio, screens and the backlist",
+       "text": "Audiobooks, podcasts and short form video can make a backlist title a bestseller overnight, so books are now written to be heard as well as read. Max Porter's Grief Is the Thing with Feathers mixes prose, dialogue and verse into a shape that performs well aloud, and Elif Shafak's Istanbul novel of memory shows global fiction travelling by recommendation and screen."
+      },
+      {
+       "point": "History from the margin",
+       "text": "Decolonial thought reorders the canon, and the present's prize lists honour lives earlier literature left at the margin. Colson Whitehead's The Underground Railroad literalises its metaphor into a real railway, Douglas Stuart's Shuggie Bain centres a Glasgow childhood of poverty and addiction, and Maggie O'Farrell's Hamnet restores Shakespeare's wife and dead son to the centre of the story."
       }
      ]
     }
