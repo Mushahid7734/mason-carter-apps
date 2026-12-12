@@ -133,13 +133,37 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  /* Seamless inline links (Mushahid, 2026-12-12): where the
+     existing text already names an author or work we have an
+     article on, that name links to our article, same tab, no
+     added wording. data.links maps name to URL; longest names
+     first, each name linked once per paragraph. */
+  var LINK_NAMES = [];
+  function rich(text) {
+    var html = esc(text);
+    LINK_NAMES.forEach(function (name) {
+      var pattern = new RegExp(
+        "(^|[^A-Za-z0-9])(" +
+        esc(name).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") +
+        ")(?![A-Za-z0-9])");
+      html = html.replace(pattern, function (m, before, hit, offset, whole) {
+        var upto = whole.slice(0, offset);
+        if (upto.lastIndexOf("<a ") > upto.lastIndexOf("</a>")) return m;
+        return before + '<a class="extL" href="' + esc(LINKS[name]) +
+          '" rel="nofollow noreferrer noopener">' + hit + "</a>";
+      });
+    });
+    return html;
+  }
+  var LINKS = {};
+
   /* One context block: heading plus text. Returns an empty string
      when the period carries no text for that field, so old periods
      never render an empty section. */
   function contextBlockHtml(p, block) {
     var text = p[block.key];
     if (!text) return "";
-    return "<h4>" + esc(block.heading) + "</h4><p>" + esc(text) + "</p>";
+    return "<h4>" + esc(block.heading) + "</h4><p>" + rich(text) + "</p>";
   }
 
   /* The authors cloud. Names only, as chips, so the page loads fast
@@ -165,7 +189,7 @@
          women writers and silenced writers. */
       if (a.wikiUrl) {
         return '<a class="mcapp-author-chip mcapp-author-chip-wiki" href="' +
-          esc(a.wikiUrl) + '" target="_blank" rel="noopener" title="' +
+          esc(a.wikiUrl) + '" title="' +
           esc(tip ? tip + ". Wikipedia" : "Wikipedia") + '">' + label + "</a>";
       }
       return '<span class="mcapp-author-chip mcapp-author-chip-plain" title="' +
@@ -234,7 +258,7 @@
     if (!items.length) return "";
     var list = items.map(function (c) {
       return "<li><strong>" + esc(c.point) + ".</strong> " +
-        esc(c.text) + "</li>";
+        rich(c.text) + "</li>";
     }).join("");
     return '<details class="mcapp-sub"><summary>' +
       "Contextual criticism: how the age enters the literature" +
@@ -275,9 +299,9 @@
         esc(p.mnemonic) + "</div>"
       : "";
     var didYouKnow = p.didYouKnow
-      ? "<h4>Did you know?</h4><p>" + esc(p.didYouKnow) + "</p>"
+      ? "<h4>Did you know?</h4><p>" + rich(p.didYouKnow) + "</p>"
       : "";
-    return "<p>" + esc(p.summary) + "</p>" +
+    return "<p>" + rich(p.summary) + "</p>" +
       contexts + contextualHtml(p) + authorsHtml(p) + worksHtml(p) +
       articlesHtml(p) + mnemonic + didYouKnow + readHereHtml(p);
   }
@@ -481,6 +505,9 @@
     ".mcapp-sub-body h4{margin:14px 0 6px}" +
     ".mcapp-contextual{margin:6px 0 10px;padding-left:20px}" +
     ".mcapp-contextual li{margin-bottom:8px}" +
+    ".mcapp-scope a.extL{color:inherit;text-decoration:underline;" +
+    "text-decoration-style:dotted;text-underline-offset:3px}" +
+    ".mcapp-scope a.extL:hover{color:#9a5b13}" +
     /* Critical shell styles inlined so the header, search, filter
        chips and banner stay styled even if shared/apps.css is slow
        or blocked (Mushahid reported the page looking broken,
@@ -667,7 +694,7 @@
   function renderCredit() {
     var site = (state.meta && state.meta.site) || "https://www.authormasoncarter.com";
     els.credit.innerHTML = esc(creditText()) +
-      ' · <a href="' + esc(site) + '" target="_blank" rel="noopener">Visit the site</a>';
+      ' · <a href="' + esc(site) + '">Visit the site</a>';
     var pageCredit = document.getElementById("history-credit");
     if (pageCredit && state.meta) {
       pageCredit.innerHTML = esc(creditText()) +
@@ -809,6 +836,10 @@
     })
     .then(function (data) {
       state.meta = data._meta || null;
+      LINKS = data.links || {};
+      LINK_NAMES = Object.keys(LINKS).sort(function (a, b) {
+        return b.length - a.length;
+      });
       state.ages = data.ages || [];
       state.flat = flattenPeriods(state.ages);
       state.flat.forEach(function (e) { state.byName[e.name] = e; });
